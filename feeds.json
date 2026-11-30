@@ -1,35 +1,10 @@
 {
-  "lastUpdated": "2026-11-30T06:37:03Z",
+  "lastUpdated": "2026-11-30T22:01:07Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
       "site": "https://www.restaurantbusinessonline.com/",
-      "items": [
-        {
-          "title": "McDonald's accuses top meat processors of fixing pork prices",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0VxaGVQWkVUVGF5V1FlQmdOdnJMNUVHYzNfS24zSWo0d3NWRXp4eFFTOGNlVDU2WXYtQllRRzFLbV9NT3NLSW9BR3BoWHVZa0Y0UVMzOW92Y3lJR3lIZ2VsbzFfX3QyNUpHTWlFVWswVUM3QXo4NWtyLVBSNHBmc1NRRjZVRFp1WFpHc0pDSWpLV3p3RGUwR2RGX1I1SG5hZUNhUzNR?oc=5",
-          "desc": "",
-          "title_ko": "맥도날드가 주요 육가공업체를 상대로 돼지고기 가격 담합 혐의를 제기했습니다.",
-          "title_ja": "マクドナルドが大手食肉加工業者を豚肉価格操作で提訴",
-          "title_zh": "麦当劳指控顶级肉类加工商操纵猪肉价格"
-        },
-        {
-          "title": "DoorDash changes how it calculates fees for consumers",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzZWOG9hTjBVbmxKN2lQaXFZUmJVeUZubUxQRVhKNzhpTkQ2VEFUNnVsZ2lqbkt1Qk1WQkw1c0VFSVpPanhvVkQ1aGp0SFFKXzd4VUtWVlF1OGllb3R1R0ZWYU0zM2drNlZRcWo3QzRnWkRTN0J1dGFFbkdoVkRqR2R1ZEl5TWdEODllak9qcWwtMTZMU3J3Q3loNUhYZw?oc=5",
-          "desc": "",
-          "title_ko": "DoorDash, 소비자에게 부과하는 수수료 산정 방식 변경",
-          "title_ja": "DoorDash が注文者への手数料の計算方法を変更",
-          "title_zh": "DoorDash 更改了向消费者收取费用的计算方式"
-        },
-        {
-          "title": "A Del Taco franchisee in Georgia and Alabama files for bankruptcy",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTQ1NjRlUnBjV3J2Z2RDZUZJODJLaFJnS1V0ZnhVLUpZQlB2U0xRQTNZYVVuV2FZVlY5Vjkwa085NjZMS1RvbThRWnRHTEtLdDYwU3lORld1RTNuMjZGeHpIMVVCRERLRHRoTU1mQ09NY2hRUUk4Q3dVQkhWbjRqUXhFYkQwNUZMaWRrNmVycVdtM01xVEU1STU0Z0pKMVBD?oc=5",
-          "desc": "",
-          "title_ko": "조지아주와 앨라배마주의 델타코 가맹점이 파산 신청을 했습니다.",
-          "title_ja": "ジョージア州とアラバマ州のデルタコフランチャイズ加盟店が破産を申請",
-          "title_zh": "佐治亚州和阿拉巴马州的Del Taco加盟商申请破产"
-        }
-      ]
+      "items": []
     },
     "foodandwine": {
       "label": "Food & Wine",
@@ -39,25 +14,25 @@
           "title": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERDbnZoV2FhSGE2R3BlT1hjTmh5WjNRem1CcE41eTNhT2JZdjZsRDNxUGRhRWtzRGM5dVJNcnkwb1FGbTljWUx4Z2J0WklRTE84dXFHNUJ5cmFNNmJHZFFQYlY4TmtQOTZCZHRzU3p1VzlQYl9uczZjUGFjLWZTaw?oc=5",
           "desc": "",
-          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 청구",
-          "title_ja": "メキシコビール「テカテ」は実際にはオランダで醸造されているという訴訟",
-          "title_zh": "诉讼称墨西哥啤酒Tecate实际上是在荷兰酿造的"
+          "title_ko": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
+          "title_ja": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
+          "title_zh": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland"
         },
         {
           "title": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
-          "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
-          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前にぜひお買い求めください。",
-          "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
+          "title_ko": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
+          "title_ja": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
+          "title_zh": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone"
         },
         {
           "title": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
           "desc": "",
-          "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
-          "title_ja": "アンソニー・ボーデイン氏とエリック・リパート氏が新しいチョコレートバーを発売",
-          "title_zh": "安东尼·波登和埃里克·里佩特推出新款巧克力棒"
+          "title_ko": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar",
+          "title_ja": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar",
+          "title_zh": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar"
         }
       ]
     },
@@ -66,28 +41,28 @@
       "site": "https://www.businessinsider.com/food",
       "items": [
         {
-          "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
-          "desc": "",
-          "title_ko": "요리에서 영감을 얻은 Kitchensurfing의 사무실 내부. Kitchensurfing은 개인 셰프와 파티 호스트를 연결하는 스타트업입니다.",
-          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
-        },
-        {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeG50UmstalFNc09tRzVFN1A1dDBWdG9DdDd5TTlUSzFuS0YySWpRRW1YU2IxalN2Uy1SWXNoVng4eEhvWU5zRWJmbjFMcnJ2WGVfWE03OTc3WjVpUmRFUWRVU0FyYXBvMUlSUVhfYzYyMXZwcVM5WHR0UDk0eFQ0ZnNYNVlCYVVCZHp1UzRYSmVITGNqYUdDTVpXZ0NlcEYzY3dnLUpheGMtdDZBUHkza0pZOHVzUnBhYUpV?oc=5",
           "desc": "",
-          "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
-          "title_ja": "食料保護主義：各国が安全保障やインフレ抑制のために輸出を制限",
-          "title_zh": "粮食保护主义：各国出于安全考虑限制出口，以控制通胀"
+          "title_ko": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
+          "title_ja": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
+          "title_zh": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation"
+        },
+        {
+          "title": "16 foods you should never put in your refrigerator",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUnRTeXhRX25ZVUk2Zk0tcnVoTEdyODZjdUFfdlp0SlluUXZiTVpJZXFsT3Zzd1lzanV0RVR1UGdNYXE3VnFDMXNJdmQySzhqazB3Z212VmphRGNXT1ZRMEg3Ynlndkt1UHhNM2w3eVBrWjlReUNxbkZLaW5VbFpPazhCaw?oc=5",
+          "desc": "",
+          "title_ko": "16 foods you should never put in your refrigerator",
+          "title_ja": "16 foods you should never put in your refrigerator",
+          "title_zh": "16 foods you should never put in your refrigerator"
         },
         {
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
-          "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
+          "title_ko": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
+          "title_ja": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
+          "title_zh": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others"
         }
       ]
     },
@@ -96,28 +71,28 @@
       "site": "https://www.eater.com/trends",
       "items": [
         {
+          "title": "The Restaurant Industry Runs on Painter’s Tape",
+          "link": "https://www.eater.com/pre-shift/1003063/restaurant-tape-organization-pre-shift-eater-awards",
+          "desc": "This is an excerpt from Pre Shift, our newsletter for bartenders, restaurant workers, and the hospitality industry. Subscribe for more perspectives li",
+          "title_ko": "The Restaurant Industry Runs on Painter’s Tape",
+          "title_ja": "The Restaurant Industry Runs on Painter’s Tape",
+          "title_zh": "The Restaurant Industry Runs on Painter’s Tape"
+        },
+        {
           "title": "The Best Fancy Food Gifts (That We Actually Want for Ourselves)",
           "link": "https://www.eater.com/24317920/fancy-expensive-food-gift-guide",
           "desc": "Forgive the Daddy Warbucks-ness of what I’m about to say, but I think it’s important to remember that a splurge and an extravagance aren’t quite the s",
-          "title_ko": "가장 멋진 음식 선물(사실은 우리가 갖고 싶은 것)",
-          "title_ja": "最高の高級グルメギフト（実は自分用に欲しいもの）",
-          "title_zh": "最棒的精致美食礼品（我们自己也想要）"
+          "title_ko": "The Best Fancy Food Gifts (That We Actually Want for Ourselves)",
+          "title_ja": "The Best Fancy Food Gifts (That We Actually Want for Ourselves)",
+          "title_zh": "The Best Fancy Food Gifts (That We Actually Want for Ourselves)"
         },
         {
           "title": "2026 Was the Year Restaurants Went Full Midwest",
           "link": "https://www.eater.com/pre-shift/1002648/midwest-cuisine-hospitality-eater-awards-pre-shift",
           "desc": "This is an excerpt from Pre Shift, our newsletter for bartenders, restaurant workers and the hospitality industry. Subscribe for more perspectives lik",
-          "title_ko": "2026년은 레스토랑이 중서부 스타일로 완전히 변신한 해였습니다.",
-          "title_ja": "2026年はレストランが完全に中西部化された年でした",
-          "title_zh": "2026年是餐厅全面进军中西部的年份"
-        },
-        {
-          "title": "What Eater Editors Are Buying for Black Friday",
-          "link": "https://www.eater.com/shopping/1002902/what-eater-editors-are-buying-for-black-friday",
-          "desc": "We’re a far cry from the Black Friday traditions of yore. Instead of storming the gates of department stores at dawn for Salad Shooters and Cabbage Pa",
-          "title_ko": "Uber Eats 편집자가 블랙프라이데이에 구매하는 아이템",
-          "title_ja": "Eater Editors がブラックフライデーに購入するもの",
-          "title_zh": "顾客编辑在黑色星期五购买的商品"
+          "title_ko": "2026 Was the Year Restaurants Went Full Midwest",
+          "title_ja": "2026 Was the Year Restaurants Went Full Midwest",
+          "title_zh": "2026 Was the Year Restaurants Went Full Midwest"
         }
       ]
     }
@@ -128,28 +103,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "[오늘의 운세] 오늘 뭐 먹지?…11월 30일 띠별 추천 점심메뉴",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JT1lBeEtpeDZpTVhKZlFrRWVqWUtZQ2pHTWprM0FEZU95QktnOG1YTEN5VFV6OUc3bENHM1VpN2Z2VV8weFVwZlFoTDFaUmhvWE0xNHJUQlBJdw?oc=5",
+          "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 1일 띠별 추천 점심메뉴",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zLUxJZ0Nmb0gzNm5mbXpQcU5zYnZsRzhTVkJjeFdhZGdwWDMzZmlCRWJGMGg2TE9ReVRPREI0VHdsTVl6MDRiLWlaUWZvRW9sNmdYMWt4Z2JxQQ?oc=5",
           "desc": "",
-          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for November 30th",
-          "title_ja": "【今日の運勢】今日は何を食べる？…11月30日の干支別おすすめランチメニュー",
-          "title_zh": "【今日运势】今天吃什么？……11月30日按生肖推荐的午餐菜单"
+          "title_en": "[오늘의 운세] 오늘 뭐 먹지?…12월 1일 띠별 추천 점심메뉴",
+          "title_ja": "[오늘의 운세] 오늘 뭐 먹지?…12월 1일 띠별 추천 점심메뉴",
+          "title_zh": "[오늘의 운세] 오늘 뭐 먹지?…12월 1일 띠별 추천 점심메뉴"
         },
         {
           "title": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\" [영상]",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44eG50QVJzRXVxNGFfMzFLYjZaVDZGR2lhdFE5TjlrNWNDTlRtN2hPd3oySGpSLWFPUjdpUGw5b2pUbVdTQTR0Ry1GdzN3VGl5VER1b2syNTZQZw?oc=5",
           "desc": "",
-          "title_en": "Child hit by serving robot, burned by galbitang (beef rib soup)… \"Lawsuit in progress\" [Video]",
-          "title_ja": "配膳ロボットにぶつかった子どもがカルビタンで火傷…「訴訟中」［動画］",
-          "title_zh": "孩子被服务机器人撞倒，被排骨汤烫伤……“正在起诉”【视频】"
+          "title_en": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\" [영상]",
+          "title_ja": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\" [영상]",
+          "title_zh": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\" [영상]"
         },
         {
-          "title": "100석 넘는데 점심시간 '웨이팅'…강남 직장인 몰리는 곳 [현장+]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBicmNnWG04am8yZEhFN1pwSGpuWXdzRE1EMzhPNmxRWFVXazZYejRHaGFGbXdRRW1yMktoTlFXanFNdUpheDQwT0h1WWJEMjdXNlRWRXVKc3BQdw?oc=5",
+          "title": "[오늘의 운세] 오늘 뭐 먹지?…11월 30일 띠별 추천 점심메뉴",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JT1lBeEtpeDZpTVhKZlFrRWVqWUtZQ2pHTWprM0FEZU95QktnOG1YTEN5VFV6OUc3bENHM1VpN2Z2VV8weFVwZlFoTDFaUmhvWE0xNHJUQlBJdw?oc=5",
           "desc": "",
-          "title_en": "Despite having over 100 seats, there's a 'wait' during lunch hours… A place where Gangnam office workers flock [On-site+]",
-          "title_ja": "100席以上あるのにランチタイムに「待ち時間」…江南の会社員が集まる場所［現場+］",
-          "title_zh": "座位超过 100 个，午餐时间还要“等位”……江南上班族蜂拥而至的地方【现场+】"
+          "title_en": "[오늘의 운세] 오늘 뭐 먹지?…11월 30일 띠별 추천 점심메뉴",
+          "title_ja": "[오늘의 운세] 오늘 뭐 먹지?…11월 30일 띠별 추천 점심메뉴",
+          "title_zh": "[오늘의 운세] 오늘 뭐 먹지?…11월 30일 띠별 추천 점심메뉴"
         }
       ]
     },
@@ -158,28 +133,28 @@
       "site": "https://www.sedaily.com",
       "items": [
         {
-          "title": "롯데웰푸드, 배우 김소현·손준호 부부와 ‘자일리톨’ 광고 캠페인",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5WEhmTUVhdUlWeWNzS0pNUVBKbTU3dXpCajd0WlFZN2xYMUQwTTk2R3VYMWF1MDVBMDR4eWY1Vnd3WnllWVgzZnpWMVN6X0xsNFHSAVNBVV95cUxQTnV1QUdHRmMxb1NOUkdkWV9yM0F3WWNFeHRMTkdZMzdKSVdYMUVKcXlzV1pSRjZJRWpEYVlWd0hHTExLc01rYkpxdHBWbWVIWUQ4SQ?oc=5",
-          "desc": "",
-          "title_en": "Lotte Wellfood's \"Xylitol\" Advertising Campaign with Actors Kim So-hyun and Son Joon-ho",
-          "title_ja": "ロッテウェルフード、俳優のキム・ソヒョンさんとソン・ジュンホさんの夫婦と「キシリトール」の広告キャンペーン",
-          "title_zh": "乐天食品与演员金素贤、孙俊浩夫妇合作开展“木糖醇”广告宣传活动"
-        },
-        {
           "title": "강남 초고가 아파트에서 벌어지고 있는 일…“오토바이 막고 음식은 받고 싶나”",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSTjQzVWFzekFBa0NiVVU1V21tejFfdnRHY3pGOEd4cnB4NEx6bHZaeVRDLUN3Si04WVM0NXJiSDZna292aVNqdWdBcEozcFlBX0HSAVNBVV95cUxNelFGZmNjZzlwZzlNdGlhanJFemJjdkRtMkdhZ1paQ3NlcUhIdFRVSVlNbkd5a3lXaDhTSFdrZ29Vd2NfaWxDUWZOZzk3bGhEamdacw?oc=5",
           "desc": "",
-          "title_en": "What's happening in an ultra-expensive apartment in Gangnam… \"You want to block motorcycles but still receive food deliveries?\"",
-          "title_ja": "江南の超高額マンションで起きていること…「バイクは止めたいのに、料理は受け取りたいのか」",
-          "title_zh": "江南超高价公寓里正在发生的事情……“想拦住摩托车，又想收下外卖？”"
+          "title_en": "강남 초고가 아파트에서 벌어지고 있는 일…“오토바이 막고 음식은 받고 싶나”",
+          "title_ja": "강남 초고가 아파트에서 벌어지고 있는 일…“오토바이 막고 음식은 받고 싶나”",
+          "title_zh": "강남 초고가 아파트에서 벌어지고 있는 일…“오토바이 막고 음식은 받고 싶나”"
         },
         {
           "title": "英 마트 세인즈버리서도 파는 초코파이·새우깡·빼빼로 …해외 판로 넓히는 제과업계",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPSVZoazF6MGdtSllsN2VCYmx3aGYzYUg0VVYtT1VRTlQ1cjhzT3lSUFNobW1QQ1FvbEpfbHN0RzNTd2UtWUhYRU9BSzlQb3ltMnfSAVNBVV95cUxNSDhXTGN2OWtXVTU4UDlmLTZkdXA1Z0RDX014clg2RjJyYy1XY2F3bExfeXNjWTFqVlpvMVZBblFLQzhQMk5pNEVlNTZwMDNzSGkxYw?oc=5",
           "desc": "",
-          "title_en": "Choco Pie, SaeUkkang, and Pepero, which are also sold at Sainsbury's in the UK… The confectionery industry is expanding its overseas markets",
-          "title_ja": "英スーパーのセインズベリーでも売られているチョコパイ・새우깡・ペペロ…海外販路を広げる菓子業界",
-          "title_zh": "在英国的 Sainsbury's 超市也能买到的巧克力派、虾条和百奇……韩国糖果行业正在拓展海外销售渠道"
+          "title_en": "英 마트 세인즈버리서도 파는 초코파이·새우깡·빼빼로 …해외 판로 넓히는 제과업계",
+          "title_ja": "英 마트 세인즈버리서도 파는 초코파이·새우깡·빼빼로 …해외 판로 넓히는 제과업계",
+          "title_zh": "英 마트 세인즈버리서도 파는 초코파이·새우깡·빼빼로 …해외 판로 넓히는 제과업계"
+        },
+        {
+          "title": "“삼겹살 먹을 때 빠지면 섭섭한데”…혈당 걱정된다면 꼭 챙겨 먹어야 할 ‘이것’ [헬시타임]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92TGlhanVnbjRqQ0poUzAzcnJNWFNEaEdFNi1MSUhjanc5QldlaU1TeHI4dFpLN1VXaHJ6dEU4cHRlMTFnVEhSaDZVMlpGd0F0Z2fSAVNBVV95cUxNYjg3TFRzUm13OFNzamJqQTFTanJaOWN0TzNvRklFRlBIOFRCVTQ5YVlVNGgydjVCTnFzWEN4ejlHb25IU08xYWFOZUx2SFU1QmFrcw?oc=5",
+          "desc": "",
+          "title_en": "“삼겹살 먹을 때 빠지면 섭섭한데”…혈당 걱정된다면 꼭 챙겨 먹어야 할 ‘이것’ [헬시타임]",
+          "title_ja": "“삼겹살 먹을 때 빠지면 섭섭한데”…혈당 걱정된다면 꼭 챙겨 먹어야 할 ‘이것’ [헬시타임]",
+          "title_zh": "“삼겹살 먹을 때 빠지면 섭섭한데”…혈당 걱정된다면 꼭 챙겨 먹어야 할 ‘이것’ [헬시타임]"
         }
       ]
     },
@@ -188,28 +163,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
+          "title": "농식품부, '제2의 라면' 육성…차세대 K푸드 수출 지원 3배 확대",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sWWRucjk3Nk5DSmpodG5rZWs3M0hhdnRlbS1tai1JVmRoNklNRUd0Z3FRWDVwYlVmUmhHY2dUUWltbWJuZWF6VndWdVpJVlpVQ0E?oc=5",
+          "desc": "",
+          "title_en": "농식품부, '제2의 라면' 육성…차세대 K푸드 수출 지원 3배 확대",
+          "title_ja": "농식품부, '제2의 라면' 육성…차세대 K푸드 수출 지원 3배 확대",
+          "title_zh": "농식품부, '제2의 라면' 육성…차세대 K푸드 수출 지원 3배 확대"
+        },
+        {
+          "title": "춘천시, 내달 2일 푸드테크 포럼…농식품 산업화 모색",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55cUxGZ2l5SHZWak1RVU9INUdXS01yd1podlE4NWJ3SWt1OWs5TVcyYkx2aF92d2puUDdmOFpWYk8zYXFqaWkxS1NBQ3J0a0ppNHc?oc=5",
+          "desc": "",
+          "title_en": "춘천시, 내달 2일 푸드테크 포럼…농식품 산업화 모색",
+          "title_ja": "춘천시, 내달 2일 푸드테크 포럼…농식품 산업화 모색",
+          "title_zh": "춘천시, 내달 2일 푸드테크 포럼…농식품 산업화 모색"
+        },
+        {
           "title": "IBK투자증권 “현대그린푸드, 1500억 메디굿파트너스 인수 합리적”",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YUjNQTHZsQUZKanBBcXV3enN2VVF1c1NKNzFSSElVcWxveHFKeW9qN0xLSEdoX0dJUmZRUHd5VHdKVWhUUmp6V2lxeUpZV1ZJSnc?oc=5",
           "desc": "",
-          "title_en": "IBK Investment & Securities: “Hyundai Green Food's Acquisition of MediGood Partners for 150 Billion KRW Is Reasonable”",
-          "title_ja": "IBK投資証券「現代グリーンフード、1,500億ウォンのMEDI GOOD PARTNERS買収は合理的」",
-          "title_zh": "IBK投资证券公司：“现代绿色食品以 1500 亿韩元收购 Medigood Partners 是合理的”"
-        },
-        {
-          "title": "K푸드 글로벌 성장거점 '중남미' 뜬다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfM0FMWG1IcDlPN0lWa2ZDbDB4Z1d2LVZBSEotWmFqd205NXZ3U05GUlNfd0NPUE92YnlZNkRlN2dJbGljVWpJbjhMcFV0Sk12Q0lvNHJn?oc=5",
-          "desc": "",
-          "title_en": "\"Latin America\" emerges as a global growth hub for K-Food",
-          "title_ja": "Kフードのグローバル成長拠点「中南米」が注目される",
-          "title_zh": "“拉丁美洲”成为韩式美食的全球增长枢纽"
-        },
-        {
-          "title": "\"이제 사치스러운 음식이 됐네\"…금값 된 겨울 별미 도루묵",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lRmRQOVRmRGRUdkMyQnpOV3RQNS1nQTgxY2M4c1F2akFCanJCNVQwdk5Yd0RCdmVBMFEwd0NMR2RobXFLQXhGbklBVlpQUzVIMmc?oc=5",
-          "desc": "",
-          "title_en": "\"It has become a luxurious food now\"... The winter delicacy, sandfish, has become as expensive as gold.",
-          "title_ja": "「もう高級な食べ物になったね」…金の値打ちがついた冬の珍味、カナガシラ",
-          "title_zh": "“现在成了奢侈品了”……冬日美食鲱鱼身价堪比黄金"
+          "title_en": "IBK투자증권 “현대그린푸드, 1500억 메디굿파트너스 인수 합리적”",
+          "title_ja": "IBK투자증권 “현대그린푸드, 1500억 메디굿파트너스 인수 합리적”",
+          "title_zh": "IBK투자증권 “현대그린푸드, 1500억 메디굿파트너스 인수 합리적”"
         }
       ]
     },
@@ -221,25 +196,25 @@
           "title": "활동량 줄어드는 겨울철, “3가지 식품으로 혈당 관리하세요”",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BR2JwVHIxUWNrYU9EOUFPVXVkbi10b1VwY2ZPUUF0ZUR0di02WEdRQzZtbENXa19VenJQb3hKUnNqM09yTEd6cDBhQU84X1BNZk5oQXZ6TQ?oc=5",
           "desc": "",
-          "title_en": "In winter, when activity levels decrease, \"Manage your blood sugar with these 3 foods\"",
-          "title_ja": "活動量が減る冬は、「3つの食品で血糖値を管理しましょう」",
-          "title_zh": "在活动量减少的冬季，“用三种食物来管理血糖”"
+          "title_en": "활동량 줄어드는 겨울철, “3가지 식품으로 혈당 관리하세요”",
+          "title_ja": "활동량 줄어드는 겨울철, “3가지 식품으로 혈당 관리하세요”",
+          "title_zh": "활동량 줄어드는 겨울철, “3가지 식품으로 혈당 관리하세요”"
         },
         {
-          "title": "‘국중박’ 특별전을 메뉴에…이디야, 특화메뉴 2종",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84b0xpc3ZHeFBKeHBDR1JoVUNvZ3RPZlJGMkpYdi04Yi1iWVktMlhJNVRpSjdPOUQ2a1RfbnoxZFVzMlBDd010UTRkcG81MHBBVTBNUS0wTQ?oc=5",
+          "title": "“가루쌀 빵 맛있어요”…‘가루쌀 제빵왕’ 3대장은?",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BYVBfYURBaW1PVGRYU2hwT2V2VTluUG9xS05QWkJiQm4wZkN4dFBoelJTZk1ULUxoUjVHTElXbU5HWW9nZ29Ob0ZQZjVwUXRKMGtjRUJudw?oc=5",
           "desc": "",
-          "title_en": "‘National Museum of Korea’ special exhibition on the menu… Ediya, two special menus",
-          "title_ja": "「国宝展」特別展をメニューに…EDIYA、特別メニュー2種",
-          "title_zh": "“国中博”特别展菜单……伊迪雅推出两款特色菜单"
+          "title_en": "“가루쌀 빵 맛있어요”…‘가루쌀 제빵왕’ 3대장은?",
+          "title_ja": "“가루쌀 빵 맛있어요”…‘가루쌀 제빵왕’ 3대장은?",
+          "title_zh": "“가루쌀 빵 맛있어요”…‘가루쌀 제빵왕’ 3대장은?"
         },
         {
           "title": "미국육류수출협회, ‘딜리버리위크 시즌3’ 연다…580여개 매장 참여",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vLTNpeDBlQ0ZPQWRla0psY3pTcFU0WklXN0tCa1FSR3lfLTRVcjRnbHQ5b1N4NkVKdmowaThablF6TE5xajI4czdwYUY0d0RSS1BDdVhEOA?oc=5",
           "desc": "",
-          "title_en": "The U.S. Meat Export Federation launches \"Delivery Week Season 3\"... Over 580 stores participate",
-          "title_ja": "米国食肉輸出協会が「デリバリーウィーク シーズン3」を開催…580店以上が参加",
-          "title_zh": "美国肉类出口协会举办“外卖周第 3 季”……580 多家门店参与"
+          "title_en": "미국육류수출협회, ‘딜리버리위크 시즌3’ 연다…580여개 매장 참여",
+          "title_ja": "미국육류수출협회, ‘딜리버리위크 시즌3’ 연다…580여개 매장 참여",
+          "title_zh": "미국육류수출협회, ‘딜리버리위크 시즌3’ 연다…580여개 매장 참여"
         }
       ]
     }
