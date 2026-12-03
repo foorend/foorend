@@ -1,10 +1,26 @@
 {
-  "lastUpdated": "2026-12-02T12:54:12Z",
+  "lastUpdated": "2026-12-03T17:01:56Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
       "site": "https://www.restaurantbusinessonline.com/",
       "items": [
+        {
+          "title": "Paul Brown helped start Inspire Brands in one environment. He leaves in another",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGxFQnNjU044VE1Id1NVZXlGNEhmNjdZdDI2djNvdmZiZjZmX2Vua0NBRk5pcm91UlJobGQ5OEpfbVFfNzRoYjBKTGJ2dHNVYUNLOFN2dU1nZjVRNUxDZXRsdXJmbkZzczVLNndETjY0TlU5QjNGb2dCa080N3pGZU0yZXJQU09UYXlFOU1NbnpGZjFKdjJUV29vNTFKQ0JSTElsMW13VzFfLVE2QnV1S3BCNi1LRkNpYUFz?oc=5",
+          "desc": "",
+          "title_ko": "폴 브라운은 한 환경에서 Inspire Brands를 설립하는 데 기여했습니다. 그는 다른 환경에서 떠납니다.",
+          "title_ja": "ポール・ブラウン氏は、ある環境下でInspire Brandsの立ち上げに貢献しました。彼は別の環境で退職します",
+          "title_zh": "Paul Brown 在一种环境下帮助创立了 Inspire Brands。他离开时，环境已然不同"
+        },
+        {
+          "title": "McDonald's is opening more restaurants than ever. They're not meeting expectations",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjZsdXE2VVBtN2ZZbDE2b3MxSmt6cEVLQ2NCVndTTUFVOWNmMXl6dFRwYTdNdHduQW1VWGdFcXVSbS1RbXdWTm5qaUdWSUhDVDk3bVBCZ1ZBTGY3eUxaSzc4b1F0MmRtNTlQb3lyNFRfZjhVTzRRbHlKSXFHZU90aVVOSEVRQTNvOGdTN2pEY1IyclA5Rzc5LXMxZFZhcHNLRmt5RHQyLXpBZDNtdG56dDRfcUgtT0JaRmc?oc=5",
+          "desc": "",
+          "title_ko": "맥도날드는 그 어느 때보다 많은 매장을 열고 있습니다. 기대에 부응하지 못하고 있습니다.",
+          "title_ja": "マクドナルドはこれまで以上に多くの店舗をオープンしています。期待に応えていない",
+          "title_zh": "麦当劳正在开设比以往任何时候都多的餐厅。他们没有达到预期"
+        },
         {
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
@@ -12,22 +28,6 @@
           "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
           "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
           "title_zh": "研究发现，全国一半的中餐厅已经关门"
-        },
-        {
-          "title": "Franchisees are behind some iconic menu items",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGtHZFIwR29LV05ySlVERWtkYVRpOXRLVTdPOS1qTVd5VnFnTjNLaXozVWZJMk1VT0t5RFA2ZmNvTExUT3lCTC1LZXVFSUhFYWhaZHB4T281Z0tlSDRTZWFSUEhCV2NXelR3N2JWdGQtblk4Q0FCbkdycmFyZnptX3o2cFk5QnBqS3piNkZDSVdRV014T0M4?oc=5",
-          "desc": "",
-          "title_ko": "프랜차이즈 가맹점은 일부 상징적인 메뉴 아이템을 선보이고 있습니다.",
-          "title_ja": "フランチャイズ加盟店が考案した象徴的なメニュー商品もあります",
-          "title_zh": "一些标志性菜单餐点由加盟商提供"
-        },
-        {
-          "title": "All of a sudden, QR codes are everywhere",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUg2YVZ3WGwyWF9OcG9PWDJFbkdidllreEplaVZDUVh6WDc2VzRMQk5RdkpEYk1hQU1EV19aRVhaUkNwNnpYOHVXRDVfQnhtRGpiLXZFU3g4WXB0bm1RMGppaWRrbGxiSlpTNm5RVTlDVTJIRUUwdU9HUWNJUno5R3ExMFBLTk9mTHc?oc=5",
-          "desc": "",
-          "title_ko": "갑자기 QR 코드가 어디에나 등장하기 시작했습니다.",
-          "title_ja": "突然、QRコードがどこにでも登場するようになりました",
-          "title_zh": "突然之间，二维码无处不在"
         }
       ]
     },
@@ -40,7 +40,7 @@
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hSlp2WGZ2VDJNb0dBNlJPc0VDN1dlVVNPcG81M1k1VkRuM1ZFTkoxX2lEMTg5aDRYRGdtLUhDaXAxejdNaW1B?oc=5",
           "desc": "",
           "title_ko": "식품 뉴스 및 트렌드",
-          "title_ja": "フードニュースとトレンド",
+          "title_ja": "フードニュース＆トレンド",
           "title_zh": "美食资讯与潮流"
         },
         {
@@ -52,12 +52,12 @@
           "title_zh": "诉讼称墨西哥啤酒Tecate实际上是在荷兰酿造的"
         },
         {
-          "title": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
+          "title": "'McBroken' Website Tells McFlurry Fans the Status of Every McDonald's Ice Cream Machine in Real Time",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOENiSW9IR2xIaG9BNkhpYnhEWTNmNVQ1VEhkXzh4a2Z3bWZ5a1UwSDY1Q1RUU0pPZUV2WDZBazJHSUNnTVNuWE02VlZLYVY0RTNGWVpmVl9PWjVrYUpNLXBrM0JMMWlrblZVanlYWEhzdFBycVp6Sml4R2NrTTd0MTJtejNZZw?oc=5",
           "desc": "",
-          "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
-          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前にぜひお買い求めください。",
-          "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
+          "title_ko": "'McBroken' 웹사이트가 맥플러리 팬들에게 모든 맥도날드 아이스크림 기계의 상태를 실시간으로 알려줍니다.",
+          "title_ja": "「McBroken」ウェブサイトが、マックフルーリーのファンにすべてのマクドナルドのソフトクリームマシンの稼働状況をリアルタイムで知らせる",
+          "title_zh": "“McBroken”网站实时向麦旋风爱好者告知每台麦当劳冰淇淋机的状态"
         }
       ]
     },
@@ -69,9 +69,9 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "요리에 영감을 받은 Kitchensurfing의 사무실 내부. Kitchensurfing은 개인 셰프와 파티 호스트를 연결해주는 스타트업입니다.",
-          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_ko": "요리에서 영감을 받은 Kitchensurfing의 사무실 내부. Kitchensurfing은 개인 셰프와 파티 호스트를 연결해주는 스타트업입니다.",
+          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
+          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
@@ -79,15 +79,15 @@
           "desc": "",
           "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
           "title_ja": "食料保護主義：各国が安全保障やインフレ抑制のために輸出を制限",
-          "title_zh": "粮食保护主义：各国为保障粮食安全、控制通胀而限制出口"
+          "title_zh": "粮食保护主义：各国出于安全考虑限制出口，以控制通胀"
         },
         {
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 덱을 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -96,28 +96,28 @@
       "site": "https://www.eater.com/trends",
       "items": [
         {
+          "title": "The Anti-ICE Supper Club is Selling Out Dinners Across the Country",
+          "link": "https://www.eater.com/pre-shift/1005868/anti-ice-supper-club-roads-kingdoms-pre-shift",
+          "desc": "This is an excerpt from Pre Shift, our newsletter for the hospitality industry. Subscribe for more perspectives like this in your inbox. Since January",
+          "title_ko": "Anti-ICE Supper Club이 전국적으로 저녁 식사를 매진시키고 있습니다.",
+          "title_ja": "Anti-ICE Supper Clubが全米でディナーを完売",
+          "title_zh": "Anti-ICE Supper Club的晚餐在全国各地售罄"
+        },
+        {
+          "title": "The Best Cocktail Glasses to Give as Gifts",
+          "link": "https://www.eater.com/24383384/best-cool-cocktail-glasses",
+          "desc": "We are living in a renaissance of incredible cocktail glasses. Maybe it’s just that the internet has given folks more access to some of the best uniqu",
+          "title_ko": "선물로 주기 좋은 최고의 칵테일 잔",
+          "title_ja": "ギフトに最適なカクテルグラス",
+          "title_zh": "最适合作为礼物的鸡尾酒杯"
+        },
+        {
           "title": "Three Days in Phoenix, Fueled by Very Good Coffee",
           "link": "https://www.eater.com/dining-out/1001721/itinerary-three-days-of-phoenix-coffee",
           "desc": "This city has always had a strong sense of itself. Mexican and Indigenous cooking, innovative fine dining, desert architecture, a serious art scene, a",
           "title_ko": "매우 맛있는 커피를 마시며 보낸 피닉스에서의 3일",
           "title_ja": "とてもおいしいコーヒーに支えられたフェニックスでの3日間",
-          "title_zh": "在菲尼克斯度过三天，靠着非常好的咖啡提神"
-        },
-        {
-          "title": "The Coolest, Tastiest Stuff for Curating a Chic Grazing Table",
-          "link": "https://www.eater.com/holiday-gift-guides/1005359/best-snacks-and-plates-for-holiday-grazing-table",
-          "desc": "I’m a proud holiday grazer. At any other time of the year, I’d be delighted to receive a preportioned plate of food from a dinner host, partner, frien",
-          "title_ko": "세련된 그레이징 테이블을 꾸미기 위한 가장 멋지고 맛있는 아이템",
-          "title_ja": "おしゃれなグラージングテーブルを演出するための、最高にクールで美味しいアイテム",
-          "title_zh": "打造时尚餐桌的超酷、超美味美食"
-        },
-        {
-          "title": "How to Make a Devastatingly Perfect Holiday Grazing Spread",
-          "link": "https://www.eater.com/holidays/1005314/grazing-table-tips-from-experts",
-          "desc": "When I was growing up, one of my favorite things my mother would make me to eat was something she called a “Surprise Snack Tray.” While I now see that",
-          "title_ko": "놀라울 정도로 완벽한 연말연시 안주 플레이팅 만드는 법",
-          "title_ja": "絶妙なホリデーの軽食の盛り合わせを作る方法",
-          "title_zh": "如何制作令人惊艳的完美节日拼盘"
+          "title_zh": "在菲尼克斯度过三天，靠着非常好的咖啡提神醒脑"
         }
       ]
     }
@@ -128,12 +128,12 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "파라다이스, 프랑스 외교 심장부에 차려진 우리 골목 밥상…닭강정·한우순대 동났다",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BaTh1UjlnNHJZeWNsWEZ5RDBkWm5XZTB4dlI0T3E2N21NQ0dsVzVWM3FXQjV2YVpnYUJrWDRyNkNGcXl0NjEzVTd1V0F5N0FKSUFLVDFwOFNUdw?oc=5",
+          "title": "동원F&B 김성용 대표, 부회장 승진…후임에 정문목 동원홈푸드 대표 내정",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIYzF6T2lHQXlKVnBEYlYtb0NYNVk0NHBfRWZxWnVoQ3lHNExnVWxFbTd1SzNJOTNKMzQxNjE1UmI3ZE9EN1hhQ1drR0RlM2RFTENmWWZIZGJtdw?oc=5",
           "desc": "",
-          "title_en": "Paradise, our street food stand set up in the heart of French diplomacy… Dakgangjeong (Korean fried chicken) and Hanwoo Sundae (Korean blood sausage made with beef) are sold out.",
-          "title_ja": "パラダイス、フランス外交の中心地に用意された私たちの屋台の食卓…タッカンジョン（甘辛い味付けの鶏の唐揚げ）・韓牛スンデ（韓国のソーセージ）が売り切れに",
-          "title_zh": "天堂，我们设在法国外交核心地带的小巷餐桌……炸鸡块和韩牛血肠都卖光了。"
+          "title_en": "Dongwon F&B CEO Seong-yong Kim Promoted to Vice Chairman… CEO Moon-mok Jeong of Dongwon Home Food Appointed as His Successor",
+          "title_ja": "ドンウォンF&Bのキム・ソンヨン代表、副会長に昇進…後任にドンウォン・ホームフードのチョン・ムンモク代表が内定",
+          "title_zh": "东远F&B金成勇代表晋升为副会长……东远Homefood郑文默代表被内定为继任者"
         },
         {
           "title": "'K콘텐츠 등용문' 넷플릭스, 뷰티·푸드 수출길도 연다",
@@ -141,15 +141,15 @@
           "desc": "",
           "title_en": "Netflix, the 'Gateway to K-Content,' also opens up export opportunities for beauty and food products",
           "title_ja": "「Kコンテンツの登竜門」Netflixがビューティー・フードの輸出ルートも開拓",
-          "title_zh": "“韩流内容登龙门”Netflix，也为美容和食品开辟了出口渠道"
+          "title_zh": "“韩流内容登龙门”Netflix，也为美容和食品开辟了出口之路"
         },
         {
-          "title": "어설랑어묵, 아이가 먹을 건강한 어묵 만들려…명태살까지 엄마가 직접 골랐다",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTTBjZ1piR1VUVHNNazZPSDBGTjZ1My1kYjh1TnpHMWo2VFpsaWc5N2tlVE1FM3FUVk45ZldHLV9yNFhwWDZaSzVFWXUwMThSWVNyVG1kUXFuZw?oc=5",
+          "title": "\"담임 선생님, 임신하면 안 됩니다\"…학부모의 기막힌 요구",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zcWYweG9rOVdNQWFtUzg3a2ZsVk9acHR4LXJpR1pUYzMwWVVWczlZV2VqT09pWUljcWZZMGZDMzJUQ0xmbGxvRUxzOG9wWTA2MHBrdnJxOWVndw?oc=5",
           "desc": "",
-          "title_en": "Eoseollang Fish Cake: I wanted to make healthy fish cakes for my child to eat… My mom even personally selected the pollack meat.",
-          "title_ja": "アソルランおでん、子どもが食べる健康的なおでんを作ろうと思って…スケトウダラの身までお母さんが直接選んだ。",
-          "title_zh": "鱼饼品牌“어설랑어묵”（意为“不那么好的鱼饼”），为了制作适合孩子食用的健康鱼饼……妈妈甚至亲自挑选明太鱼肉。"
+          "title_en": "\"Teacher, you mustn't get pregnant…\" A parent's outrageous demand",
+          "title_ja": "「担任の先生、妊娠しないでください」…保護者のとんでもない要求",
+          "title_zh": "“班主任，您不能怀孕”……家长提出的令人啼笑皆非的要求"
         }
       ]
     },
@@ -157,6 +157,14 @@
       "label": "서울경제",
       "site": "https://www.sedaily.com",
       "items": [
+        {
+          "title": "“좋아하는 음식에 돈도 걸었다”…워런 버핏의 남다른 식습관과 투자 인생",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvZ1FCUVJxMXhyRUJwSWRYM211ZGk3NFNndDlMc05ldWdybHkwY3hPa0tZeEFYdFZoZkxGTVJZRGo1RnI0QWNac08zSU9rOXhpaUHSAVNBVV95cUxPVHk0SDFDT1VpZnZ6aXl0TktLSTFRTWRfSFpOclBpbVR3M3lTbThuNThvMU41RjhCTXNqY1BxMkgyaE5NaENRVzFjWkNWRy1oZlJMQQ?oc=5",
+          "desc": "",
+          "title_en": "“I even bet money on my favorite food”… Warren Buffett's unique eating habits and investment life",
+          "title_ja": "「好きな食べ物にもお金を賭けた」…ウォーレン・バフェットの変わった食習慣と投資人生",
+          "title_zh": "“我也把钱押在了我最喜欢的食物上”……沃伦·巴菲特与众不同的饮食习惯和投资生涯"
+        },
         {
           "title": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EUUFrTHo2SDZ1b0czc3oyTEtxcENWTmRqcjZBOWlLbnpoZTdXNm1GcGN3Y0oxV2lQWHVieGZabjJ6OF93U0hlVHFEUElpd2FjZlHSAVNBVV95cUxOX0dnZFluclBQSG1BRXdZeVJPWWsxblhfZl9sOFlyT21rU3d0OXRKQU1TUzZMLWw4UWNqc0VUUGFQeEZpc2FOeFpZOXhxcGtfaGQ5bw?oc=5",
@@ -171,15 +179,7 @@
           "desc": "",
           "title_en": "Reverse Direct Purchase Exports Gain Momentum Thanks to the Popularity of K-Beauty and K-Food",
           "title_ja": "Kビューティー・Kフードの人気に逆直送輸出が「追い風」",
-          "title_zh": "K-Beauty和美食的受欢迎程度为跨境出口“插上翅膀”"
-        },
-        {
-          "title": "“으 마늘 냄새 나” 기겁하더니 정말 잘 팔린다…요즘 美 대형마트 점령한 K김치의 성장",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVzJqcFhnNkFNbUhXQlVEdTNkWnlFeUFsWnFoZHVzWnYwVmx5Qm1KYXF2dk5PeXJraG40NFYyYk50VmxHUVE5U2J6b1R4LWNVYWfSAVNBVV95cUxPY3VXVVVVWEFyalNOTWpveUNIeWhLSzdzMTRlSHAzdXpYYzJIWHRhTGZlUjVCbUpQUjU1NDFHZXNRV2c3dWszNzBsUHFTRG1JUC1uRQ?oc=5",
-          "desc": "",
-          "title_en": "\"Ugh, it smells like garlic.\" People are shocked, but it's really selling well… The rise of Korean kimchi, which has taken over major U.S. supermarkets these days.",
-          "title_ja": "「うわ、ニンニク臭い」と嫌がられたのに、本当に良く売れている…最近、米国の大型スーパーを席巻しているKキムチの成長",
-          "title_zh": "“哎呀，有大蒜味。”虽然有人闻到味道就吓得退避三舍，但韩国泡菜却卖得非常好……如今，韩国泡菜正在席卷美国的各大超市。"
+          "title_zh": "K-Beauty和K-Food的火爆为跨境电商出口插上“翅膀”"
         }
       ]
     },
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
-          "title": "세븐일레븐, 14찬 도시락·왕김밥 등 대용량 간편식 출시",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zaUxZYWg1Tm9HWGgwaFIzZVBQQUxpR0lmVVp3Ukc2b3J4N1NwX01kclpMQmczVGM0SUlXdDB6VkI0LUdQUDRBbGxYQ3hRcjhVeGc?oc=5",
+          "title": "\"6살 아이처럼 먹는다\"…투자에도 반영된 버핏의 정크푸드 사랑",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEQjRxUnlRUnlYZ0gtaHBCSWVUWTI3d1lLWnZ0WWxBVlZyNWxEdjZBS2hWVk5sNE5adVdqQ05xVmU0VU1LdTBrcWYzalFVMnF0QUE?oc=5",
           "desc": "",
-          "title_en": "7-Eleven launches large-portion convenience foods such as 14-item lunch boxes and jumbo kimbap",
-          "title_ja": "セブン-イレブン、14品のおかずが入ったお弁当や特大キンパなど大容量の簡便食品を発売",
-          "title_zh": "7-Eleven推出14道菜便当、超大份紫菜包饭等大份量简餐"
+          "title_en": "\"He eats like a 6-year-old\"... Buffett's love for junk food is also reflected in his investments.",
+          "title_ja": "「6歳の子供みたいに食べる」…投資にも反映されたバフェットのジャンクフード愛",
+          "title_zh": "“像6岁的孩子一样吃东西”……巴菲特对垃圾食品的热爱也反映在他的投资中"
         },
         {
-          "title": "외국인들마저 “음식은 전라도여”…전남광주 먹거리 수출 2년연속 10억弗 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNTzE3bHMweHBiZko1eDJNU2ptTnI2dXlsQ29vVjZFei1DbFU4U1oxeVZueXJjVGJOME15Mmw3OUdqUzZ0dEE?oc=5",
+          "title": "[게시판] NS홈쇼핑, 푸드페스타로 익산시장 표창 수상",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wMmVxMXFUYzB1MTNtSEl0c1RUcHdBbXJvVUJPc1lYNkhFTFN5YUM0RDFuUmhpaXpKYjBOSjZHNnBXYVY5MWVWTXFNQU1aM0Z3bUE?oc=5",
           "desc": "",
-          "title_en": "Even foreigners say, \"The food is from Jeollanam-do.\" Jeollanam-do Gwangju is on the verge of achieving $1 billion in food exports for the second consecutive year.",
-          "title_ja": "外国人さえも「食べ物は全羅道だ」…全南・光州の食料品輸出が2年連続で10億ドル目前に",
-          "title_zh": "就连外国人也说“美食在全罗道”……全南光州的美食出口额连续两年即将突破 10 亿美元"
+          "title_en": "[Bulletin Board] NS HomeShopping Receives Award from the Mayor of Iksan for Food Festa",
+          "title_ja": "【掲示板】NSホームショッピング、フードフェスタで益山市長表彰を受賞",
+          "title_zh": "[公告板] NS HomeShopping因举办美食节而荣获益山市长表彰"
         },
         {
-          "title": "'하이서울 인증' 덕에…피지컬AI·환경자원 플랫폼·K푸드 해외로",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1TZmk1WDBpcVRfbGtuMXdqb01EYU1PX3BvQ3RmYXJKWWVlRVpCTmxsWGNOaVRsU1JvcXhvVWo4dThKOUNkMGc?oc=5",
+          "title": "“김치는 중국음식”…한국서 공분 산 중국 유명 여성 ‘충격 근황’",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5McjBVVlQwSml6OE9KQTJvZHp0QVdYaFljOXZvRkQyU1VtX2tjT0hqR1ZIZ1FQRmtSejhHS0VDSUtyZ1JyZzFFY3JzWkpRWmFUalE?oc=5",
           "desc": "",
-          "title_en": "Thanks to the 'Hi Seoul Certification'… Physical AI, Environmental Resources Platform, and K-Food are heading overseas.",
-          "title_ja": "「ハイソウル認証」のおかげで…フィジカルAI・環境資源プラットフォーム・Kフードが海外へ",
-          "title_zh": "得益于“嗨首尔认证”……物理AI、环境资源平台、K-Food走向海外"
+          "title_en": "“Kimchi is Chinese food”… The “shocking recent news” about a famous Chinese woman who sparked outrage in Korea",
+          "title_ja": "「キムチは中華料理」…韓国で怒りを買った中国の有名女性の「衝撃の近況」",
+          "title_zh": "“泡菜是中国菜”……在中国颇有名气的女性在韩国引发众怒，其“令人震惊的近况”"
         }
       ]
     },
@@ -218,12 +218,20 @@
       "site": "https://www.realfoods.co.kr",
       "items": [
         {
-          "title": "활동량 줄어드는 겨울철, “3가지 식품으로 혈당 관리하세요”",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BR2JwVHIxUWNrYU9EOUFPVXVkbi10b1VwY2ZPUUF0ZUR0di02WEdRQzZtbENXa19VenJQb3hKUnNqM09yTEd6cDBhQU84X1BNZk5oQXZ6TQ?oc=5",
+          "title": "유럽 푸드테크, 대체식품 넘어 원료·공정 개선으로",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BdXV1Y0RPbkVZMHVKcWNKVVlpb2ZPUC1GUENHUl9tV2J1U0ZLVGRHa1N3ek53aXdtd1E2X3Q0NkgtVThZOFU5MGRFcUg3SURQYmtlaGRtNA?oc=5",
           "desc": "",
-          "title_en": "In winter, when activity levels decrease, \"Manage your blood sugar with these 3 foods\"",
-          "title_ja": "活動量が減る冬は、「3つの食品で血糖値を管理しましょう」",
-          "title_zh": "在活动量减少的冬季，“用三种食物来管理血糖”"
+          "title_en": "European food tech: Beyond alternative foods to improving ingredients and processes",
+          "title_ja": "ヨーロッパのフードテック、代替食品を超えて原料・工程の改善へ",
+          "title_zh": "欧洲的食品科技：超越替代食品，着眼于原料和工艺的改进"
+        },
+        {
+          "title": "캐러멜에 된장을?…스와이시 이은 ‘스위마미’ 트렌드",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51RktZLXktWThuaTB4NVFHX0pzWXlQVncxa2lMNVEtQTNuYkFNcVB1T2JkQjZYNWdIaExqQm1QMTViR1RSSWxTVzdRcmtocnNPbFZNV0l2cw?oc=5",
+          "desc": "",
+          "title_en": "Miso in caramel?... The \"Swymami\" trend following \"Swicy\"",
+          "title_ja": "キャラメルに味噌を？…「スワイシー」に続く「スウィマミ」トレンド",
+          "title_zh": "在焦糖里加味噌？……“Swicy”之后的“Swumami”潮流"
         },
         {
           "title": "버번 ‘블랑톤’, 면세점에서도 만난다",
@@ -232,14 +240,6 @@
           "title_en": "Bourbon \"Blanton's\" is also available at duty-free shops.",
           "title_ja": "バーボン「ブラントン」、免税店でも出会える",
           "title_zh": "波本威士忌“布兰顿”也可在免税店买到"
-        },
-        {
-          "title": "“가루쌀 빵 맛있어요”…‘가루쌀 제빵왕’ 3대장은?",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BYVBfYURBaW1PVGRYU2hwT2V2VTluUG9xS05QWkJiQm4wZkN4dFBoelJTZk1ULUxoUjVHTElXbU5HWW9nZ29Ob0ZQZjVwUXRKMGtjRUJudw?oc=5",
-          "desc": "",
-          "title_en": "\"Bread made with powdered rice is delicious\"... Who are the top three \"Powdered Rice Baking Kings\"?",
-          "title_ja": "「米粉パンはおいしい」…「米粉パン職人の神」3人は？",
-          "title_zh": "“米粉面包很好吃”……“米粉烘焙王”的三大冠军是谁？"
         }
       ]
     }
