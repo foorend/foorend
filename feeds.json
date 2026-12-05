@@ -1,33 +1,33 @@
 {
-  "lastUpdated": "2026-12-05T11:32:51Z",
+  "lastUpdated": "2026-12-05T19:57:07Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
       "site": "https://www.restaurantbusinessonline.com/",
       "items": [
         {
-          "title": "McDonald's is opening more restaurants than ever. They're not meeting expectations",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjZsdXE2VVBtN2ZZbDE2b3MxSmt6cEVLQ2NCVndTTUFVOWNmMXl6dFRwYTdNdHduQW1VWGdFcXVSbS1RbXdWTm5qaUdWSUhDVDk3bVBCZ1ZBTGY3eUxaSzc4b1F0MmRtNTlQb3lyNFRfZjhVTzRRbHlKSXFHZU90aVVOSEVRQTNvOGdTN2pEY1IyclA5Rzc5LXMxZFZhcHNLRmt5RHQyLXpBZDNtdG56dDRfcUgtT0JaRmc?oc=5",
-          "desc": "",
-          "title_ko": "맥도날드는 그 어느 때보다 많은 레스토랑을 열고 있습니다. 맥도날드는 기대에 부응하지 못하고 있습니다.",
-          "title_ja": "マクドナルドはこれまで以上に多くの店舗をオープンしています。期待に応えていない",
-          "title_zh": "麦当劳正在开设的餐厅数量比以往任何时候都多。他们没有达到预期"
-        },
-        {
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
+          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
           "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
           "title_zh": "研究发现，全国一半的中餐厅已经关门"
         },
         {
-          "title": "Yum Brands waves the white flag on Pizza Hut",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaDU2WVM4WHJ0ZVhTWjdNZjJPN2V6cUUwZTQyeHcwOWxxN2ZyNUVMQTc4Z1I3QkpkQW5iLTNfTlFwSXlJaWlzX3hicWZhWWRydWpPeldqYmVlNnp5VlVPRWdrRUR0NS1wdVd6aXBnOENMb3MwMWJuQlJ4dWJZOFB4WEFRRE5xeXZzdWVCbg?oc=5",
+          "title": "Franchisees are behind some iconic menu items",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGtHZFIwR29LV05ySlVERWtkYVRpOXRLVTdPOS1qTVd5VnFnTjNLaXozVWZJMk1VT0t5RFA2ZmNvTExUT3lCTC1LZXVFSUhFYWhaZHB4T281Z0tlSDRTZWFSUEhCV2NXelR3N2JWdGQtblk4Q0FCbkdycmFyZnptX3o2cFk5QnBqS3piNkZDSVdRV014T0M4?oc=5",
           "desc": "",
-          "title_ko": "Yum Brands, 피자헛에 백기 흔들다",
-          "title_ja": "Yum Brandsがピザハットで白旗を掲げる",
-          "title_zh": "Yum Brands在必胜客上举起白旗"
+          "title_ko": "프랜차이즈 가맹점은 일부 상징적인 메뉴 아이템을 선보이고 있습니다.",
+          "title_ja": "フランチャイズ加盟店が考案した象徴的なメニュー商品もあります",
+          "title_zh": "一些标志性菜单餐点由加盟商提供"
+        },
+        {
+          "title": "DoorDash changes how it calculates fees for consumers",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzZWOG9hTjBVbmxKN2lQaXFZUmJVeUZubUxQRVhKNzhpTkQ2VEFUNnVsZ2lqbkt1Qk1WQkw1c0VFSVpPanhvVkQ1aGp0SFFKXzd4VUtWVlF1OGllb3R1R0ZWYU0zM2drNlZRcWo3QzRnWkRTN0J1dGFFbkdoVkRqR2R1ZEl5TWdEODllak9qcWwtMTZMU3J3Q3loNUhYZw?oc=5",
+          "desc": "",
+          "title_ko": "DoorDash, 소비자에게 부과하는 수수료 산정 방식 변경",
+          "title_ja": "DoorDash が注文者への手数料の計算方法を変更",
+          "title_zh": "DoorDash 更改了向消费者收取费用的计算方式"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
           "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
-          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前に手に入れましょう。",
+          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前にぜひお買い求めください。",
           "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
         }
       ]
@@ -69,8 +69,8 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
-          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
           "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办方联系起来"
         },
         {
@@ -78,7 +78,7 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeG50UmstalFNc09tRzVFN1A1dDBWdG9DdDd5TTlUSzFuS0YySWpRRW1YU2IxalN2Uy1SWXNoVng4eEhvWU5zRWJmbjFMcnJ2WGVfWE03OTc3WjVpUmRFUWRVU0FyYXBvMUlSUVhfYzYyMXZwcVM5WHR0UDk0eFQ0ZnNYNVlCYVVCZHp1UzRYSmVITGNqYUdDTVpXZ0NlcEYzY3dnLUpheGMtdDZBUHkza0pZOHVzUnBhYUpV?oc=5",
           "desc": "",
           "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
-          "title_ja": "食料保護主義：各国が安全保障やインフレ抑制のために輸出を制限",
+          "title_ja": "食料保護主義：各国が安全保障とインフレ抑制のために輸出を制限",
           "title_zh": "粮食保护主义：各国出于安全考虑限制出口，以控制通胀"
         },
         {
@@ -100,7 +100,7 @@
           "link": "https://www.eater.com/holidays/1006517/cool-food-gift-ideas-from-experts",
           "desc": "A gift is a pretty magical object because it not only serves as a kind gesture, but is also instilled with the taste and intentionality of its giver. ",
           "title_ko": "음식 분야의 멋진 사람들 7명이 말하는 지금까지 받은 최고의 선물",
-          "title_ja": "7人のクールなフード業界関係者が語る、これまでにもらった最高のギフト",
+          "title_ja": "7人のクールなフード業界関係者が語る、これまでに受け取った最高のギフト",
           "title_zh": "7位美食达人谈论他们收到的最佳礼物"
         },
         {
@@ -109,13 +109,13 @@
           "desc": "A sandwich at Ercole’s in Manhattan Beach, part of Noah Galuten’s SoCal beach bar crawl itinerary. | Wonho Frank Lee\t\n\n\nSteal My Food Itinerary: A SoC",
           "title_ko": "저의 미식 여행 일정표를 참고하세요",
           "title_ja": "私のグルメ旅程表を拝借する",
-          "title_zh": "抄我的美食行程"
+          "title_zh": "偷走我的美食行程"
         },
         {
           "title": "Where Chef Hillary Sterling Eats on Her Day Off in NYC",
           "link": "https://www.eater.com/dining-out/1006352/hillary-sterling-favorite-restaurants-nyc",
           "desc": "Chef Hillary Sterling, the woman behind Midtown’s Ci Siamo, shows us the bakery, bar, and restaurants she visits weekly for everything from a ham and ",
-          "title_ko": "힐러리 스털링(Hillary Sterling) 셰프가 뉴욕에서 휴무일에 즐기는 맛집",
+          "title_ko": "힐러리 스털링 셰프가 뉴욕에서 휴무일에 즐겨 찾는 식당",
           "title_ja": "シェフのヒラリー・スターリングさんがニューヨークの休日に食べるお店",
           "title_zh": "大厨Hillary Sterling在纽约休假时会去哪里用餐"
         }
@@ -128,20 +128,12 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "훼미리푸드, '제7회 김치의 날' 기념행사 참여",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EeGZNcVZrb2V6RW5weUw5a0kycDVuRXNhbFdOeTRmQV9sQnZjTVBlNXEwMVl1TDhYRmMxamQ4VFZTSWRlNDdTX21zbG85Qmt4Vk1CdFF6WDIyUQ?oc=5",
-          "desc": "",
-          "title_en": "Family Food Participates in the 7th Kimchi Day Celebration",
-          "title_ja": "ファミリーフード、「第7回キムチの日」記念イベントに参加",
-          "title_zh": "Family Food 参加“第 7 个泡菜日”庆祝活动"
-        },
-        {
           "title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fdVVqNXlIbF82SWNkVmo4UVNxamlleWdEaDhSSkpUMWZFZkRWUC14YmwxQ1hsZE1iRlRjUHkwSlUyVFpDMWpEUmNBSGlyZFZXcnhyZmpZamxUZw?oc=5",
           "desc": "",
           "title_en": "Paik Jong-won, who sells bulgogi pizza to Americans… Launches LA food truck",
           "title_ja": "アメリカ人にプルコギピザを売るペク・ジョンウォン…LAのフードトラック出撃",
-          "title_zh": "向美国人售卖韩式烤肉披萨的白钟元……进军洛杉矶美食餐车市场"
+          "title_zh": "向美国人售卖韩式烤肉披萨的白钟元……洛杉矶美食餐车出击"
         },
         {
           "title": "롯데웰푸드, 뉴욕 타임스스퀘어 전광판에 뜬 빼빼로데이…'스트레이 키즈'와 함께 즐겨요",
@@ -150,6 +142,14 @@
           "title_en": "Pepero Day featured on the Lotte Wellfood billboard in New York's Times Square… Enjoy it with Stray Kids",
           "title_ja": "ロッテウェルフード、ニューヨークのタイムズスクエアの電光掲示板に登場したペペロデー…「Stray Kids」と一緒に楽しみましょう",
           "title_zh": "乐天食品的“빼빼로日”出现在纽约时代广场的电子显示屏上……与“Stray Kids”一起庆祝吧！"
+        },
+        {
+          "title": "\"요즘 술을 안 먹어요\" 고민하더니…'음식 페어링'에 꽂혔다 [트렌드+]",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY01qV3hZUE1FdVZNalpCS19VVkhfRHZSX1VwTV8zdWc5ZFNFNEdwSnBNbVhpcUllbUZDenBkRkk0SlEwWnJhUXRJQTNacnI5cF8ta2hLNjFnbWxSRjlpb29JWXNQZ2xHTFVTaDVkb18xdV9uc1RBNlVVMzVsa2s4WDhNMVFKOUU?oc=5",
+          "desc": "",
+          "title_en": "\"I don't drink these days.\" After thinking about it… I got hooked on \"food pairing.\" [Trend+]",
+          "title_ja": "「最近はお酒を飲まない」と悩んでいたが…「フードペアリング」にハマった [トレンド+]",
+          "title_zh": "“最近不喝酒了”……然后迷上了“餐酒搭配” [趋势+]"
         }
       ]
     },
@@ -161,24 +161,24 @@
           "title": "“한식 메뉴만 17만개”…美 식당 메뉴판 파고든 K푸드 [김연하의 킬링이슈]",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9waUxPZUZoS3NhNE1jVXA5UGNxMUp0dkRZUzZOQkN2OHRXLWJ0ZjRpaUlKZGJhcjRPVkhWelUwd0x1VXJuRWpKemZpR2d0QmVCdHfSAVNBVV95cUxOLTZFd2VRSWtaUXdDaEFCOVh3eHU5SXJWRVJtcmJ3bG5uWHAtZVVIbzhvc0N6clBaSWdwVFQ1Vk11a2FGb1kyZDE5Ym1JVVZCTlhjVQ?oc=5",
           "desc": "",
-          "title_en": "\"170,000 Korean dishes alone\"... K-food making its way onto U.S. restaurant menus [Kim Yeon-ha's Killing Issue]",
-          "title_ja": "「韓国料理のメニューだけで17万件」…米国の飲食店メニューに食い込んだKフード [キム・ヨンハのキリングイシュー]",
-          "title_zh": "“仅韩式菜单就有17万种”……K-Food进军美国餐厅菜单 [金妍荷的Killing Issue]"
+          "title_en": "“170,000 Korean dishes alone”… K-food making its way onto U.S. restaurant menus [Kim Yeon-ha's Killing Issue]",
+          "title_ja": "「韓国料理のメニューだけで17万種類」…米国のレストランのメニューに食い込んだKフード [キム・ヨンハのキリングイシュー]",
+          "title_zh": "“仅韩式菜单就有17万种”……深入美国餐厅菜单的韩式美食【金妍荷的杀手锏】"
         },
         {
           "title": "불닭·메디큐브·아누아 앞세워 세계로…K푸드·뷰티 수출 새 기록",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TSTdnLS15RUZ1MW1WTHFpRm12V3pVeU5SamRxUXBfYzIyRUE3WHZjaVlOVUxWb3JOVHNMZHppdjRFbkZJNE5lSmtSMENWLWNzbWfSAVNBVV95cUxNQnN5SXVWNC1QOWhhOVphOE5hZjhkS012NEw5OFRYN0xhNU0xa0lDX3hMWFBTR1hETUFPMkxReE9ZLWw4Tk9aNVpjNnBEcmVLTC1haw?oc=5",
           "desc": "",
-          "title_en": "Leading with Buldak, MediCube, and Anua… New records for K-food and beauty exports",
-          "title_ja": "ブルダック・メディキューブ・ANUAを前面に押し出して世界へ…Kフード・Kビューティーの輸出が新記録を達成",
-          "title_zh": "以火鸡面、MediCube、Anua为先锋，走向世界……韩式美食和美妆出口创下新纪录"
+          "title_en": "Leading the way with Buldak, MediCube, and Anua… New records for K-food and beauty exports",
+          "title_ja": "ブルダック・メディキューブ・ANUAを先頭に世界へ…Kフード・Kビューティー輸出の新記録",
+          "title_zh": "以火鸡面、MediCube、Anua为先导，走向世界……韩式美食和美妆出口创下新纪录"
         },
         {
           "title": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EUUFrTHo2SDZ1b0czc3oyTEtxcENWTmRqcjZBOWlLbnpoZTdXNm1GcGN3Y0oxV2lQWHVieGZabjJ6OF93U0hlVHFEUElpd2FjZlHSAVNBVV95cUxOX0dnZFluclBQSG1BRXdZeVJPWWsxblhfZl9sOFlyT21rU3d0OXRKQU1TUzZMLWw4UWNqc0VUUGFQeEZpc2FOeFpZOXhxcGtfaGQ5bw?oc=5",
           "desc": "",
           "title_en": "“Never eat this; it makes your body too good”… The food that world No. 1 An Se-young has avoided for 5 years [Healthy Time]",
-          "title_ja": "「これは絶対食べるな、体調が良くなりすぎるから」…世界ランク1位の安世英が5年間口にしていない食べ物［ヘルシータイム］",
+          "title_ja": "「これだけは絶対食べるな。体調がすごく良くなるから」…世界ランク1位の安世英が5年間口にしていない食べ物［ヘルシータイム］",
           "title_zh": "“千万别吃这个，身体会变得太好……”世界排名第一的安世英5年来一直远离的食物【健康时刻】"
         }
       ]
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
-          "title": "“이번엔 미국 푸드트럭 사장님?” 백종원, LA서 ‘불고기 피자’ 직접 판다",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92b0VtSVFnTVYxZC15Vy1EV3JsVFVPc05tMzZieWViRmJoRkE2Z1U3X3NsSTAzOXdmZDhsLU5tSFdIWWhHREE?oc=5",
-          "desc": "",
-          "title_en": "“This time, you're the owner of an American food truck?” Paik Jong-won personally sells ‘Bulgogi Pizza’ in LA",
-          "title_ja": "「今回はアメリカのフードトラックのオーナー？」 ペク・ジョンウォン、LAで「プルコギピザ」を自ら販売",
-          "title_zh": "“这次是美国餐车老板吗？” 白钟元在洛杉矶亲自售卖“烤肉披萨”"
-        },
-        {
           "title": "[게시판] 동원홈푸드, 제주도와 제주산 농산물 소비 확대 협약",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MaUJTV2NkNXZKUnJUWDR4R3l2dkJqUk1TY0x2WDZKRGpzTVMxb0E4NlhkdWJsbjVtSjVyZ3lQTnNDLTU2Qnk1RjVQdFpESkJuZVE?oc=5",
           "desc": "",
-          "title_en": "[Bulletin Board] Dongwon Home Food signs agreement to increase consumption of Jeju Island and Jeju-grown agricultural products",
-          "title_ja": "[掲示板] 東遠ホームフード、済州島および済州産農産物の消費拡大に関する協定を締結",
-          "title_zh": "[公告板] 动源HOME FOOD与济州道签署扩大济州农产品消费协议"
+          "title_en": "[Bulletin Board] Dongwon Home Food Signs Agreement to Increase Consumption of Jeju Island and Jeju-Grown Agricultural Products",
+          "title_ja": "【掲示板】東遠ホームフード、済州島および済州産農産物の消費拡大に関する協定を締結",
+          "title_zh": "[公告板] 东源HOME FOOD与济州道签署扩大济州农产品消费的协议"
         },
         {
           "title": "여름철 입맛 돋우는 제철 음식&별미들의 실체 | JTBC 260801 방송",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TbldyYWtEV1dfd0U1aHI2RW0yU1k2NnM5MG9WRVZ0dE85QW9FV29sWEd6TnpIWkF0cVBaNVA1YV9YTmlqOExNejQ3eHl0WDlmWFpQQg?oc=5",
           "desc": "",
           "title_en": "The Reality of Seasonal Foods & Delicacies That Stimulate the Appetite in Summer | JTBC 260801 Broadcast",
-          "title_ja": "夏の食欲をそそる旬の食材を使った料理＆珍味の実態 | JTBC 260801 放送",
-          "title_zh": "令人食欲大开的夏季时令美食与特色小吃的真面目 | JTBC 260801 节目"
+          "title_ja": "夏の食欲をそそる旬の食材＆珍味の実態 | JTBC 260801 放送",
+          "title_zh": "令人食欲大开的夏季时令美食与特色菜肴的真相 | JTBC 260801 节目"
+        },
+        {
+          "title": "벌목꾼들의 최고의 소울 푸드, 피시 보일 | KBS 260813 방송",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBueGgyTFJKVDVnMHQ2aXAzVm5qZG53VHhCVmxrRUNrWVliSy1XSkt5bUJTVkNMVUhtTFMxczlkbUg0WFYwMnFXQjNQdktJWVl5NWc?oc=5",
+          "desc": "",
+          "title_en": "The lumberjacks' favorite soul food, fish boil | KBS 260813 Broadcast",
+          "title_ja": "木こりたちの最高のソウルフード、フィッシュボイル | KBS 260813 放送",
+          "title_zh": "伐木工人的顶级灵魂美食，鱼汤 | KBS 260813 播出"
         }
       ]
     },
@@ -226,20 +226,20 @@
           "title_zh": "欧洲的食品科技：超越替代食品，着眼于原料和工艺的改进"
         },
         {
-          "title": "캐러멜에 된장을?…스와이시 이은 ‘스위마미’ 트렌드",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51RktZLXktWThuaTB4NVFHX0pzWXlQVncxa2lMNVEtQTNuYkFNcVB1T2JkQjZYNWdIaExqQm1QMTViR1RSSWxTVzdRcmtocnNPbFZNV0l2cw?oc=5",
-          "desc": "",
-          "title_en": "Miso in caramel?... The \"Swymami\" trend following \"Swicy\"",
-          "title_ja": "キャラメルに味噌を？…「スワイシー」に続く「スウィマミ」トレンド",
-          "title_zh": "焦糖里加味噌？……继“Swicy”之后的“Swumami”潮流"
-        },
-        {
           "title": "버번 ‘블랑톤’, 면세점에서도 만난다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HSjJzODBhd015cmFDRWt3MG9IcVlzakdlSllBelVDdnBFSjNjWlhjMFpEZkhlUFVhMlhxbFRtYk1PQWU1N2lMTFBBLXVVLUtjTmJCMnlRMA?oc=5",
           "desc": "",
-          "title_en": "Bourbon \"Blanton's\" is also available at duty-free shops.",
+          "title_en": "Bourbon 'Blanton's' is also available at duty-free shops.",
           "title_ja": "バーボン「ブラントン」、免税店でも出会える",
           "title_zh": "波本威士忌“布兰顿”也可在免税店买到"
+        },
+        {
+          "title": "‘영양 강자’ 브로콜리, 이렇게 조리하지 마세요",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83MjUzSjNFX2RhYkJlTEItSWJvaDNiWF81SldhYm15aVJEYzItb3NOY1FNcktZbDFRV2JpcXg2eWZGZUlIYnhkanlOUFNCQ1FCZmx4X3FKYw?oc=5",
+          "desc": "",
+          "title_en": "Broccoli, the ‘nutrition powerhouse’: Don't cook it like this",
+          "title_ja": "「栄養の王者」ブロッコリー、こんな風に調理しないでください",
+          "title_zh": "“营养强者”西兰花，不要这样烹饪"
         }
       ]
     }
