@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T02:46:05Z",
+  "lastUpdated": "2026-12-05T11:32:51Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -9,25 +9,25 @@
           "title": "McDonald's is opening more restaurants than ever. They're not meeting expectations",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjZsdXE2VVBtN2ZZbDE2b3MxSmt6cEVLQ2NCVndTTUFVOWNmMXl6dFRwYTdNdHduQW1VWGdFcXVSbS1RbXdWTm5qaUdWSUhDVDk3bVBCZ1ZBTGY3eUxaSzc4b1F0MmRtNTlQb3lyNFRfZjhVTzRRbHlKSXFHZU90aVVOSEVRQTNvOGdTN2pEY1IyclA5Rzc5LXMxZFZhcHNLRmt5RHQyLXpBZDNtdG56dDRfcUgtT0JaRmc?oc=5",
           "desc": "",
-          "title_ko": "맥도날드는 그 어느 때보다 많은 매장을 열고 있습니다. 기대에 부응하지 못하고 있습니다.",
+          "title_ko": "맥도날드는 그 어느 때보다 많은 레스토랑을 열고 있습니다. 맥도날드는 기대에 부응하지 못하고 있습니다.",
           "title_ja": "マクドナルドはこれまで以上に多くの店舗をオープンしています。期待に応えていない",
           "title_zh": "麦当劳正在开设的餐厅数量比以往任何时候都多。他们没有达到预期"
-        },
-        {
-          "title": "El Pollo Loco's margin obsession is fueling expansion",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2NqdGNOZUFmT1AtcUsxUzhFY2cxYTdlN0ZueUtvMlgwWmkwQVkzUk9xNzNlQmF3YV9vd0NxWkhRTFhNZl9tdjNnYlVCdVFfNVNSWklCdTNON0JZdnV3UXlwYWhVQ095MEE4Q3lTNm1kWW51MS03VmsxMFJwY1VXUjM1YTVnWk9HaTdtZmhkSWtsNnpETmpKSVlmSnNncDRsTFJ3?oc=5",
-          "desc": "",
-          "title_ko": "El Pollo Loco의 마진 집착이 사업 확장을 부추기고 있습니다",
-          "title_ja": "エル・ポヨ・ロコの利益率へのこだわりが事業拡大を後押し",
-          "title_zh": "El Pollo Loco 对利润的执着正在推动其扩张"
         },
         {
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
           "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
-          "title_ja": "調査によると、全国の中華料理店の半数が閉店していることが判明",
+          "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
           "title_zh": "研究发现，全国一半的中餐厅已经关门"
+        },
+        {
+          "title": "Yum Brands waves the white flag on Pizza Hut",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaDU2WVM4WHJ0ZVhTWjdNZjJPN2V6cUUwZTQyeHcwOWxxN2ZyNUVMQTc4Z1I3QkpkQW5iLTNfTlFwSXlJaWlzX3hicWZhWWRydWpPeldqYmVlNnp5VlVPRWdrRUR0NS1wdVd6aXBnOENMb3MwMWJuQlJ4dWJZOFB4WEFRRE5xeXZzdWVCbg?oc=5",
+          "desc": "",
+          "title_ko": "Yum Brands, 피자헛에 백기 흔들다",
+          "title_ja": "Yum Brandsがピザハットで白旗を掲げる",
+          "title_zh": "Yum Brands在必胜客上举起白旗"
         }
       ]
     },
@@ -39,7 +39,7 @@
           "title": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERDbnZoV2FhSGE2R3BlT1hjTmh5WjNRem1CcE41eTNhT2JZdjZsRDNxUGRhRWtzRGM5dVJNcnkwb1FGbTljWUx4Z2J0WklRTE84dXFHNUJ5cmFNNmJHZFFQYlY4TmtQOTZCZHRzU3p1VzlQYl9uczZjUGFjLWZTaw?oc=5",
           "desc": "",
-          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 제기",
+          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 청구",
           "title_ja": "メキシコビール「テカテ」は実際にはオランダで醸造されているという訴訟",
           "title_zh": "诉讼称墨西哥啤酒Tecate实际上是在荷兰酿造的"
         },
@@ -49,7 +49,7 @@
           "desc": "",
           "title_ko": "'McBroken' 웹사이트가 맥플러리 팬들에게 모든 맥도날드 아이스크림 기계의 상태를 실시간으로 알려줍니다.",
           "title_ja": "「McBroken」ウェブサイトが、マックフルーリーのファンにすべてのマクドナルドのソフトクリームマシンの稼働状況をリアルタイムで知らせる",
-          "title_zh": "“McBroken”网站实时向麦旋风爱好者告知每台麦当劳冰淇淋机的状态"
+          "title_zh": "“McBroken”网站实时向麦旋风爱好者告知每家麦当劳冰淇淋机的状态"
         },
         {
           "title": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
@@ -69,9 +69,9 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
-          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
-          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
+          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办方联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
@@ -85,7 +85,7 @@
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "Google Ventures 등으로부터 1억 달러를 조달한 식품 폐기물 스타트업 Mill이 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
           "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
         }
@@ -100,22 +100,22 @@
           "link": "https://www.eater.com/holidays/1006517/cool-food-gift-ideas-from-experts",
           "desc": "A gift is a pretty magical object because it not only serves as a kind gesture, but is also instilled with the taste and intentionality of its giver. ",
           "title_ko": "음식 분야의 멋진 사람들 7명이 말하는 지금까지 받은 최고의 선물",
-          "title_ja": "7人のクールなフード業界関係者が語る、これまでにもらった最高のプレゼント",
+          "title_ja": "7人のクールなフード業界関係者が語る、これまでにもらった最高のギフト",
           "title_zh": "7位美食达人谈论他们收到的最佳礼物"
         },
         {
           "title": "Steal My Food Itinerary",
           "link": "https://www.eater.com/travel-restaurants/1006431/steal-my-food-itinerary",
           "desc": "A sandwich at Ercole’s in Manhattan Beach, part of Noah Galuten’s SoCal beach bar crawl itinerary. | Wonho Frank Lee\t\n\n\nSteal My Food Itinerary: A SoC",
-          "title_ko": "저의 미식 기행을 따라해보세요",
-          "title_ja": "グルメ旅の旅程表を拝借する",
-          "title_zh": "偷走我的美食行程"
+          "title_ko": "저의 미식 여행 일정표를 참고하세요",
+          "title_ja": "私のグルメ旅程表を拝借する",
+          "title_zh": "抄我的美食行程"
         },
         {
           "title": "Where Chef Hillary Sterling Eats on Her Day Off in NYC",
           "link": "https://www.eater.com/dining-out/1006352/hillary-sterling-favorite-restaurants-nyc",
           "desc": "Chef Hillary Sterling, the woman behind Midtown’s Ci Siamo, shows us the bakery, bar, and restaurants she visits weekly for everything from a ham and ",
-          "title_ko": "힐러리 스털링 셰프가 휴일에 뉴욕에서 즐기는 맛집",
+          "title_ko": "힐러리 스털링(Hillary Sterling) 셰프가 뉴욕에서 휴무일에 즐기는 맛집",
           "title_ja": "シェフのヒラリー・スターリングさんがニューヨークの休日に食べるお店",
           "title_zh": "大厨Hillary Sterling在纽约休假时会去哪里用餐"
         }
@@ -128,14 +128,6 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fdVVqNXlIbF82SWNkVmo4UVNxamlleWdEaDhSSkpUMWZFZkRWUC14YmwxQ1hsZE1iRlRjUHkwSlUyVFpDMWpEUmNBSGlyZFZXcnhyZmpZamxUZw?oc=5",
-          "desc": "",
-          "title_en": "Paik Jong-won, who sells bulgogi pizza to Americans… Launches LA food truck",
-          "title_ja": "アメリカ人にプルコギピザを売るペク・ジョンウォン…LAのフードトラック出撃",
-          "title_zh": "向美国人售卖韩式烤肉披萨的白钟元……进军洛杉矶的餐车市场"
-        },
-        {
           "title": "훼미리푸드, '제7회 김치의 날' 기념행사 참여",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EeGZNcVZrb2V6RW5weUw5a0kycDVuRXNhbFdOeTRmQV9sQnZjTVBlNXEwMVl1TDhYRmMxamQ4VFZTSWRlNDdTX21zbG85Qmt4Vk1CdFF6WDIyUQ?oc=5",
           "desc": "",
@@ -144,12 +136,20 @@
           "title_zh": "Family Food 参加“第 7 个泡菜日”庆祝活动"
         },
         {
-          "title": "네이피, 발효식품 유통 혁신으로 K푸드 경쟁력 높인다",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5haS1XZVFaeWszME5vOE5IdFhMMzdvdkl3TWVCRUhreHRHemV4NkZFTERmME5GeklBRE83Q1kzOUxSNW03NnlpcHlxQjRXYWUwRXlrd3pxRkJvZw?oc=5",
+          "title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fdVVqNXlIbF82SWNkVmo4UVNxamlleWdEaDhSSkpUMWZFZkRWUC14YmwxQ1hsZE1iRlRjUHkwSlUyVFpDMWpEUmNBSGlyZFZXcnhyZmpZamxUZw?oc=5",
           "desc": "",
-          "title_en": "Naypyidaw enhances the competitiveness of K-Food through innovation in the distribution of fermented foods",
-          "title_ja": "ネイピー、発酵食品の流通革新でKフードの競争力を高める",
-          "title_zh": "Naepi 通过发酵食品分销创新提升 K-Food 的竞争力"
+          "title_en": "Paik Jong-won, who sells bulgogi pizza to Americans… Launches LA food truck",
+          "title_ja": "アメリカ人にプルコギピザを売るペク・ジョンウォン…LAのフードトラック出撃",
+          "title_zh": "向美国人售卖韩式烤肉披萨的白钟元……进军洛杉矶美食餐车市场"
+        },
+        {
+          "title": "롯데웰푸드, 뉴욕 타임스스퀘어 전광판에 뜬 빼빼로데이…'스트레이 키즈'와 함께 즐겨요",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDdVLUh6aXc0VFVXMzd3dGxBRjQ3T3ZFcjMtcTRCY3RTdDF2SFFTSXlKUFluYVFhRHR4b2JtUzllTi1Qbnc5ZVVmSWxLcVBYMWJNN3JjQ3hZM1J4ZGhKemRBc0ZHZGxHNk4zVkY4bVpMY0lEMWFXTVJxRzFTVjhKN2lpamNMdWVRYmNBSUNyWlJTc2lBOEUxTEJtYkZKMkdBMWpQSktKZThlN2RD?oc=5",
+          "desc": "",
+          "title_en": "Pepero Day featured on the Lotte Wellfood billboard in New York's Times Square… Enjoy it with Stray Kids",
+          "title_ja": "ロッテウェルフード、ニューヨークのタイムズスクエアの電光掲示板に登場したペペロデー…「Stray Kids」と一緒に楽しみましょう",
+          "title_zh": "乐天食品的“빼빼로日”出现在纽约时代广场的电子显示屏上……与“Stray Kids”一起庆祝吧！"
         }
       ]
     },
@@ -158,28 +158,28 @@
       "site": "https://www.sedaily.com",
       "items": [
         {
-          "title": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EUUFrTHo2SDZ1b0czc3oyTEtxcENWTmRqcjZBOWlLbnpoZTdXNm1GcGN3Y0oxV2lQWHVieGZabjJ6OF93U0hlVHFEUElpd2FjZlHSAVNBVV95cUxOX0dnZFluclBQSG1BRXdZeVJPWWsxblhfZl9sOFlyT21rU3d0OXRKQU1TUzZMLWw4UWNqc0VUUGFQeEZpc2FOeFpZOXhxcGtfaGQ5bw?oc=5",
+          "title": "“한식 메뉴만 17만개”…美 식당 메뉴판 파고든 K푸드 [김연하의 킬링이슈]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9waUxPZUZoS3NhNE1jVXA5UGNxMUp0dkRZUzZOQkN2OHRXLWJ0ZjRpaUlKZGJhcjRPVkhWelUwd0x1VXJuRWpKemZpR2d0QmVCdHfSAVNBVV95cUxOLTZFd2VRSWtaUXdDaEFCOVh3eHU5SXJWRVJtcmJ3bG5uWHAtZVVIbzhvc0N6clBaSWdwVFQ1Vk11a2FGb1kyZDE5Ym1JVVZCTlhjVQ?oc=5",
           "desc": "",
-          "title_en": "“Never eat this; it makes your body too good”… The food that world No. 1 An Se-young has avoided for 5 years [Healthy Time]",
-          "title_ja": "「これだけは絶対食べないで。体調がすごく良くなるから」…世界ランク1位の安世英が5年間口にしていない食べ物［ヘルシータイム］",
-          "title_zh": "“千万别吃这个，身体会变得太好……”世界排名第一的安世英5年来一直远离的食物【健康时刻】"
+          "title_en": "\"170,000 Korean dishes alone\"... K-food making its way onto U.S. restaurant menus [Kim Yeon-ha's Killing Issue]",
+          "title_ja": "「韓国料理のメニューだけで17万件」…米国の飲食店メニューに食い込んだKフード [キム・ヨンハのキリングイシュー]",
+          "title_zh": "“仅韩式菜单就有17万种”……K-Food进军美国餐厅菜单 [金妍荷的Killing Issue]"
         },
         {
           "title": "불닭·메디큐브·아누아 앞세워 세계로…K푸드·뷰티 수출 새 기록",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TSTdnLS15RUZ1MW1WTHFpRm12V3pVeU5SamRxUXBfYzIyRUE3WHZjaVlOVUxWb3JOVHNMZHppdjRFbkZJNE5lSmtSMENWLWNzbWfSAVNBVV95cUxNQnN5SXVWNC1QOWhhOVphOE5hZjhkS012NEw5OFRYN0xhNU0xa0lDX3hMWFBTR1hETUFPMkxReE9ZLWw4Tk9aNVpjNnBEcmVLTC1haw?oc=5",
           "desc": "",
-          "title_en": "Leading the way with Buldak, MediCube, and Anua… New records for K-food and beauty exports",
+          "title_en": "Leading with Buldak, MediCube, and Anua… New records for K-food and beauty exports",
           "title_ja": "ブルダック・メディキューブ・ANUAを前面に押し出して世界へ…Kフード・Kビューティーの輸出が新記録を達成",
           "title_zh": "以火鸡面、MediCube、Anua为先锋，走向世界……韩式美食和美妆出口创下新纪录"
         },
         {
-          "title": "“좋아하는 음식에 돈도 걸었다”…워런 버핏의 남다른 식습관과 투자 인생",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvZ1FCUVJxMXhyRUJwSWRYM211ZGk3NFNndDlMc05ldWdybHkwY3hPa0tZeEFYdFZoZkxGTVJZRGo1RnI0QWNac08zSU9rOXhpaUHSAVNBVV95cUxPVHk0SDFDT1VpZnZ6aXl0TktLSTFRTWRfSFpOclBpbVR3M3lTbThuNThvMU41RjhCTXNqY1BxMkgyaE5NaENRVzFjWkNWRy1oZlJMQQ?oc=5",
+          "title": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EUUFrTHo2SDZ1b0czc3oyTEtxcENWTmRqcjZBOWlLbnpoZTdXNm1GcGN3Y0oxV2lQWHVieGZabjJ6OF93U0hlVHFEUElpd2FjZlHSAVNBVV95cUxOX0dnZFluclBQSG1BRXdZeVJPWWsxblhfZl9sOFlyT21rU3d0OXRKQU1TUzZMLWw4UWNqc0VUUGFQeEZpc2FOeFpZOXhxcGtfaGQ5bw?oc=5",
           "desc": "",
-          "title_en": "“I even bet money on my favorite food”… Warren Buffett's unique eating habits and investment life",
-          "title_ja": "「好きな食べ物にもお金を賭けた」…ウォーレン・バフェットの変わった食習慣と投資人生",
-          "title_zh": "“我也把钱押在了我最喜欢的食物上”……沃伦·巴菲特与众不同的饮食习惯和投资人生"
+          "title_en": "“Never eat this; it makes your body too good”… The food that world No. 1 An Se-young has avoided for 5 years [Healthy Time]",
+          "title_ja": "「これは絶対食べるな、体調が良くなりすぎるから」…世界ランク1位の安世英が5年間口にしていない食べ物［ヘルシータイム］",
+          "title_zh": "“千万别吃这个，身体会变得太好……”世界排名第一的安世英5年来一直远离的食物【健康时刻】"
         }
       ]
     },
@@ -199,17 +199,17 @@
           "title": "[게시판] 동원홈푸드, 제주도와 제주산 농산물 소비 확대 협약",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MaUJTV2NkNXZKUnJUWDR4R3l2dkJqUk1TY0x2WDZKRGpzTVMxb0E4NlhkdWJsbjVtSjVyZ3lQTnNDLTU2Qnk1RjVQdFpESkJuZVE?oc=5",
           "desc": "",
-          "title_en": "[Bulletin Board] Dongwon Home Food Signs Agreement to Increase Consumption of Jeju Island and Jeju-Grown Agricultural Products",
-          "title_ja": "[掲示板] 東遠ホームフード、済州島および済州産農産物の消費拡大に関する協約を締結",
-          "title_zh": "[公告板] 同源HOME FOOD与济州道签署扩大济州农产品消费的协议"
+          "title_en": "[Bulletin Board] Dongwon Home Food signs agreement to increase consumption of Jeju Island and Jeju-grown agricultural products",
+          "title_ja": "[掲示板] 東遠ホームフード、済州島および済州産農産物の消費拡大に関する協定を締結",
+          "title_zh": "[公告板] 动源HOME FOOD与济州道签署扩大济州农产品消费协议"
         },
         {
           "title": "여름철 입맛 돋우는 제철 음식&별미들의 실체 | JTBC 260801 방송",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TbldyYWtEV1dfd0U1aHI2RW0yU1k2NnM5MG9WRVZ0dE85QW9FV29sWEd6TnpIWkF0cVBaNVA1YV9YTmlqOExNejQ3eHl0WDlmWFpQQg?oc=5",
           "desc": "",
           "title_en": "The Reality of Seasonal Foods & Delicacies That Stimulate the Appetite in Summer | JTBC 260801 Broadcast",
-          "title_ja": "夏の食欲をそそる旬の食材＆珍味の実態 | JTBC 260801 放送",
-          "title_zh": "开胃的夏季时令美食与特色菜肴的真谛 | JTBC 260801 节目"
+          "title_ja": "夏の食欲をそそる旬の食材を使った料理＆珍味の実態 | JTBC 260801 放送",
+          "title_zh": "令人食欲大开的夏季时令美食与特色小吃的真面目 | JTBC 260801 节目"
         }
       ]
     },
@@ -221,7 +221,7 @@
           "title": "유럽 푸드테크, 대체식품 넘어 원료·공정 개선으로",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BdXV1Y0RPbkVZMHVKcWNKVVlpb2ZPUC1GUENHUl9tV2J1U0ZLVGRHa1N3ek53aXdtd1E2X3Q0NkgtVThZOFU5MGRFcUg3SURQYmtlaGRtNA?oc=5",
           "desc": "",
-          "title_en": "European food tech: Beyond alternative foods to improving ingredients and processes",
+          "title_en": "European Food Tech: Beyond Alternative Foods to Improving Ingredients and Processes",
           "title_ja": "ヨーロッパのフードテック、代替食品を超えて原料・工程の改善へ",
           "title_zh": "欧洲的食品科技：超越替代食品，着眼于原料和工艺的改进"
         },
@@ -237,7 +237,7 @@
           "title": "버번 ‘블랑톤’, 면세점에서도 만난다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HSjJzODBhd015cmFDRWt3MG9IcVlzakdlSllBelVDdnBFSjNjWlhjMFpEZkhlUFVhMlhxbFRtYk1PQWU1N2lMTFBBLXVVLUtjTmJCMnlRMA?oc=5",
           "desc": "",
-          "title_en": "Bourbon 'Blanton's' is also available at duty-free shops.",
+          "title_en": "Bourbon \"Blanton's\" is also available at duty-free shops.",
           "title_ja": "バーボン「ブラントン」、免税店でも出会える",
           "title_zh": "波本威士忌“布兰顿”也可在免税店买到"
         }
