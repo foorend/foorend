@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T02:05:24Z",
+  "lastUpdated": "2026-12-06T11:28:00Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -9,7 +9,7 @@
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
+          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
           "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
           "title_zh": "研究发现，全国一半的中餐厅已经关门"
         },
@@ -25,7 +25,7 @@
           "title": "DoorDash changes how it calculates fees for consumers",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzZWOG9hTjBVbmxKN2lQaXFZUmJVeUZubUxQRVhKNzhpTkQ2VEFUNnVsZ2lqbkt1Qk1WQkw1c0VFSVpPanhvVkQ1aGp0SFFKXzd4VUtWVlF1OGllb3R1R0ZWYU0zM2drNlZRcWo3QzRnWkRTN0J1dGFFbkdoVkRqR2R1ZEl5TWdEODllak9qcWwtMTZMU3J3Q3loNUhYZw?oc=5",
           "desc": "",
-          "title_ko": "DoorDash, 고객 수수료 산정 방식 변경",
+          "title_ko": "DoorDash, 소비자 수수료 산정 방식 변경",
           "title_ja": "DoorDash が注文者への手数料の計算方法を変更",
           "title_zh": "DoorDash 更改了向消费者收取费用的计算方式"
         }
@@ -69,9 +69,9 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
           "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司致力于将私人厨师与派对主办方联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
@@ -85,7 +85,7 @@
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ko": "Google Ventures 등으로부터 1억 달러를 조달한 식품 폐기물 스타트업 Mill이 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
           "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
         }
@@ -100,24 +100,24 @@
           "link": "https://www.eater.com/holidays/1006517/cool-food-gift-ideas-from-experts",
           "desc": "A gift is a pretty magical object because it not only serves as a kind gesture, but is also instilled with the taste and intentionality of its giver. ",
           "title_ko": "음식 분야의 멋진 사람들 7명이 말하는 지금까지 받은 최고의 선물",
-          "title_ja": "7人のクールなフード業界関係者が語る、これまでに受け取った最高のギフト",
+          "title_ja": "7人のクールなフード業界関係者が語る、これまでにもらった最高のギフト",
           "title_zh": "7位美食达人谈论他们收到的最佳礼物"
         },
         {
           "title": "Steal My Food Itinerary",
           "link": "https://www.eater.com/travel-restaurants/1006431/steal-my-food-itinerary",
           "desc": "A sandwich at Ercole’s in Manhattan Beach, part of Noah Galuten’s SoCal beach bar crawl itinerary. | Wonho Frank Lee\t\n\n\nSteal My Food Itinerary: A SoC",
-          "title_ko": "저의 미식 기행을 따라해보세요",
-          "title_ja": "私のグルメ旅程表を拝借する",
+          "title_ko": "저의 미식 여행 일정표를 참고하세요",
+          "title_ja": "グルメ旅の旅程表を拝借する",
           "title_zh": "偷走我的美食行程"
         },
         {
           "title": "Where Chef Hillary Sterling Eats on Her Day Off in NYC",
           "link": "https://www.eater.com/dining-out/1006352/hillary-sterling-favorite-restaurants-nyc",
           "desc": "Chef Hillary Sterling, the woman behind Midtown’s Ci Siamo, shows us the bakery, bar, and restaurants she visits weekly for everything from a ham and ",
-          "title_ko": "힐러리 스털링 셰프가 휴일에 뉴욕에서 즐기는 식사",
+          "title_ko": "힐러리 스털링 셰프가 뉴욕에서 휴무일에 즐겨 찾는 맛집",
           "title_ja": "シェフのヒラリー・スターリングさんがニューヨークの休日に食べるお店",
-          "title_zh": "大厨Hillary Sterling在纽约休假时会去哪里用餐"
+          "title_zh": "主厨Hillary Sterling在纽约休假时会去哪里用餐"
         }
       ]
     }
@@ -128,28 +128,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "훼미리푸드, '제7회 김치의 날' 기념행사 참여",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EeGZNcVZrb2V6RW5weUw5a0kycDVuRXNhbFdOeTRmQV9sQnZjTVBlNXEwMVl1TDhYRmMxamQ4VFZTSWRlNDdTX21zbG85Qmt4Vk1CdFF6WDIyUQ?oc=5",
+          "title": "한국서 '280만개' 팔렸다…2030 열광한 '일본 음식' 뭐길래 [도쿄나우]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ESGdoenltd0JaWkJ3RHMtcGUwaTJzQ1ptelh1MkhaY05hV1kxVFhjRUxUVjM4d1YwVnI1ZTBndW5lM1FPeUphOUNxRjgxOS1LV1Q1eFlUU1ZxQQ?oc=5",
           "desc": "",
-          "title_en": "Family Food participates in the celebration of the \"7th Kimchi Day\"",
-          "title_ja": "ファミリーフード、「第7回キムチの日」記念イベントに参加",
-          "title_zh": "Family Food 参加“第 7 届泡菜日”庆祝活动"
+          "title_en": "'2.8 million' sold in South Korea… What is the 'Japanese food' that 20-somethings are raving about? [Tokyo Now]",
+          "title_ja": "韓国で「280万個」が売れた…20代が熱狂する「日本の食べ物」とは [TOKYO NOW]",
+          "title_zh": "在韩国售出“280万份”……让2030一代为之疯狂的“日本美食”是什么？【东京现在】"
         },
         {
-          "title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fdVVqNXlIbF82SWNkVmo4UVNxamlleWdEaDhSSkpUMWZFZkRWUC14YmwxQ1hsZE1iRlRjUHkwSlUyVFpDMWpEUmNBSGlyZFZXcnhyZmpZamxUZw?oc=5",
+          "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 6일 띠별 추천 점심메뉴",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yNW1jTm5NUFAyTFY3M1NVUkZXVmFBUDFPaVZ1YXl1N1NZanFUT21yZzhUSTJIVWc4N3E3ek9FYXpmUjFQQUdFZmc3RGRUODhoZThBcGpVVFFpZw?oc=5",
           "desc": "",
-          "title_en": "Paik Jong-won, who sells bulgogi pizza to Americans… Launches LA food truck",
-          "title_ja": "アメリカ人にプルコギピザを売るペク・ジョンウォン…LAのフードトラック出撃",
-          "title_zh": "向美国人售卖韩式烤肉披萨的白钟元……洛杉矶美食餐车出击"
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for December 6th",
+          "title_ja": "【今日の運勢】今日は何を食べる？…12月6日の干支別のオススメランチメニュー",
+          "title_zh": "【今日运势】今天吃什么？……12月6日按生肖推荐的午餐菜单"
         },
         {
-          "title": "롯데웰푸드, 뉴욕 타임스스퀘어 전광판에 뜬 빼빼로데이…'스트레이 키즈'와 함께 즐겨요",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDdVLUh6aXc0VFVXMzd3dGxBRjQ3T3ZFcjMtcTRCY3RTdDF2SFFTSXlKUFluYVFhRHR4b2JtUzllTi1Qbnc5ZVVmSWxLcVBYMWJNN3JjQ3hZM1J4ZGhKemRBc0ZHZGxHNk4zVkY4bVpMY0lEMWFXTVJxRzFTVjhKN2lpamNMdWVRYmNBSUNyWlJTc2lBOEUxTEJtYkZKMkdBMWpQSktKZThlN2RD?oc=5",
+          "title": "커피 대신 어묵탕 한 컵 들고 출근?…카페 신메뉴에 '화들짝' [권용훈의 트렌드워치]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTVRNV3dRYUhBQmRkb2NOdndjUXdaRzVZLWFjUDY5ZEpTWGVGUFg0MGlZZHpzOVI0TE01NkNnVFJuSDhldVFYejktaWVPWWNkRy16NzViVzJFUQ?oc=5",
           "desc": "",
-          "title_en": "Pepero Day featured on the Lotte Wellfood billboard in New York's Times Square… Enjoy it with Stray Kids",
-          "title_ja": "ロッテウェルフード、ニューヨークのタイムズスクエアの電光掲示板に登場したペペロデー…「Stray Kids」と一緒に楽しみましょう",
-          "title_zh": "乐天食品的“빼빼로日”登上纽约时代广场的电子显示屏……与“Stray Kids”一起庆祝吧！"
+          "title_en": "Going to work with a cup of fish cake soup instead of coffee?… 'Surprised' by the café's new menu [Kwon Yong-hoon's Trend Watch]",
+          "title_ja": "コーヒーの代わりに、おでんのスープを一杯持って出勤？…カフェの新メニューに「びっくり」[クォン・ヨンフンのトレンドウォッチ]",
+          "title_zh": "上班时，用一杯鱼糕汤代替咖啡？……咖啡馆的新菜单让人“大吃一惊” [权勇勋的趋势观察]"
         }
       ]
     },
@@ -158,28 +158,28 @@
       "site": "https://www.sedaily.com",
       "items": [
         {
+          "title": "“라면보다 혈당 더 빨리 올린다고?”…건강식인 줄 알았던 ‘이 음식’의 반전 [헬시타임]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TSk5Pd0ZaU1R5NGhxaW4wcG1DR21GRTNQZlpXYXVGNDIwbE1XTm5XTkFhUWxpQmFjaVFEcnVaV1dybzVyTmRxZml4QXZ4ejhveEHSAVNBVV95cUxNNk5UQ3Z3NWpYVFN5RDgweGdkMDEyMm12UnoxRlNvQlNUaWotNjdGU0hvaUFYZTZFZkc3QnF0NHFVT1VxM2ZtQzBWcGVkN3NHMEZWQQ?oc=5",
+          "desc": "",
+          "title_en": "\"It raises blood sugar faster than ramen?\"…The surprising truth about ‘this food’ that was thought to be healthy [Healthy Time]",
+          "title_ja": "「ラーメンよりも血糖値を早く上げるって？」…健康食だと思っていた「この食べ物」の意外な一面［ヘルシータイム］",
+          "title_zh": "“比拉面还能更快地升高血糖？”……以为是健康食品的“这种食物”的真相 [健康时刻]"
+        },
+        {
+          "title": "부산TP, 수산식품 고부가가치화 본궤도…‘소비자 품평·성과보고회’ 성료",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55Qm1tMHBSbFlHdFgyemdjd2pKLTZ2d19fVnNybnRXUkZYZnp4aThTNlk0STZnajFaWnlLZ1o0alZyaTRsMlAxY0stT1J5Rk5heVHSAVNBVV95cUxPQ0d3UDFQdWV2NlFWZEJGdEl1bUp6MkcwZEZmTC1KWUlqUEhfbzVuYmNwMDZzMHFLek5yZjZiX3JlU0JIR2N1Z2paV0FjUzNmbDlYbw?oc=5",
+          "desc": "",
+          "title_en": "Busan TP successfully holds \"Consumer Evaluation and Performance Review Session\" to put high value-added marine food products on the right track",
+          "title_ja": "釜山TP、水産食品の高付加価値化が本格化…「消費者評価・成果報告会」が盛況に終了",
+          "title_zh": "釜山TP，水产食品高附加值化步入正轨……“消费者品评与成果汇报会”圆满落幕"
+        },
+        {
           "title": "“한식 메뉴만 17만개”…美 식당 메뉴판 파고든 K푸드 [김연하의 킬링이슈]",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9waUxPZUZoS3NhNE1jVXA5UGNxMUp0dkRZUzZOQkN2OHRXLWJ0ZjRpaUlKZGJhcjRPVkhWelUwd0x1VXJuRWpKemZpR2d0QmVCdHfSAVNBVV95cUxOLTZFd2VRSWtaUXdDaEFCOVh3eHU5SXJWRVJtcmJ3bG5uWHAtZVVIbzhvc0N6clBaSWdwVFQ1Vk11a2FGb1kyZDE5Ym1JVVZCTlhjVQ?oc=5",
           "desc": "",
           "title_en": "\"170,000 Korean dishes alone\"... K-food making its way onto U.S. restaurant menus [Kim Yeon-ha's Killing Issue]",
           "title_ja": "「韓国料理のメニューだけで17万件」…米国の飲食店メニューに食い込んだKフード [キム・ヨンハのキリングイシュー]",
-          "title_zh": "“仅韩式菜单就有17万种”……深入美国餐厅菜单的韩式美食【金妍荷的杀手锏】"
-        },
-        {
-          "title": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EUUFrTHo2SDZ1b0czc3oyTEtxcENWTmRqcjZBOWlLbnpoZTdXNm1GcGN3Y0oxV2lQWHVieGZabjJ6OF93U0hlVHFEUElpd2FjZlHSAVNBVV95cUxOX0dnZFluclBQSG1BRXdZeVJPWWsxblhfZl9sOFlyT21rU3d0OXRKQU1TUzZMLWw4UWNqc0VUUGFQeEZpc2FOeFpZOXhxcGtfaGQ5bw?oc=5",
-          "desc": "",
-          "title_en": "“Never eat this; it makes your body too good”… The food that world No. 1 An Se-young has avoided for 5 years [Healthy Time]",
-          "title_ja": "「これだけは絶対食べないで。体調がすごく良くなるから」…世界ランク1位の安世英が5年間避けてきた食べ物［ヘルシータイム］",
-          "title_zh": "“千万别吃这个，身体会变得太好……”世界排名第一的安洗莹5年来一直远离的食物【健康时刻】"
-        },
-        {
-          "title": "불닭·메디큐브·아누아 앞세워 세계로…K푸드·뷰티 수출 새 기록",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TSTdnLS15RUZ1MW1WTHFpRm12V3pVeU5SamRxUXBfYzIyRUE3WHZjaVlOVUxWb3JOVHNMZHppdjRFbkZJNE5lSmtSMENWLWNzbWfSAVNBVV95cUxNQnN5SXVWNC1QOWhhOVphOE5hZjhkS012NEw5OFRYN0xhNU0xa0lDX3hMWFBTR1hETUFPMkxReE9ZLWw4Tk9aNVpjNnBEcmVLTC1haw?oc=5",
-          "desc": "",
-          "title_en": "Leading with Buldak, Medi-Cube, and Anua… New records for K-food and beauty exports",
-          "title_ja": "ブルダック・メディキューブ・ANUAを前面に押し出して世界へ…Kフード・Kビューティー輸出が新記録を達成",
-          "title_zh": "以火鸡面、MediCube、Anua为先锋，走向世界……韩式美食和美妆出口创下新纪录"
+          "title_zh": "“仅韩式菜单就有17万种”……K-Food进军美国餐厅菜单 [金妍荷的杀手锏]"
         }
       ]
     },
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
-          "title": "여름철 입맛 돋우는 제철 음식&별미들의 실체 | JTBC 260801 방송",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TbldyYWtEV1dfd0U1aHI2RW0yU1k2NnM5MG9WRVZ0dE85QW9FV29sWEd6TnpIWkF0cVBaNVA1YV9YTmlqOExNejQ3eHl0WDlmWFpQQg?oc=5",
+          "title": "\"음식엔 계급 없다\" 유명 셰프 함께 한 미식 축제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40RVRJYmtseHNQTHk1cnlQN2FVcHZVMkZUQWNhb05EdUJBNGlzUnVsbVRNeUhsdktxTXZfS2JiQk05S1VmZkE?oc=5",
           "desc": "",
-          "title_en": "The Reality of Seasonal Foods & Delicacies That Stimulate the Appetite in Summer | JTBC 260801 Broadcast",
-          "title_ja": "夏の食欲をそそる旬の料理＆珍味の実態 | JTBC 260801 放送",
-          "title_zh": "令人垂涎的夏季时令美食与特色小吃的真谛 | JTBC 260801 节目"
+          "title_en": "\"There are no classes in food\": A culinary festival with famous chefs",
+          "title_ja": "「料理に階級はない」有名シェフと一緒に楽しむグルメフェスティバル",
+          "title_zh": "“美食无等级”与知名大厨共度美食盛宴"
         },
         {
-          "title": "[게시판] 동원홈푸드, 제주도와 제주산 농산물 소비 확대 협약",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MaUJTV2NkNXZKUnJUWDR4R3l2dkJqUk1TY0x2WDZKRGpzTVMxb0E4NlhkdWJsbjVtSjVyZ3lQTnNDLTU2Qnk1RjVQdFpESkJuZVE?oc=5",
+          "title": "현대그린푸드, 10일까지 국내외 여행지 대표 메뉴 간편식 기획전",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UbXZiSjEyVGVjVy12MEEtLW9ZWW9xbml2cHdmaGdNS1ZaVkFvUGoya2ZBR1VoVVMzdmNjOWxzRDNOeFJzU1FJNWZhbndBUDlRWHc?oc=5",
           "desc": "",
-          "title_en": "[Bulletin Board] Dongwon Home Food Signs Agreement to Increase Consumption of Jeju Island and Jeju-Grown Agricultural Products",
-          "title_ja": "【掲示板】東遠ホームフード、済州島および済州産農産物の消費拡大に関する協定を締結",
-          "title_zh": "[公告板] 同源HOME FOOD与济州道签署扩大济州农产品消费协议"
+          "title_en": "Hyundai Green Food to Hold a Special Promotion for Convenient Meals Featuring Signature Dishes from Domestic and International Destinations Until the 10th",
+          "title_ja": "現代グリーンフード、10日まで国内外の旅行先の代表メニューを扱う時短料理の特別企画展を開催",
+          "title_zh": "现代格林食品将于 10 日前推出国内外热门旅游地特色菜肴的简易餐食特惠活动"
         },
         {
-          "title": "진안로컬푸드 전주호성점 23일 개장…한우 명품관도 운영",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92empEdTRFdF92WlBnalc1YTNjb2ZTZE5lblg1d2dmM1BWM2FucUJjWkJINWEtMkJGMFVPRWhxdHdoY3ZRZU1sd3RXWHdNMXRPZXc?oc=5",
+          "title": "이번엔 미국 푸드트럭 사장님? 백종원, LA서 ‘불고기 피자’ 직접 판다",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnVW1qME5PVFNXcFM5YjM4T3o2Rjd5ZHE3cFJiZ2hHMjNaNFZxaVFSZkJ6RWpRVnhiZTEtSzVZRkh6VUdUaU42ZWZyX0duUkQ3Nm1qOHJR?oc=5",
           "desc": "",
-          "title_en": "Jinan Local Food Jeonju Hoseong Branch opens on the 23rd… A premium Hanwoo (Korean beef) section will also be available.",
-          "title_ja": "チンアン・ローカルフード全州ホソン店が23日にオープン…韓牛高級館も運営",
-          "title_zh": "镇安本地食材全州湖城店将于 23 日开业……还将开设韩牛精品馆"
+          "title_en": "This time, as the owner of an American food truck? Paik Jong-won personally sells ‘Bulgogi Pizza’ in LA",
+          "title_ja": "今回はアメリカのフードトラックのオーナー？ペク・ジョンウォン、LAで「プルコギピザ」を自ら販売",
+          "title_zh": "这次是美国餐车老板？白钟元在洛杉矶亲自售卖“烤肉披萨”"
         }
       ]
     },
@@ -226,20 +226,20 @@
           "title_zh": "欧洲的食品科技：超越替代食品，着眼于原料和工艺的改进"
         },
         {
-          "title": "타마린드에 더한 고추…멕시코 아이스크림 트렌드",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3cDA5V3d6VEw4RXBOWnBibUwyeDFsTmVNVFBodFR1S1ZYV1RrbjI1YjZ6OGYzNXFpcjl5SUttdFE5T1MwUmhva3JqYmpqS0RxOUNLTVFTQQ?oc=5",
+          "title": "재료는 단순히, 정보는 명확히…미국 가공식품",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nOXdDRXE0UjRGaERNaVVfT0t4WHNZTHpRY2RwQl9zV1pFN0tiNVdkM1ZFU1JWSXpWZFM3WURNU1plZEo3LUw5RklxVmhBTDJ1TnhaX0JOYw?oc=5",
           "desc": "",
-          "title_en": "Chili added to tamarind… The Mexican ice cream trend",
-          "title_ja": "タマリンドに唐辛子をプラス…メキシコのアイスクリームトレンド",
-          "title_zh": "罗望子加辣椒……墨西哥冰淇淋潮流"
+          "title_en": "Simple ingredients, clear information… American processed foods",
+          "title_ja": "材料はシンプルに、情報は明確に…米国の加工食品",
+          "title_zh": "成分简单，信息清晰……美国加工食品"
         },
         {
-          "title": "칠레에서 화이트 와인이 1위?…제임스 서클링 98점 ‘아멜리아 샤르도네’",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96N0pNVHNXcE50LWRyTmJJdWhhVmFheWJVVk15amdzS09sM2FKNEZVa1B2ZGlPMFZnN0VmbG9MRGlPNS1Xd3VMLVZfYzlxdy1ra3dOdEJ0NA?oc=5",
+          "title": "“구독해서 먹어요” 인도네시아 점심 도시락 시장",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvYWF6QS0tV3c3R3JZeFRRWU1HYXd0aEx6TmctMWs1d3ZGeUZNTEtDQkkwMWxIWHVHR1dsUzlBMUxkcVJCY0dIRkhmWkZWX3ItVW9CdXVrTQ?oc=5",
           "desc": "",
-          "title_en": "Is white wine No. 1 in Chile?… ‘Amelia Chardonnay’ scored 98 points by James Suckling",
-          "title_ja": "チリで白ワインが1位？…ジェームズ・サックリング98点「アメリア・シャルドネ」",
-          "title_zh": "智利的白葡萄酒排名第一？……詹姆斯·萨克林评分98分“阿梅利亚霞多丽”"
+          "title_en": "“Subscribe and Eat”: Indonesia's Lunch Box Market",
+          "title_ja": "「サブスクして食べる」インドネシアの弁当市場",
+          "title_zh": "“订阅制午餐”：印尼的午餐便当市场"
         }
       ]
     }
