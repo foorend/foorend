@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T02:17:14Z",
+  "lastUpdated": "2026-12-07T12:46:18Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -17,7 +17,7 @@
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
+          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
           "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
           "title_zh": "研究发现，全国一半的中餐厅已经关门"
         },
@@ -56,7 +56,7 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
           "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
-          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前にぜひお買い求めください。",
+          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前に手に入れましょう。",
           "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
         }
       ]
@@ -69,15 +69,15 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
-          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
-          "title_zh": "走进Kitchensurfing的烹饪主题办公室，这家初创公司致力于将私人厨师与派对主办人联系起来"
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
+          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeG50UmstalFNc09tRzVFN1A1dDBWdG9DdDd5TTlUSzFuS0YySWpRRW1YU2IxalN2Uy1SWXNoVng4eEhvWU5zRWJmbjFMcnJ2WGVfWE03OTc3WjVpUmRFUWRVU0FyYXBvMUlSUVhfYzYyMXZwcVM5WHR0UDk0eFQ0ZnNYNVlCYVVCZHp1UzRYSmVITGNqYUdDTVpXZ0NlcEYzY3dnLUpheGMtdDZBUHkza0pZOHVzUnBhYUpV?oc=5",
           "desc": "",
-          "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
+          "title_ko": "식량 보호주의: 안보와 인플레이션 통제를 위해 수출을 제한하는 국가들",
           "title_ja": "食料保護主義：各国が安全保障やインフレ抑制のために輸出を制限",
           "title_zh": "粮食保护主义：各国出于安全考虑限制出口，以控制通胀"
         },
@@ -85,9 +85,9 @@
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 덱을 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -107,15 +107,15 @@
           "title": "Steal My Food Itinerary",
           "link": "https://www.eater.com/travel-restaurants/1006431/steal-my-food-itinerary",
           "desc": "A sandwich at Ercole’s in Manhattan Beach, part of Noah Galuten’s SoCal beach bar crawl itinerary. | Wonho Frank Lee\t\n\n\nSteal My Food Itinerary: A SoC",
-          "title_ko": "저의 미식 기행을 따라해보세요",
-          "title_ja": "私のグルメ旅程表を拝借する",
-          "title_zh": "偷走我的美食行程"
+          "title_ko": "저의 미식 여행 일정표를 참고하세요",
+          "title_ja": "グルメ旅の旅程表を拝借する",
+          "title_zh": "借鉴我的美食行程"
         },
         {
           "title": "Where Chef Hillary Sterling Eats on Her Day Off in NYC",
           "link": "https://www.eater.com/dining-out/1006352/hillary-sterling-favorite-restaurants-nyc",
           "desc": "Chef Hillary Sterling, the woman behind Midtown’s Ci Siamo, shows us the bakery, bar, and restaurants she visits weekly for everything from a ham and ",
-          "title_ko": "힐러리 스털링 셰프가 휴일에 뉴욕에서 즐기는 식사",
+          "title_ko": "힐러리 스털링 셰프가 뉴욕에서 휴무일에 즐기는 맛집",
           "title_ja": "シェフのヒラリー・スターリングさんがニューヨークの休日に食べるお店",
           "title_zh": "大厨Hillary Sterling在纽约休假时会去哪里用餐"
         }
@@ -131,25 +131,25 @@
           "title": "한국서 '280만개' 팔렸다…2030 열광한 '일본 음식' 뭐길래 [도쿄나우]",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ESGdoenltd0JaWkJ3RHMtcGUwaTJzQ1ptelh1MkhaY05hV1kxVFhjRUxUVjM4d1YwVnI1ZTBndW5lM1FPeUphOUNxRjgxOS1LV1Q1eFlUU1ZxQQ?oc=5",
           "desc": "",
-          "title_en": "'2.8 million' sold in South Korea… What is the 'Japanese food' that 2030s are raving about? [Tokyo Now]",
-          "title_ja": "韓国で「280万個」が売れた…Z世代が熱狂する「日本の食べ物」とは何か [TOKYO NOW]",
-          "title_zh": "在韩国售出“280万份”……让2030一代为之疯狂的“日本美食”究竟是什么？【东京时讯】"
+          "title_en": "'2.8 million' sold in South Korea… What is the 'Japanese food' that 20-30-year-olds are raving about? [Tokyo Now]",
+          "title_ja": "韓国で「280万個」が売れた…20代が熱狂する「日本の食べ物」とは [TOKYO NOW]",
+          "title_zh": "在韩国售出“280万份”……让2030一代为之疯狂的“日本美食”是什么？【东京现在】"
         },
         {
-          "title": "\"환불해주세요\"…손님이 증거라며 보낸 제육볶음 사진의 반전",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YRHg0TXY3ejlvR1J1dEJZWjdidzZsdFZsRGVJQklGblp0d1ZyM3V4blU0Q1FDQ0lzQUJyTVNtTWJ0UXlaLU5YNjl2enhLVVpwczVWb3RnbjRzUQ?oc=5",
+          "title": "[단독] 이민진, '파친코'·'백만장자를 위한 공짜음식' 국내 재출간",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85dzR3WnF2Tk9jZmo3MWVIV1NVRnBZaWQ4TmRESzFIUWdGY2RpZFg1VGtrSjdjaEVwWTBlODJERFZ5dUwzMUI3bVpRREZPMnFoVDVJVXhiUmZfZw?oc=5",
           "desc": "",
-          "title_en": "\"Please refund me…\" The twist in the photo of stir-fried pork that the customer sent as evidence.",
-          "title_ja": "「返金してください」…お客さんが証拠だと送ってきたプルコギの写真の意外な事実",
-          "title_zh": "“请退款”……顾客声称作为证据发送的炒猪肉照片的真相"
+          "title_en": "[Exclusive] Min Jin Lee's 'Pachinko' and 'Free Food for Millionaires' to be republished in Korea",
+          "title_ja": "【単独】イ・ミンジン、『パチンコ』『百万長者のための無料の食事』を韓国で再出版",
+          "title_zh": "【独家】李敏金的《柏青哥》和《百万富翁的免费餐》将在韩国重新出版"
         },
         {
-          "title": "커피 대신 어묵탕 한 컵 들고 출근?…카페 신메뉴에 '화들짝' [권용훈의 트렌드워치]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTVRNV3dRYUhBQmRkb2NOdndjUXdaRzVZLWFjUDY5ZEpTWGVGUFg0MGlZZHpzOVI0TE01NkNnVFJuSDhldVFYejktaWVPWWNkRy16NzViVzJFUQ?oc=5",
+          "title": "에쓰푸드, 농식품 R&D 기술상용화 성과로 푸드테크 분야 농식품부 장관상 수상",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54V3BvWFd0MEVFM1I1SEZZUEtKYTJNWG9XWnRzM1Q1SENjV01KRl9yRkRLOGFuOC1acklmYlloQlBRSFZpZkNFSFBMakJkYmhPTExQTmtyeS1tUQ?oc=5",
           "desc": "",
-          "title_en": "Going to work with a cup of fish cake soup instead of coffee?… 'Surprised' by the café's new menu [Kwon Yong-hoon's Trend Watch]",
-          "title_ja": "コーヒーの代わりに、おでんのスープを一杯持って出勤？…カフェの新メニューに「びっくり」[クォン・ヨンフンのトレンドウォッチ]",
-          "title_zh": "上班时，拿一杯鱼糕汤代替咖啡？……咖啡馆的新菜单让人“大吃一惊”【权勇勋的趋势观察】"
+          "title_en": "S-Food Receives the Minister of Agriculture, Food and Rural Affairs Award in the Food Tech Category for Its Achievements in Commercializing Agri-Food R&D Technologies",
+          "title_ja": "エスフード、農食品R&D技術の商業化の成果でフードテック分野の農林水産食品部大臣賞を受賞",
+          "title_zh": "S Food 因农食品研发技术商业化成果荣获农林畜产食品部部长奖"
         }
       ]
     },
@@ -161,24 +161,24 @@
           "title": "한국인들 즐겨 먹는 ‘소울푸드’인데…“세계 최고 팬케이크, 매콤·바삭 매력” CNN도 주목했다",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVVVrTkJkcnRXZGxWUndlNi02SzVsSlE4QTJydEFQc2paQVg4SE5YdWVRMkFXVm9SdWpXSm1yZ1dBMzV1TzVIeHpOZG5OOEJvOEHSAVNBVV95cUxPRS1hYnFuNUxwMnZqZW1YYi1BZmUyM0FwT29vWVVESkNCMHZCbXhidW9OTWYxd3VZaVZudHFxUXZKaWlBZ1ZPUTdmUW9ReFlsVnlZSQ?oc=5",
           "desc": "",
-          "title_en": "It's a \"soul food\" that Koreans love to eat… Even CNN took notice of the \"world's best pancakes, with their spicy and crispy appeal.\"",
-          "title_ja": "韓国人がよく食べる「ソウルフード」だが…「世界最高のパンケーキ、ピリ辛でカリカリの魅力」CNNも注目",
-          "title_zh": "这是韩国人喜爱的“灵魂美食”……“世界上最好吃的煎饼，香辣酥脆的魅力”连CNN也关注到了"
+          "title_en": "It's a \"soul food\" that Koreans love to eat… Even CNN took notice of it, calling it \"the world's best pancake, with its spicy and crispy appeal.\"",
+          "title_ja": "韓国人がよく食べる「ソウルフード」なのに…「世界最高のパンケーキ、ピリ辛でカリカリの魅力」とCNNも注目",
+          "title_zh": "这是韩国人喜爱的“灵魂美食”……“世界上最好吃的煎饼，香辣酥脆的魅力”连CNN也关注了"
         },
         {
           "title": "“남은 연차로 미식 여행 떠나요”…현대그린푸드, 세계 각국 간편식 할인",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNQ0hjSTljVlA2TzNiMTNxZzBsTzl2eTJrV2sydWFqY2YxSjVUX1hOVlJfbGNLRHhYYVdMb0lvcXlJVy1ud2RXdGh3ZGZ0a3RYSlHSAVNBVV95cUxOcG1SOG1yNTRlcDFCSlVnS2RUd05vbjZkMTNiZXV0dV9hdXJmUlJDbXFVcXJQdFB4NklqTENPQ1QtZmw2c2MyLXozbl82ODE5d3A3QQ?oc=5",
           "desc": "",
-          "title_en": "“Use your remaining annual leave to go on a culinary trip”… Hyundai Green Food offers discounts on ready-to-eat meals from around the world",
+          "title_en": "“Let's go on a gourmet trip with the remaining annual leave”… Hyundai Green Food offers discounts on ready-to-eat meals from around the world",
           "title_ja": "「残りの有給休暇でグルメ旅行に行こう」…現代グリーンフード、世界各国の簡便食を割引",
-          "title_zh": "“用剩下的年假去一场美食之旅”……现代格林食品推出全球各国简餐优惠活动"
+          "title_zh": "“用剩下的年假去一场美食之旅”……现代格林食品推出全球各国简餐折扣活动"
         },
         {
           "title": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EUUFrTHo2SDZ1b0czc3oyTEtxcENWTmRqcjZBOWlLbnpoZTdXNm1GcGN3Y0oxV2lQWHVieGZabjJ6OF93U0hlVHFEUElpd2FjZlHSAVNBVV95cUxOX0dnZFluclBQSG1BRXdZeVJPWWsxblhfZl9sOFlyT21rU3d0OXRKQU1TUzZMLWw4UWNqc0VUUGFQeEZpc2FOeFpZOXhxcGtfaGQ5bw?oc=5",
           "desc": "",
           "title_en": "“Never eat this; it makes your body too good”… The food that world No. 1 An Se-young has avoided for 5 years [Healthy Time]",
-          "title_ja": "「これだけは絶対食べるな。体調がすごく良くなるから」…世界ランク1位の安世英が5年間避けてきた食べ物［ヘルシータイム］",
+          "title_ja": "「これだけは絶対食べないで。体調がすごく良くなるから」…世界ランク1位の安世英が5年間避けてきた食べ物［ヘルシータイム］",
           "title_zh": "“千万别吃这个，身体会变得太好……”世界排名第一的安世英5年来一直远离的食物【健康时刻】"
         }
       ]
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
-          "title": "\"음식엔 계급 없다\" 유명 셰프 함께 한 미식 축제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyekl1WTlIQ2p5QUxTOThYcUo4Wmhvbk1qeWhGQUc0VWZVSWh5QnJoT1BpU00xREY0d3hrb2IwMXpLOGZ4LWNDeFVxQ3BLUWRqTDdydg?oc=5",
+          "title": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Eb0N3TGIySHVLWVJRbEQ2WF9samR4d3lia3lhY3JvbEFVSExvRkNWejBVRWllRldMZDhYN1czYjUwM0p3RlE?oc=5",
           "desc": "",
-          "title_en": "\"There are no classes in food\": A culinary festival with famous chefs",
-          "title_ja": "「料理に階級はない」有名シェフと一緒に楽しむグルメフェスティバル",
-          "title_zh": "“美食无等级”与知名大厨共度美食盛宴"
+          "title_en": "S-Food Receives the \"Minister of Agriculture, Food and Rural Affairs Award\" for Its Achievements in Commercializing Food Tech",
+          "title_ja": "Sフード、フードテックの商業化の成果で「農林畜産食品部長官賞」を受賞",
+          "title_zh": "S Food 因食品科技商业化成果荣获“农林畜产食品部部长奖”"
         },
         {
-          "title": "현대그린푸드, 10일까지 국내외 여행지 대표 메뉴 간편식 기획전",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UbXZiSjEyVGVjVy12MEEtLW9ZWW9xbml2cHdmaGdNS1ZaVkFvUGoya2ZBR1VoVVMzdmNjOWxzRDNOeFJzU1FJNWZhbndBUDlRWHc?oc=5",
+          "title": "처치곤란 콩비지를 영양간식으로…푸드업사이클링 서울간식 출시",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xOFFqcENKYzZ4YnRQMXAzWlhLOXJRRHBGTDdMSjhOeXNGUE9jR1lIdWx5aDJSWVJKUXljdFE1Q2RqellObWFKU0NFTzhidnREZnc?oc=5",
           "desc": "",
-          "title_en": "Hyundai Green Food to hold a special promotion for easy-to-prepare dishes representing popular domestic and international travel destinations until the 10th",
-          "title_ja": "現代グリーンフード、10日まで国内外の旅行先の代表メニューを扱うインスタント食品の特別企画展を開催",
-          "title_zh": "现代绿色食品将于 10 日前推出国内外热门旅游目的地特色菜肴的简便餐食特别企划活动"
+          "title_en": "Turning unwanted soybean pulp into a nutritious snack… Launch of Food Upcycling Seoul Snack",
+          "title_ja": "処理に困るおからを栄養満点のスナックに…フードアップサイクリング「ソウルスナック」発売",
+          "title_zh": "将难以处理的豆渣制成营养零食……推出首尔零食“Food Upcycling”"
         },
         {
-          "title": "현대그린푸드, 50대 그룹 계열사 중 장애인 고용률 1위…비결은 ‘그린메이트’",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1UbGhmem9XUGtfZlFoR1NSYlVtZV9XYVgxZGsxcVRUUDMzaEIzX2Foa3cwSHF2NmtPTUNpWU1QdVZkU0w1ZEE?oc=5",
+          "title": "롯데웰푸드, 아이디어스와 협업…빼빼로 책갈피·가나 키링 출시",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SN1hTeUFpaFdBSzRmaDNSb1NNa3NJNlRDUXlfYVF3Ul9OSVFEZWY0MVRNWjhDRFlLanhpNXp5c1ZTejZEMVFkOVlKbGcyd2xGNmc?oc=5",
           "desc": "",
-          "title_en": "Hyundai Green Food Ranks First in Disability Employment Among Top 50 Group Affiliates… The Secret is \"Green Mate\"",
-          "title_ja": "現代グリーンフード、50大グループ系列会社の中で障害者雇用率1位…その秘訣は「グリーンメイト」",
-          "title_zh": "现代绿色食品在 50 家集团旗下子公司中残疾人就业率排名第一……秘诀在于“绿色伙伴”"
+          "title_en": "LOTTE Wellfood collaborates with IDUS… Launches Pepero bookmarks and Ghana keychains",
+          "title_ja": "ロッテウェルフード、アイディアスとコラボ…ペペロのしおり・ガーナのキーリングを発売",
+          "title_zh": "乐天食品与IDES合作……推出Pepero书签和Ghana钥匙扣"
         }
       ]
     },
@@ -218,28 +218,28 @@
       "site": "https://www.realfoods.co.kr",
       "items": [
         {
-          "title": "프랑스 건기식, 개인 맞춤형 서비스 인기",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12VUR3M0l3V2dIRk9kY19IWmlkRllXaFR4R0hVaDQwa1FfR2tNMlpONHpnUnhIT0c3TEtrVmRFYXcyQm14WW1iMEhaWXVRU1Vwdm8wcEMyQQ?oc=5",
-          "desc": "",
-          "title_en": "French health supplements, personalized services gaining popularity",
-          "title_ja": "フランスの健康機能食品、パーソナライズされたサービスが人気",
-          "title_zh": "法国保健食品、个性化服务备受欢迎"
-        },
-        {
           "title": "유럽 푸드테크, 대체식품 넘어 원료·공정 개선으로",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BdXV1Y0RPbkVZMHVKcWNKVVlpb2ZPUC1GUENHUl9tV2J1U0ZLVGRHa1N3ek53aXdtd1E2X3Q0NkgtVThZOFU5MGRFcUg3SURQYmtlaGRtNA?oc=5",
           "desc": "",
-          "title_en": "European food tech: Beyond alternative foods to improving ingredients and processes",
+          "title_en": "European Food Tech: Beyond Alternative Foods to Improving Ingredients and Processes",
           "title_ja": "ヨーロッパのフードテック、代替食品を超えて原料・工程の改善へ",
           "title_zh": "欧洲的食品科技：超越替代食品，着眼于原料和工艺的改进"
         },
         {
-          "title": "유럽, ‘파이버맥싱’ 트렌드가 뜬다",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JMWJZbUs5WmdZdTAwYkVSWTdRMXFDM3JndXRlRXBWbFBHRVVXRElWRFJuTTg0UXI5ZWpCVVBhS2hqOFlMZmh1SlBFMU9udGpaZ3JMTmkzZw?oc=5",
+          "title": "“초콜릿 풍미 더했어요”…나폴레옹베이커리 ‘쇼콜라슈톨렌’ 선봬",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqWGExaEFHZUZqS01uZDBCY1plQl9vVkJ0RzI2a0RXTk9VZGpENGsxV3hBZmVJb20xRk5iTVlodm41YU1HUlAwZjg4WFhHRlRsYVItVjJ1UQ?oc=5",
           "desc": "",
-          "title_en": "The ‘Fiber Maxing’ Trend Is On the Rise in Europe",
-          "title_ja": "ヨーロッパで「ファイバーマキシング」のトレンドが注目を集める",
-          "title_zh": "欧洲，“纤维增强”趋势正在兴起"
+          "title_en": "\"We've added a chocolate flavor\"... Napoleon Bakery introduces \"Chocolat Stollen\"",
+          "title_ja": "「チョコレートの風味をプラスしました」…ナポレオンベーカリーが「ショコラシュトーレン」を発売",
+          "title_zh": "“增加了巧克力的味道”……拿破仑烘焙坊推出“巧克力什锦面包”"
+        },
+        {
+          "title": "‘저당 굴소스’ 먹고 홍콩 가자…이금기 쿠팡 인증 이벤트",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82RGNTdGh4NUFwUXNaUWowLVVtb2wySGhhOE90LWxvYW96ZWI1NWFzS21JWHlhbDhIWmc2MXV0YmdPczdIUG4ydnJxQVdBUk0yUVdFNUxHSQ?oc=5",
+          "desc": "",
+          "title_en": "Let's go to Hong Kong after trying ‘Low-Sodium Oyster Sauce’… Lee Kum Kee Coupang Certification Event",
+          "title_ja": "「低糖オイスターソース」を食べて香港へ行こう…李錦記クーパン認証イベント",
+          "title_zh": "品尝“低糖蚝油”，一起去香港……李锦记 Coupang 认证活动"
         }
       ]
     }
