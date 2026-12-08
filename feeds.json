@@ -1,33 +1,33 @@
 {
-  "lastUpdated": "2026-12-08T04:00:15Z",
+  "lastUpdated": "2026-12-08T17:45:33Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
       "site": "https://www.restaurantbusinessonline.com/",
       "items": [
         {
+          "title": "Crumbl, which is struggling with closures, tries a cake concept",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2lTSmVpQWhLUjZ3aUNuR3FEQzZlMi0xdGxBQWhQZEcxUEF0dE5zY29TeUVEZHhVanpxVlc0TjAyRW9KSDhXMURJcWlOWkZ1S1RicXEtdmJZQnBlcmdGaTEzVjQ4VFdSWWJPOVpoblBQX1NkVEZLMWUtZ0lnVVVaS2xKQmxGcUdjSGVYRGNFaWVtR1BQcGI3V3ROUVBLWmM?oc=5",
+          "desc": "",
+          "title_ko": "폐점 위기에 처한 Crumbl, 케이크 콘셉트 시도",
+          "title_ja": "閉店に苦しむCrumblがケーキのコンセプトを試す",
+          "title_zh": "Crumbl正面临着多家门店关闭的困境，于是尝试了一种蛋糕概念"
+        },
+        {
+          "title": "The last of a once-sprawling franchisee empire declares bankruptcy",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjNQYUZlU2trN3BCazNHd3dxN2JtWFBRNVYwbVMwdTlyOXhJeEdfdWViSml2REdRTzNIMHRNNnRMTFZXam50OVl3bTRHem1KSEdoZ2o1NUhkdlNLdDBfNXcyT2ZJS3p3UDlIWUVJWWR5S1FuQkhwTXhreGIwejBJMHFVSmJMVlJvWjVMbFVWamFFVVlEemo2WkRhR0xyd09TWG1BWmx2dw?oc=5",
+          "desc": "",
+          "title_ko": "한때 거대한 프랜차이즈 제국이었던 곳의 마지막 지점이 파산을 선언했습니다.",
+          "title_ja": "かつて広大なフランチャイズ帝国を築いた企業の最後が破産を宣言",
+          "title_zh": "一个曾经庞大的特许经营帝国宣告破产，这是其最后的挣扎。"
+        },
+        {
           "title": "Wendy’s rethinks the barbell",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpZHc1WjdlOEdaa1hKOWtZeXZoWGtnMjhLNVdsVFRmQ1Jkd0tSR2QwdjllOFpRSV9YakNUVTNNbGRrV2UyVmlMemlwU21SRW5vRGJhb3BpZmVCcGo0OUtpTk5Hb2ZIRTB3MTVMNkVGY2EwZXhEZHZua2xR?oc=5",
           "desc": "",
-          "title_ko": "Wendy’s rethinks the barbell",
-          "title_ja": "Wendy’s rethinks the barbell",
-          "title_zh": "Wendy’s rethinks the barbell"
-        },
-        {
-          "title": "Warren Buffett had a special relationship with the fast-food business",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa19SYkZUQ01rSGdjYWFQN3hyNC1Bam9waFNUUUk3dG1mRGR3T1lnbUpHa3VZTzA4SDhFb3FWSWl4V2g5WGkyNE9hc0xiMzNuQzB4TnFqTDh5Q0RrZEJNX0thWFk1UjZ3b2tfVmtEYjA0MUlGc1hiOTVzMVFMaWs0NWFKRHNkY2QxcV9Ldk93enVfMDZtWWtqaU0zNUd5WnBFaUtWNTFWa3Y?oc=5",
-          "desc": "",
-          "title_ko": "Warren Buffett had a special relationship with the fast-food business",
-          "title_ja": "Warren Buffett had a special relationship with the fast-food business",
-          "title_zh": "Warren Buffett had a special relationship with the fast-food business"
-        },
-        {
-          "title": "Restaurant Business Magazine - Trends, Ideas and News",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HRDVTSUZUd1hFcEpYN0pILVdUSzVqUUVDLWRjMlBYMk9GbXNkQldXTWZ0UXFwNjF1blBqTFozVThMdkdjVnRXdUNrVmQwdw?oc=5",
-          "desc": "",
-          "title_ko": "Restaurant Business Magazine - Trends, Ideas and News",
-          "title_ja": "Restaurant Business Magazine - Trends, Ideas and News",
-          "title_zh": "Restaurant Business Magazine - Trends, Ideas and News"
+          "title_ko": "웬디스, 바벨 전략을 재고하다",
+          "title_ja": "ウェンディーズがバーベル戦略を見直す",
+          "title_zh": "温蒂汉堡重新思考哑铃策略"
         }
       ]
     },
@@ -39,25 +39,25 @@
           "title": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERDbnZoV2FhSGE2R3BlT1hjTmh5WjNRem1CcE41eTNhT2JZdjZsRDNxUGRhRWtzRGM5dVJNcnkwb1FGbTljWUx4Z2J0WklRTE84dXFHNUJ5cmFNNmJHZFFQYlY4TmtQOTZCZHRzU3p1VzlQYl9uczZjUGFjLWZTaw?oc=5",
           "desc": "",
-          "title_ko": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
-          "title_ja": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
-          "title_zh": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland"
-        },
-        {
-          "title": "'McBroken' Website Tells McFlurry Fans the Status of Every McDonald's Ice Cream Machine in Real Time",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOENiSW9IR2xIaG9BNkhpYnhEWTNmNVQ1VEhkXzh4a2Z3bWZ5a1UwSDY1Q1RUU0pPZUV2WDZBazJHSUNnTVNuWE02VlZLYVY0RTNGWVpmVl9PWjVrYUpNLXBrM0JMMWlrblZVanlYWEhzdFBycVp6Sml4R2NrTTd0MTJtejNZZw?oc=5",
-          "desc": "",
-          "title_ko": "'McBroken' Website Tells McFlurry Fans the Status of Every McDonald's Ice Cream Machine in Real Time",
-          "title_ja": "'McBroken' Website Tells McFlurry Fans the Status of Every McDonald's Ice Cream Machine in Real Time",
-          "title_zh": "'McBroken' Website Tells McFlurry Fans the Status of Every McDonald's Ice Cream Machine in Real Time"
+          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 청구",
+          "title_ja": "メキシコビール「テカテ」は実際にはオランダで醸造されているという訴訟",
+          "title_zh": "诉讼称墨西哥啤酒Tecate实际上是在荷兰酿造的"
         },
         {
           "title": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
-          "title_ko": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
-          "title_ja": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
-          "title_zh": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone"
+          "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
+          "title_ja": "大人気のフードアドベントカレンダーが売り切れ間近です。なくなる前にぜひお買い求めください。",
+          "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
+        },
+        {
+          "title": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
+          "desc": "",
+          "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
+          "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
+          "title_zh": "安东尼·波登和埃里克·里佩特推出新款巧克力棒"
         }
       ]
     },
@@ -69,25 +69,25 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
-          "title_ja": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
-          "title_zh": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts"
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
+          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeG50UmstalFNc09tRzVFN1A1dDBWdG9DdDd5TTlUSzFuS0YySWpRRW1YU2IxalN2Uy1SWXNoVng4eEhvWU5zRWJmbjFMcnJ2WGVfWE03OTc3WjVpUmRFUWRVU0FyYXBvMUlSUVhfYzYyMXZwcVM5WHR0UDk0eFQ0ZnNYNVlCYVVCZHp1UzRYSmVITGNqYUdDTVpXZ0NlcEYzY3dnLUpheGMtdDZBUHkza0pZOHVzUnBhYUpV?oc=5",
           "desc": "",
-          "title_ko": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
-          "title_ja": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
-          "title_zh": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation"
+          "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
+          "title_ja": "食料保護主義：各国が安全保障やインフレ抑制のために輸出を制限",
+          "title_zh": "粮食保护主义：各国为保障粮食安全、控制通胀而限制出口"
         },
         {
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
-          "title_ja": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
-          "title_zh": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others"
+          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -99,25 +99,25 @@
           "title": "A New Italian Restaurant Builds a Witchy Menu Around Moon Phases",
           "link": "https://www.eater.com/dining-out/1007529/new-italian-restaurant-ellizabetta-la-strega-washington-dc-video",
           "desc": "The owner and sommelier behind Georgetown’s Apéro and La Boheme, Elli Benchimol opened a new Italian restaurant in Washington, D.C. that honors her gr",
-          "title_ko": "A New Italian Restaurant Builds a Witchy Menu Around Moon Phases",
-          "title_ja": "A New Italian Restaurant Builds a Witchy Menu Around Moon Phases",
-          "title_zh": "A New Italian Restaurant Builds a Witchy Menu Around Moon Phases"
+          "title_ko": "달의 주기를 중심으로 마법 같은 메뉴를 선보이는 새로운 이탈리아 레스토랑",
+          "title_ja": "月の満ち欠けに合わせた魔法のようなメニューを提供する新しいイタリアンレストラン",
+          "title_zh": "一家新开的意大利餐厅围绕月相打造巫术菜单"
         },
         {
-          "title": "Caroline Schiff’s Black Forest Trifle from Daily Dessert",
+          "title": "Caroline Schiff’s Black Forest Trifle from ‘Daily Dessert’",
           "link": "https://www.eater.com/cookbooks-eater-at-home/1005835/caroline-schiffs-black-forest-trifle-from-daily-dessert",
           "desc": "Consider this an invitation to party with some of the most interesting people in food. In You’re Invited: The Eater Party Playbook, we take our favori",
-          "title_ko": "Caroline Schiff’s Black Forest Trifle from Daily Dessert",
-          "title_ja": "Caroline Schiff’s Black Forest Trifle from Daily Dessert",
-          "title_zh": "Caroline Schiff’s Black Forest Trifle from Daily Dessert"
+          "title_ko": "캐롤라인 시프(Caroline Schiff)의 '데일리 디저트(Daily Dessert)'에 소개된 블랙 포레스트 트라이플",
+          "title_ja": "キャロライン・シフの「Daily Dessert」からのブラックフォレスト・トライフル",
+          "title_zh": "Caroline Schiff的《每日甜点》中的黑森林杂果冻糕"
         },
         {
           "title": "Caroline Schiff’s Black and White Macaroons",
           "link": "https://www.eater.com/holidays/1005839/caroline-schiff-black-and-white-macaroons-recipe",
           "desc": "Consider this an invitation to party with some of the most interesting people in food. In You’re Invited: The Eater Party Playbook, we take our favori",
-          "title_ko": "Caroline Schiff’s Black and White Macaroons",
-          "title_ja": "Caroline Schiff’s Black and White Macaroons",
-          "title_zh": "Caroline Schiff’s Black and White Macaroons"
+          "title_ko": "캐롤라인 시프(Caroline Schiff)의 블랙 앤 화이트 마카롱",
+          "title_ja": "キャロライン・シフのブラック＆ホワイトマカロン",
+          "title_zh": "Caroline Schiff的黑白马卡龙"
         }
       ]
     }
@@ -128,28 +128,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "한국서 '280만개' 팔렸다…2030 열광한 '일본 음식' 뭐길래 [도쿄나우]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ESGdoenltd0JaWkJ3RHMtcGUwaTJzQ1ptelh1MkhaY05hV1kxVFhjRUxUVjM4d1YwVnI1ZTBndW5lM1FPeUphOUNxRjgxOS1LV1Q1eFlUU1ZxQQ?oc=5",
+          "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 9일 띠별 추천 점심메뉴",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYzdmT1VSenNhSEtWRHhBZUdkVEVtb1hpck4yV2JxeEQtSG5XWVNMYzVEZlBpSkJlS3RJWVdRSnBFQkRXb2JVRFNMY1VTYlB5RnVkMzRxbi1sZw?oc=5",
           "desc": "",
-          "title_en": "한국서 '280만개' 팔렸다…2030 열광한 '일본 음식' 뭐길래 [도쿄나우]",
-          "title_ja": "한국서 '280만개' 팔렸다…2030 열광한 '일본 음식' 뭐길래 [도쿄나우]",
-          "title_zh": "한국서 '280만개' 팔렸다…2030 열광한 '일본 음식' 뭐길래 [도쿄나우]"
-        },
-        {
-          "title": "[단독] 이민진, '파친코'·'백만장자를 위한 공짜음식' 국내 재출간",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85dzR3WnF2Tk9jZmo3MWVIV1NVRnBZaWQ4TmRESzFIUWdGY2RpZFg1VGtrSjdjaEVwWTBlODJERFZ5dUwzMUI3bVpRREZPMnFoVDVJVXhiUmZfZw?oc=5",
-          "desc": "",
-          "title_en": "[단독] 이민진, '파친코'·'백만장자를 위한 공짜음식' 국내 재출간",
-          "title_ja": "[단독] 이민진, '파친코'·'백만장자를 위한 공짜음식' 국내 재출간",
-          "title_zh": "[단독] 이민진, '파친코'·'백만장자를 위한 공짜음식' 국내 재출간"
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for December 9th",
+          "title_ja": "【今日の運勢】今日は何を食べる？…12月9日の干支別のランチメニューおすすめ",
+          "title_zh": "【今日运势】今天吃什么？……12月9日按生肖推荐的午餐菜单"
         },
         {
           "title": "에쓰푸드, 농식품 R&D 기술상용화 성과로 푸드테크 분야 농식품부 장관상 수상",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54V3BvWFd0MEVFM1I1SEZZUEtKYTJNWG9XWnRzM1Q1SENjV01KRl9yRkRLOGFuOC1acklmYlloQlBRSFZpZkNFSFBMakJkYmhPTExQTmtyeS1tUQ?oc=5",
           "desc": "",
-          "title_en": "에쓰푸드, 농식품 R&D 기술상용화 성과로 푸드테크 분야 농식품부 장관상 수상",
-          "title_ja": "에쓰푸드, 농식품 R&D 기술상용화 성과로 푸드테크 분야 농식품부 장관상 수상",
-          "title_zh": "에쓰푸드, 농식품 R&D 기술상용화 성과로 푸드테크 분야 농식품부 장관상 수상"
+          "title_en": "S Food receives the Minister of Agriculture, Food and Rural Affairs Award in the Food Tech category for its achievements in commercializing agricultural and food R&D technologies.",
+          "title_ja": "エスフード、農食品R&D技術の商業化の成果でフードテック分野の農林水産食品部大臣賞を受賞",
+          "title_zh": "S Food 因农食品研发技术商业化成果荣获农林畜产食品部部长奖"
+        },
+        {
+          "title": "[단독] 이민진, '파친코'·'백만장자를 위한 공짜음식' 국내 재출간",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85dzR3WnF2Tk9jZmo3MWVIV1NVRnBZaWQ4TmRESzFIUWdGY2RpZFg1VGtrSjdjaEVwWTBlODJERFZ5dUwzMUI3bVpRREZPMnFoVDVJVXhiUmZfZw?oc=5",
+          "desc": "",
+          "title_en": "[Exclusive] Min Jin Lee's 'Pachinko' and 'Free Food for Millionaires' to be republished in Korea",
+          "title_ja": "【単独】イ・ミンジン、『パチンコ』『百万長者のための無料の食事』を韓国で再出版",
+          "title_zh": "【独家】李敏金的《柏青哥》和《百万富翁的免费餐》将在韩国重新出版"
         }
       ]
     },
@@ -161,25 +161,25 @@
           "title": "한국인들 즐겨 먹는 ‘소울푸드’인데…“세계 최고 팬케이크, 매콤·바삭 매력” CNN도 주목했다",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVVVrTkJkcnRXZGxWUndlNi02SzVsSlE4QTJydEFQc2paQVg4SE5YdWVRMkFXVm9SdWpXSm1yZ1dBMzV1TzVIeHpOZG5OOEJvOEHSAVNBVV95cUxPRS1hYnFuNUxwMnZqZW1YYi1BZmUyM0FwT29vWVVESkNCMHZCbXhidW9OTWYxd3VZaVZudHFxUXZKaWlBZ1ZPUTdmUW9ReFlsVnlZSQ?oc=5",
           "desc": "",
-          "title_en": "한국인들 즐겨 먹는 ‘소울푸드’인데…“세계 최고 팬케이크, 매콤·바삭 매력” CNN도 주목했다",
-          "title_ja": "한국인들 즐겨 먹는 ‘소울푸드’인데…“세계 최고 팬케이크, 매콤·바삭 매력” CNN도 주목했다",
-          "title_zh": "한국인들 즐겨 먹는 ‘소울푸드’인데…“세계 최고 팬케이크, 매콤·바삭 매력” CNN도 주목했다"
+          "title_en": "It's a \"soul food\" that Koreans love to eat… Even CNN took notice of it, calling it \"the world's best pancakes, with a spicy and crispy appeal.\"",
+          "title_ja": "韓国人がよく食べる「ソウルフード」なのに…「世界最高のパンケーキ、ピリ辛でカリカリの魅力」CNNも注目",
+          "title_zh": "这是韩国人喜爱的“灵魂美食”……“世界上最好吃的煎饼，香辣酥脆的魅力”连CNN也关注到了"
         },
         {
-          "title": "“남은 연차로 미식 여행 떠나요”…현대그린푸드, 세계 각국 간편식 할인",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNQ0hjSTljVlA2TzNiMTNxZzBsTzl2eTJrV2sydWFqY2YxSjVUX1hOVlJfbGNLRHhYYVdMb0lvcXlJVy1ud2RXdGh3ZGZ0a3RYSlHSAVNBVV95cUxOcG1SOG1yNTRlcDFCSlVnS2RUd05vbjZkMTNiZXV0dV9hdXJmUlJDbXFVcXJQdFB4NklqTENPQ1QtZmw2c2MyLXozbl82ODE5d3A3QQ?oc=5",
+          "title": "4m 탕후루에 1ℓ 밀크티 “2시간 기다려도 못 사요”…되팔이까지 붙은 초대형 中음식들",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xWTE1OGxrZ2dteUpleGRXdHdDMzlrVThPa3NxVWtHclpNUlNJMHc5NVRTNWxKT3RsUUF6TmJxRHFkeU5PU01zbG5CRms5ZGNBN3fSAVNBVV95cUxQU3hQWEJjMjl3YzJ0MVhzYVNoa1lodE5FTlpwM3czWHdTVUVxY2wtTlhoYmN3SE9wZUpWUElWeW11UnV6bW1ERWFoRnU4bVJHeDI0TQ?oc=5",
           "desc": "",
-          "title_en": "“남은 연차로 미식 여행 떠나요”…현대그린푸드, 세계 각국 간편식 할인",
-          "title_ja": "“남은 연차로 미식 여행 떠나요”…현대그린푸드, 세계 각국 간편식 할인",
-          "title_zh": "“남은 연차로 미식 여행 떠나요”…현대그린푸드, 세계 각국 간편식 할인"
+          "title_en": "\"Even if you wait for 2 hours, you can't buy it…\" 4-meter-long tanghulu and 1-liter milk tea: oversized Chinese foods that are even being resold",
+          "title_ja": "4mの탕후루（タンフル）に1ℓのミルクティー「2時間待っても買えない」…転売ヤーまで現れた超大型の中国グルメ",
+          "title_zh": "4米长的冰糖葫芦，1升的奶茶“等2个小时也买不到”……还有黄牛倒卖的超大份中国美食"
         },
         {
-          "title": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EUUFrTHo2SDZ1b0czc3oyTEtxcENWTmRqcjZBOWlLbnpoZTdXNm1GcGN3Y0oxV2lQWHVieGZabjJ6OF93U0hlVHFEUElpd2FjZlHSAVNBVV95cUxOX0dnZFluclBQSG1BRXdZeVJPWWsxblhfZl9sOFlyT21rU3d0OXRKQU1TUzZMLWw4UWNqc0VUUGFQeEZpc2FOeFpZOXhxcGtfaGQ5bw?oc=5",
+          "title": "“배달음식은 받고 싶습니까?” 청담동 아파트에 뿔난 기사들…결국 집단 대응 예고",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xUTlqVnVlSmJmNi1fLXJlbkZZTGktVUxmUmdGcWRmQlp3ZFV1d3lTUk1fV1lYakRNYXpILWlSUXUyTS1FYmxQSEhuVl9pWl9YMlHSAVNBVV95cUxNMmRSZXJaMm10cjJ1YWpPaUpnaml4b2NzUkRicFRJbDNFOGg2OGYtTmJ6VU9HZkRvZXpOM0pJb3FsUzNUZ0p2UnVROVIzN2ZKZzN0QQ?oc=5",
           "desc": "",
-          "title_en": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
-          "title_ja": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]",
-          "title_zh": "“이건 절대 먹지마라, 몸 너무 좋아져”…세계 1위 안세영이 5년간 멀리한 음식 [헬시타임]"
+          "title_en": "“Do you want to receive food deliveries?” Delivery drivers angered by an apartment complex in Cheongdam-dong… Finally announce collective action",
+          "title_ja": "「配達の料理を受け取りたいですか？」 清潭洞のアパートに怒った配達員たち…結局、集団対応を予告",
+          "title_zh": "“您想接收外卖吗？” 清潭洞公寓的送餐员们怒气冲天……最终宣布将采取集体行动"
         }
       ]
     },
@@ -191,25 +191,25 @@
           "title": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상 : AI해설",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BM3Y0S2hXWWVuVFl3NDdpcS1uNEVwSVhmcUdlNU05bTVLYzMwa3JZVURqVEVEMk5mcUtqZUVLbFpqTjhxZ1lsSGlzNUxKcDVDb2F3VkZjTVBOVm1ZMkpGVEo3NVIybmNwSEVSVl9NVQ?oc=5",
           "desc": "",
-          "title_en": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상 : AI해설",
-          "title_ja": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상 : AI해설",
-          "title_zh": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상 : AI해설"
+          "title_en": "S Food Receives \"Minister of Agriculture, Food and Rural Affairs Award\" for Achievements in Food Tech Commercialization: AI Commentary",
+          "title_ja": "エスフード、フードテックの商業化の成果で「農林水産食品部長官賞」を受賞：AI解説",
+          "title_zh": "S Food 因食品科技商业化成果荣获“农林畜产食品部部长奖”：AI 解读"
         },
         {
           "title": "\"올해도 9천980원\"…신세계푸드, 크리스마스 케이크 가격 동결",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DWDNHRzlQMWVNVE1rQmN1bF9yRzlOZEdMSl82WDFFQk5IVHNvcVAycXFOX2Q0X0k1WXBLTkl0MzRTM1huMkVUQkRkRWFyaU5l?oc=5",
           "desc": "",
-          "title_en": "\"올해도 9천980원\"…신세계푸드, 크리스마스 케이크 가격 동결",
-          "title_ja": "\"올해도 9천980원\"…신세계푸드, 크리스마스 케이크 가격 동결",
-          "title_zh": "\"올해도 9천980원\"…신세계푸드, 크리스마스 케이크 가격 동결"
+          "title_en": "\"9,980 won again this year\"... Shinsegae Food freezes the price of Christmas cakes",
+          "title_ja": "「今年も9,980ウォン」…新世界フード、クリスマスケーキの価格を据え置き",
+          "title_zh": "“今年仍为 9980 韩元”……新世界食品公司冻结圣诞蛋糕价格"
         },
         {
-          "title": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Eb0N3TGIySHVLWVJRbEQ2WF9samR4d3lia3lhY3JvbEFVSExvRkNWejBVRWllRldMZDhYN1czYjUwM0p3RlE?oc=5",
+          "title": "대구한의대, 푸드·펫테크기업 263곳과 협력 … K-웰테크 맞춤형 R&D 사업화",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95NDI0MVNkeF80akhWVV92MGtqS2Z6NGJNeldXNmdTdDFGbWp2d0d6UnEzcjhQRVBUN1BDaG9tSEc2NHhFLUE?oc=5",
           "desc": "",
-          "title_en": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상",
-          "title_ja": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상",
-          "title_zh": "에쓰푸드, 푸드테크 상용화 성과로 ‘농림축산식품부 장관상’ 수상"
+          "title_en": "Daegu Haany University collaborates with 263 food and pet tech companies … Commercialization of customized K-Welltech R&D projects",
+          "title_ja": "大邱韓医大学、フード・ペットテック企業263社と連携…K-ウェルテックのカスタマイズ型R&D事業化",
+          "title_zh": "大邱韩医大学与 263 家食品和宠物科技公司合作……推进 K-健康科技定制化研发商业化"
         }
       ]
     },
@@ -218,28 +218,28 @@
       "site": "https://www.realfoods.co.kr",
       "items": [
         {
-          "title": "유럽 푸드테크, 대체식품 넘어 원료·공정 개선으로",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BdXV1Y0RPbkVZMHVKcWNKVVlpb2ZPUC1GUENHUl9tV2J1U0ZLVGRHa1N3ek53aXdtd1E2X3Q0NkgtVThZOFU5MGRFcUg3SURQYmtlaGRtNA?oc=5",
-          "desc": "",
-          "title_en": "유럽 푸드테크, 대체식품 넘어 원료·공정 개선으로",
-          "title_ja": "유럽 푸드테크, 대체식품 넘어 원료·공정 개선으로",
-          "title_zh": "유럽 푸드테크, 대체식품 넘어 원료·공정 개선으로"
-        },
-        {
           "title": "“초콜릿 풍미 더했어요”…나폴레옹베이커리 ‘쇼콜라슈톨렌’ 선봬",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqWGExaEFHZUZqS01uZDBCY1plQl9vVkJ0RzI2a0RXTk9VZGpENGsxV3hBZmVJb20xRk5iTVlodm41YU1HUlAwZjg4WFhHRlRsYVItVjJ1UQ?oc=5",
           "desc": "",
-          "title_en": "“초콜릿 풍미 더했어요”…나폴레옹베이커리 ‘쇼콜라슈톨렌’ 선봬",
-          "title_ja": "“초콜릿 풍미 더했어요”…나폴레옹베이커리 ‘쇼콜라슈톨렌’ 선봬",
-          "title_zh": "“초콜릿 풍미 더했어요”…나폴레옹베이커리 ‘쇼콜라슈톨렌’ 선봬"
+          "title_en": "\"We've added a chocolate flavor\"... Napoleon Bakery introduces \"Chocolate Stollen\"",
+          "title_ja": "「チョコレートの風味をプラスしました」…ナポレオンベーカリーが「ショコラストレン」を発売",
+          "title_zh": "“增加了巧克力的味道”……拿破仑烘焙坊推出“巧克力什锦面包”"
         },
         {
-          "title": "‘저당 굴소스’ 먹고 홍콩 가자…이금기 쿠팡 인증 이벤트",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82RGNTdGh4NUFwUXNaUWowLVVtb2wySGhhOE90LWxvYW96ZWI1NWFzS21JWHlhbDhIWmc2MXV0YmdPczdIUG4ydnJxQVdBUk0yUVdFNUxHSQ?oc=5",
+          "title": "유럽, ‘파이버맥싱’ 트렌드가 뜬다",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JMWJZbUs5WmdZdTAwYkVSWTdRMXFDM3JndXRlRXBWbFBHRVVXRElWRFJuTTg0UXI5ZWpCVVBhS2hqOFlMZmh1SlBFMU9udGpaZ3JMTmkzZw?oc=5",
           "desc": "",
-          "title_en": "‘저당 굴소스’ 먹고 홍콩 가자…이금기 쿠팡 인증 이벤트",
-          "title_ja": "‘저당 굴소스’ 먹고 홍콩 가자…이금기 쿠팡 인증 이벤트",
-          "title_zh": "‘저당 굴소스’ 먹고 홍콩 가자…이금기 쿠팡 인증 이벤트"
+          "title_en": "The ‘Fiber Maxing’ Trend Is Rising in Europe",
+          "title_ja": "ヨーロッパで「ファイバーマキシング」のトレンドが台頭",
+          "title_zh": "欧洲，“纤维增强”（Fiber-Maxing）趋势兴起"
+        },
+        {
+          "title": "재료는 단순히, 정보는 명확히…미국 가공식품",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nOXdDRXE0UjRGaERNaVVfT0t4WHNZTHpRY2RwQl9zV1pFN0tiNVdkM1ZFU1JWSXpWZFM3WURNU1plZEo3LUw5RklxVmhBTDJ1TnhaX0JOYw?oc=5",
+          "desc": "",
+          "title_en": "Simple ingredients, clear information… American processed foods",
+          "title_ja": "材料はシンプルに、情報は明確に…米国の加工食品",
+          "title_zh": "成分简单，信息清晰……美国加工食品"
         }
       ]
     }
