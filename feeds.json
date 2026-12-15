@@ -1,33 +1,33 @@
 {
-  "lastUpdated": "2026-12-14T09:26:27Z",
+  "lastUpdated": "2026-12-15T09:35:18Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
       "site": "https://www.restaurantbusinessonline.com/",
       "items": [
         {
-          "title": "The last of a once-sprawling franchisee empire declares bankruptcy",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjNQYUZlU2trN3BCazNHd3dxN2JtWFBRNVYwbVMwdTlyOXhJeEdfdWViSml2REdRTzNIMHRNNnRMTFZXam50OVl3bTRHem1KSEdoZ2o1NUhkdlNLdDBfNXcyT2ZJS3p3UDlIWUVJWWR5S1FuQkhwTXhreGIwejBJMHFVSmJMVlJvWjVMbFVWamFFVVlEemo2WkRhR0xyd09TWG1BWmx2dw?oc=5",
+          "title": "Jack in the Box reveals its plans, and makes a warning",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeXZCaVB6UHlDOURMeG5FeDctUDBreklLUGVlY3VuYWY4VHEwS2UwbjBkeWdJTXBaUjNTWU95N0NhcHQybzM1OVFoRmlNTzI5Tkd4VzFLVHBFNENET2dtQ1hLb1Jtc2RuNVg1QXladV9qcE5QdkdiUkE4Y0pVV1laS0dNaFBZT2xsY05DMXBDdjI?oc=5",
           "desc": "",
-          "title_ko": "한때 거대한 프랜차이즈 제국이었던 곳의 마지막 지점이 파산을 선언했습니다.",
-          "title_ja": "かつて広大なフランチャイズ帝国を築いた最後のフランチャイズが破産を宣言",
-          "title_zh": "一个曾经庞大的特许经营帝国宣告破产"
+          "title_ko": "잭 인 더 박스가 계획을 공개하고 경고를 보냅니다.",
+          "title_ja": "ジャック・イン・ザ・ボックスが計画を明らかにし、警告を発する",
+          "title_zh": "Jack in the Box 披露其计划，并发出警告"
         },
         {
-          "title": "Half the nation’s Chinese restaurants have closed, study finds",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
+          "title": "Restaurant Business Magazine - Trends, Ideas and News",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HRDVTSUZUd1hFcEpYN0pILVdUSzVqUUVDLWRjMlBYMk9GbXNkQldXTWZ0UXFwNjF1blBqTFozVThMdkdjVnRXdUNrVmQwdw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
-          "title_ja": "調査によると、全国の中華料理店の半数が閉店していることが判明",
-          "title_zh": "研究发现，全国一半的中餐厅已经关门"
+          "title_ko": "레스토랑 비즈니스 매거진 - 트렌드, 아이디어 및 뉴스",
+          "title_ja": "レストランビジネスマガジン - トレンド、アイデア、ニュース",
+          "title_zh": "《餐饮业杂志》- 趋势、创意和新闻"
         },
         {
-          "title": "Franchisees are behind some iconic menu items",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGtHZFIwR29LV05ySlVERWtkYVRpOXRLVTdPOS1qTVd5VnFnTjNLaXozVWZJMk1VT0t5RFA2ZmNvTExUT3lCTC1LZXVFSUhFYWhaZHB4T281Z0tlSDRTZWFSUEhCV2NXelR3N2JWdGQtblk4Q0FCbkdycmFyZnptX3o2cFk5QnBqS3piNkZDSVdRV014T0M4?oc=5",
+          "title": "Marble raises $5.5M for back-of-house AI app",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSVlFVzlnaklCTTJNV0lhRVh0NENkb2JnUlRsTlZabXVGMV9sQ0ZlMXBpUDJsRHVQWDFCWTdYOUtERDFweHNRNzl0Y2tqTnVXT1h3ZUpOSnptamhkd2VTc1NCV0c4Uy1VU2dWTUFUYmMyZHA1aFplb1dlZzhCU2pNRHk4b1E3Rl9HYWFr?oc=5",
           "desc": "",
-          "title_ko": "프랜차이즈 가맹점은 일부 상징적인 메뉴 아이템을 선보이고 있습니다.",
-          "title_ja": "フランチャイズ加盟店が考案した象徴的なメニュー商品もあります",
-          "title_zh": "一些标志性菜单餐点由加盟商提供"
+          "title_ko": "Marble, 백오피스 AI 앱 개발을 위해 550만 달러 투자 유치",
+          "title_ja": "Marbleがバックオブハウス向けAIアプリの開発資金として550万ドルを調達",
+          "title_zh": "Marble为其后堂AI应用筹集了550万美元资金"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
           "desc": "",
           "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
-          "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
+          "title_ja": "アンソニー・ボーデイン氏とエリック・リパート氏が新しいチョコレートバーを発売",
           "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
         }
       ]
@@ -70,8 +70,8 @@
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
           "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
-          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_ja": "プライベートシェフとパーティーの主催者を結びつけるスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
+          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
@@ -85,9 +85,9 @@
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ko": "Google Ventures 등으로부터 1억 달러를 조달한 식품 폐기물 스타트업 Mill이 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -96,28 +96,28 @@
       "site": "https://www.eater.com/trends",
       "items": [
         {
-          "title": "The Best and Worst Restaurant Trends of 2026",
-          "link": "https://www.eater.com/dining-out/1008462/the-best-and-worst-food-trends-2026",
-          "desc": "What a year it’s been for people who not only love food, but can’t stop talking about it. Some of us waited in lines and others avoided them; we cozie",
-          "title_ko": "2026년 최고의 레스토랑 트렌드와 최악의 레스토랑 트렌드",
-          "title_ja": "2026年のレストランにおける最高のトレンドと最悪のトレンド",
-          "title_zh": "2026 年最佳和最差的餐厅趋势"
+          "title": "Procrastinated? These Last-Minute Food Gifts Still Serve",
+          "link": "https://www.eater.com/shopping/930401/best-last-minute-food-gifts-digital",
+          "desc": "The holiday season is a whirlwind of party planning, travel coordinating, and dinner menu development, so it’s fully understandable if you chose to fo",
+          "title_ko": "늦게 준비하셨나요? 막바지에 준비해도 괜찮은 음식 선물이 있습니다.",
+          "title_ja": "ギリギリになってしまいましたか？それでも間に合う、直前でも間に合うフードギフト",
+          "title_zh": "拖延症发作？这些最后一刻的食品礼物仍然适用"
         },
         {
-          "title": "Comedian Heather McMahan’s Hottest Takes About Dining in Las Vegas",
-          "link": "https://www.eater.com/food-culture/1007916/comedian-heather-mcmahan-las-vegas-peter-luger-steak-house-lunch",
-          "desc": "In the latest episode of Let’s Do Lunch, comedian and actress Heather McMahan sits down for a bite at the Las Vegas outpost of Peter Luger Steak House",
-          "title_ko": "코미디언 헤더 맥마한이 전하는 라스베이거스 식도락에 대한 가장 흥미로운 이야기",
-          "title_ja": "コメディアンのヘザー・マクマハンさんが語る、ラスベガスでの食事に関する最もホットな話題",
-          "title_zh": "喜剧演员Heather McMahan关于在拉斯维加斯用餐的最热门观点"
+          "title": "Fish Is Smoked, Skewered, and Grilled at This Standout NYC Restaurant",
+          "link": "https://www.eater.com/video/1009146/fish-is-smoked-skewered-and-grilled-at-this-standout-nyc-restaurant",
+          "desc": "At Smithereens, chef and owner Nick Tamburo is making seafood dishes inspired by New England culinary traditions. Tamburo walks through a whole day of",
+          "title_ko": "이 특별한 뉴욕 레스토랑에서는 생선을 훈제하고, 꼬치에 꽂아 굽고, 그릴에 굽습니다.",
+          "title_ja": "この際立ったニューヨークのレストランでは、魚を燻製にし、串刺しにし、グリルします",
+          "title_zh": "这家出众的纽约餐厅提供熏制、串烤和烧烤的鱼类美食"
         },
         {
-          "title": "This Is the Future of Hospitality",
-          "link": "https://www.eater.com/pre-shift/1007750/pre-shift-hospitality-award-2026",
-          "desc": "This excerpt was originally published in Pre Shift, our newsletter for the hospitality industry. Subscribe for more first-person accounts, advice, and",
-          "title_ko": "이것이 바로 호스피탈리티의 미래입니다.",
-          "title_ja": "これがホスピタリティの未来です",
-          "title_zh": "这就是酒店业的未来"
+          "title": "Care of Chan Alum Susana Yepes Joins Eater as New Head of Events",
+          "link": "https://www.eater.com/press-room/1007927/care-of-chan-alum-susana-yepes-joins-eater-as-new-head-of-events",
+          "desc": "Susana Yepes joins Eater as Executive Director, Events. Eater executed more than 25 events in 2026, more than doubling what it did the previous year, ",
+          "title_ko": "챈 펠로우 출신 수사나 예페스(Susana Yepes)가 Eater의 신임 이벤트 책임자로 합류",
+          "title_ja": "チャン卒業生のSusana YepesさんがEaterの新しいイベント責任者に就任",
+          "title_zh": "Chan Alum Susana Yepes 加入 Eater，担任新任活动主管"
         }
       ]
     }
@@ -128,28 +128,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "\"보모가 7만원짜리 샐러드 시키더라\"…힐튼 상속녀의 뒤끝 [한명현의 오피스로그]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQcjVuMkhmdnA1ejhhTVVadFV6V1FncUp5YjNIbU1KTUlGWU1vTURrbFRXYWNwNHJpdW1wNXR1dXM0RWpxZ3Zmd3ppbkp4R21MWEtMVEIteFpzQQ?oc=5",
+          "title": "설 음식 '별미음식'으로 재활용 방법‥환경부, 조리법 소개",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNelhzdGFyN1N0aU02enJySWIyckNFd1c0QXdMWGVDRWNPbGZLR1MwOU50b2JMTUtyRFNLSEFfSTdEZFY4VjdQQVYwb0dZemxVcVNvclcybHc3eFIzSWQyaTJHcEZYMTR3STVGZ0xfZ3JOQ3hDM25vRUJRWGNYSWtyWUt0NHBjV2tjbjNDUg?oc=5",
           "desc": "",
-          "title_en": "\"The nanny ordered a 70,000 won salad…\" The aftermath of the Hilton heiress [Han Myung-hyun's Office Log]",
-          "title_ja": "「ベビーシッターが1万円のサラダを注文した」…ヒルトン家の令嬢の恨み [ハン・ミョンヒョンのオフィスログ]",
-          "title_zh": "“保姆点了7万韩元的沙拉”……希尔顿女继承人的报复 [韩明贤的办公室日志]"
+          "title_en": "How to repurpose Lunar New Year food as \"gourmet dishes\"… The Ministry of Environment introduces recipes",
+          "title_ja": "旧正月料理を「ごちそう」としてリサイクルする方法…環境部がレシピを紹介",
+          "title_zh": "将春节食品“变废为宝”的再利用方法……环境部介绍食谱"
         },
         {
-          "title": "현대그린푸드, 케어푸드 공략…고령친화 우수식품 31종 확보",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UWh6U1o3QzVLWWZNdjVEcHhMalo5SXUzczhPTTZjR1Y4bEJCTTB1MXczWHR1eTVKbnJwNmw1ajBSMF9zdERoVTlNY0x3MXFzYXVqd3J4d2tldw?oc=5",
+          "title": "쿠키 하나에만 10개월…들여다 보면 놀라운 '재혼황후' 음식들 [이혜원의 미디어 속 한식]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52MXNycjNnZDI1cVRRS3g4aWVtZnpleEVzd0lPRHFBTVR5V21UcE5VUFVtVnY3LWRiUHFKUjNKWk94YmdNMXRJQTN4RVA5b0g5NHpuMnROUU5DQQ?oc=5",
           "desc": "",
-          "title_en": "Hyundai Green Food targets care food… 31 types of senior-friendly premium foods secured",
-          "title_ja": "現代グリーンフード、ケアフードに参入…高齢者向け優秀食品31種類を確保",
-          "title_zh": "现代绿色食品进军护理食品市场……获得 31 种适老化优质食品认证"
+          "title_en": "10 months for just one cookie… A closer look at the amazing dishes from \"Remarried Empress\" [Hye-won Lee's Korean Food in Media]",
+          "title_ja": "クッキー1つに10か月…中身を見てみると驚くべき「再婚皇后」の料理たち [イ・ヘウォンのメディアの中の韓国料理]",
+          "title_zh": "制作一块饼干就要花10个月……深入了解令人惊叹的《再婚皇后》美食【李惠媛的媒体中的韩食】"
         },
         {
-          "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 14일 띠별 추천 점심메뉴",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRaTlzZFg2NEViSTdtYk5FVlRQNlZqT1FBVDhWS21WeWNhZ2VTZjJ5NUtQOUxxTGpDWkJLYmhTaWVjVWFPZ1dXLUN1Z193N2ZCaWl1dGVJRWt0dw?oc=5",
+          "title": "제이앤와이푸드, 신제품 호주 수출…70만 달러 규모 MOU 체결",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IOGM0TVJ0czQ3MVctU1BFRjI0RTQ1Z1F1X2NOdDVxUkw4aU43ejNEd0tSWGJhMV9oUGpkWHVJWERwV01KNGVOTXBTRldESmtyUjduNnMzYkgwdw?oc=5",
           "desc": "",
-          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menu by zodiac sign for December 14th",
-          "title_ja": "【今日の運勢】今日は何を食べる？…12月14日の干支別のオススメランチメニュー",
-          "title_zh": "【今日运势】今天吃什么？……12月14日按生肖推荐的午餐菜单"
+          "title_en": "J&Y Food signs a $700,000 MOU to export its new product to Australia",
+          "title_ja": "J&Yフード、新製品をオーストラリアに輸出…70万ドル規模のMOUを締結",
+          "title_zh": "J&Y Food将新产品出口至澳大利亚……签署了价值70万美元的谅解备忘录"
         }
       ]
     },
@@ -161,17 +161,17 @@
           "title": "현대그린푸드, 고령친화우수식품 15종 추가 인증…3년 내 45종 확대",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNWjl5NzIzZWlzcVdWdnM0cmxWSV84RXpaTERyeEJldHpMbVc2cFpaZW5QQk5XRDQzcjVNSUdDY3c4MXAwdEZNQTRweU5vZGNSdFHSAVNBVV95cUxQRXVXa0NZRzY1cU0zVkc2Z0dDMUo3TGZVZkZFUTIyYjBGMTl0OEtMdkRLVndxZGFpQmFENjFsQU1CazRYcjJSTDJ1Smx1b3YzV0Q2bw?oc=5",
           "desc": "",
-          "title_en": "Hyundai Green Food receives additional certification for 15 senior-friendly foods… to expand to 45 types within 3 years",
+          "title_en": "Hyundai Green Food Receives Additional Certification for 15 Senior-Friendly Foods… Expansion to 45 Types Within 3 Years",
           "title_ja": "現代グリーンフード、高齢者向け優良食品15種類を追加認定…3年以内に45種類に拡大",
-          "title_zh": "现代绿色食品再获 15 种老年友好优质食品认证……3 年内将增至 45 种"
+          "title_zh": "现代绿色食品再获 15 款老年友好型优质食品认证……3 年内将扩大至 45 款"
         },
         {
           "title": "롯데웰푸드, 소아암 환아에 ‘사랑나눔 끝전기부’ 2026만원 후원",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLZ2RwejRZMjJTTFY5djhTWERiQ2VNdXZBc2VUN2szZ0h3cFBUaENtbVZ3OXM3TGJvT254ZmFFRVUwdXFyT21wRHpMY01KMkVkV2fSAVNBVV95cUxQelBSWjFNZ0tLdnpDZGJiaGVHZ0x2aVY1X3NLTGJoVDQtWUtwM1dkYkp6N09USTNzNXp2ci1Dc3NEekk0alRHc1J6SncwZFFJSkZnNA?oc=5",
           "desc": "",
-          "title_en": "Lotte Wellfood donates 20.6 million KRW through its \"Sharing Love with Spare Change\" campaign to support children with cancer.",
-          "title_ja": "ロッテウェルフード、小児がん患者に「愛の分かち合い、端数寄付」で2,026万ウォンを支援",
-          "title_zh": "乐天食品向患有儿童癌症的儿童捐赠 2060 万韩元的“爱心零钱捐赠”"
+          "title_en": "Lotte Wellfood donates 20.6 million KRW to children with cancer through its \"Sharing Love with Spare Change\" initiative.",
+          "title_ja": "ロッテウェルフード、小児がん患者に「愛の分かち合い、端数寄付」で2,060万円を支援",
+          "title_zh": "乐天食品向患有儿童癌症的儿童捐赠 2060 万韩元的“爱心分享零钱捐赠”"
         },
         {
           "title": "“하루 2리터 안 마시면 큰일 난다더니”…물 많이 마신다고 좋은 건 아니라는데 [헬시타임]",
@@ -179,7 +179,7 @@
           "desc": "",
           "title_en": "\"They say it's bad for you if you don't drink 2 liters of water a day…\" But they also say that drinking a lot of water isn't necessarily good for you [Healthy Time]",
           "title_ja": "「1日に2リットル飲まないと大変なことになるって言ってたけど」…水をたくさん飲むのが良いわけではないらしい [ヘルシータイム]",
-          "title_zh": "“据说如果每天不喝 2 升水，就会出大问题……”但据说喝太多水也不好。【健康时刻】"
+          "title_zh": "“据说一天不喝 2 升水就会出大问题……”但据说喝太多水也不好。【健康时刻】"
         }
       ]
     },
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
+          "title": "美코스트코 접수 …'김 스낵' K푸드 대표로",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FWXJEVEx2R3JKQ3dSOHI5ZzdGSGRuS096Ui0zTkFpb3BaTWVGZHBNNDJhUVowTWVJblY1ZmFvSnNFTUxTcWc?oc=5",
+          "desc": "",
+          "title_en": "\"Seaweed snacks\" to represent K-food at U.S. Costco…",
+          "title_ja": "米コストコに入荷…「キムスナック」がKフードの代表に",
+          "title_zh": "美国开市客上架……“紫菜零食”成为韩式美食的代表"
+        },
+        {
+          "title": "농식품부, 2030년 미주 K푸드 수출 40억달러 목표…5대분야 육성",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WRWR0ZHVpWkRKbWhGeTNkY0dyakk1ZzhuUWxReFJSWWhDQ2kzOEhxTjUwTlNkSXZkdUVldnRwdFdXdkpoMFZOMVoxUG9yN2xuV0E?oc=5",
+          "desc": "",
+          "title_en": "Ministry of Agriculture, Food and Rural Affairs sets goal of $4 billion in K-food exports to the Americas by 2030… Plans to develop five key sectors",
+          "title_ja": "農林水産食品部、2030年にKフードのアメリカ大陸への輸出額40億ドルを目標に…5大分野を育成",
+          "title_zh": "韩国农林畜产食品部：2030年韩式食品对美洲出口目标为40亿美元……重点发展五大领域"
+        },
+        {
           "title": "어르신께 ‘씹는 행복’ 드린다는 이 기업…1000억 투자 시설서 케어푸드 제조",
           "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MZmRYSy1KVHIzTGo4QVFrc3hxX09nUG1TbWpob3FjNTY0NWdrTjJ6cmdKS1o0ejcyU181emJvUDFTOUNfS1E?oc=5",
           "desc": "",
-          "title_en": "This company, which aims to provide \"the joy of chewing\" to the elderly, manufactures care food at a facility with an investment of 100 billion KRW.",
-          "title_ja": "高齢者に「噛む幸せ」を提供するこの企業…1,000億ウォンを投資した施設でケアフードを製造",
+          "title_en": "This company, which aims to provide \"the joy of chewing\" to seniors, manufactures care foods at a facility with an investment of 100 billion KRW.",
+          "title_ja": "高齢者に「噛む喜び」を提供するこの企業…1,000億ウォンを投資した施設でケアフードを製造",
           "title_zh": "这家企业为老年人带来“咀嚼的幸福”……在投资 1000 亿韩元的工厂生产护理食品"
-        },
-        {
-          "title": "“다회용기로 음식 배달 시키면 최대 1만원 할인”…배민 연말 맞아 프로모션",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOS1ZRcWZsaXdVMTd5UExaTDNxdm9nX2pBTDJMamVNY1ZuaC1XOE9YcDBSUUZiUUJLOG4tVXk0QUp2cnZiSVJ4S05GdmJwQ1ZSUkVjZmRR?oc=5",
-          "desc": "",
-          "title_en": "\"Get up to 10,000 KRW off when you order food delivery in reusable containers\"... Baemin's year-end promotion",
-          "title_ja": "「使い捨て容器で料理を配達してもらうと、最大1万円割引」…Baemin、年末を迎えてプロモーション実施",
-          "title_zh": "“使用可重复使用容器订餐可享最高1万元的优惠”……Baemin年末促销活动"
-        },
-        {
-          "title": "현대그린푸드 고령친화우수식품 31종으로 늘어…15종 추가 인증",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CalRlQWFHcjNQY2JFakRrcndyQzVVRWt4VzYzZGMtakFyWmFKTzY5ZkU5WEJxZEc0TnVzOHNfcWRKWHNBSlV4NGEya2dULUxfMGc?oc=5",
-          "desc": "",
-          "title_en": "Hyundai Green Food's number of senior-friendly food products increases to 31… 15 additional products certified",
-          "title_ja": "現代グリーンフードの高齢者向け優良食品が31種類に増加…15種類が追加認定",
-          "title_zh": "现代绿色食品的老年友好型优质食品增至 31 种……新增 15 种认证产品"
         }
       ]
     },
@@ -223,23 +223,23 @@
           "desc": "",
           "title_en": "A spectacular start to the New Year… Courtyard Marriott Seoul Times Square's \"Winter Dolce\" Cake",
           "title_ja": "新年を華やかにスタート…コートヤード・マリオットソウルタイムズスクエアの「ウィンター・ドルチェ」ケーキ",
-          "title_zh": "以华丽的方式开启新年……万豪雅乐轩首尔时代广场“冬季甜心”蛋糕"
+          "title_zh": "以华丽的方式开启新年……万豪庭院酒店首尔时代广场“冬季甜心”蛋糕"
         },
         {
           "title": "덜 먹는 ‘감식사회’ 한국, 이건 더 먹는다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQW80Um9OUU9NTjV3M09UZkVkVTJTQWNHZlpDYV81ZU5RUEtWUFFrX3JuTjZTOVVBWGZia2dkOWZ4TmE5TkZYaDdHTGFXNWtIMW5pRjJEdw?oc=5",
           "desc": "",
-          "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
+          "title_en": "South Korea, a ‘society of reduced consumption,’ eats less of this but more of that",
           "title_ja": "食べる量が減っている「減食社会」の韓国では、これは食べる量が増えている",
-          "title_zh": "韩国是一个“节食社会”，但人们却吃得更多。"
+          "title_zh": "韩国是一个“节食社会”，但人们吃得更多。"
         },
         {
-          "title": "“제주 해변 지켜요”…제스프리, 제주 농가와 해변 정화 활동",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZdW5FSFVtczFuVkJZWXowME4wNS1wblNSREI4X0NPY0w0OGVlNTdTb2ZKa0M2V1ZLdGtzSVp6czVRc0dBMXU0UUVVWWc5UlpkZ0JEbzlNcw?oc=5",
+          "title": "이탈리아 ‘몰리자나’ 사용…면사랑 냉동간편식 2종",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96ZXgyNXRZcGtxWGpmc3labUhzcGk4MmRPNVhmRlFJVW04ajFZdUNSVGdTYmlZNTJuYjRzM0NCVnpIRTduVDI2M0dnWkhDam9Za3dyek50MA?oc=5",
           "desc": "",
-          "title_en": "“Protecting Jeju's beaches”… Zespri's beach cleanup with Jeju farmers",
-          "title_ja": "「済州島のビーチを守ります」…ゼスプリ、済州島の農家とビーチの清掃活動",
-          "title_zh": "“保护济州岛的海滩”……佳沛与济州岛的农户开展海滩清洁活动"
+          "title_en": "Using Italian 'Molisana'… Two types of pasta and frozen ready-to-eat meals",
+          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種類",
+          "title_zh": "使用意大利“Molisana”……2种意面和冷冻即食食品"
         }
       ]
     }
