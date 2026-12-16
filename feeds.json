@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T09:35:18Z",
+  "lastUpdated": "2026-12-16T05:37:41Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -9,7 +9,7 @@
           "title": "Jack in the Box reveals its plans, and makes a warning",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeXZCaVB6UHlDOURMeG5FeDctUDBreklLUGVlY3VuYWY4VHEwS2UwbjBkeWdJTXBaUjNTWU95N0NhcHQybzM1OVFoRmlNTzI5Tkd4VzFLVHBFNENET2dtQ1hLb1Jtc2RuNVg1QXladV9qcE5QdkdiUkE4Y0pVV1laS0dNaFBZT2xsY05DMXBDdjI?oc=5",
           "desc": "",
-          "title_ko": "잭 인 더 박스가 계획을 공개하고 경고를 보냅니다.",
+          "title_ko": "잭 인 더 박스가 계획을 공개하고 경고를 발합니다.",
           "title_ja": "ジャック・イン・ザ・ボックスが計画を明らかにし、警告を発する",
           "title_zh": "Jack in the Box 披露其计划，并发出警告"
         },
@@ -25,7 +25,7 @@
           "title": "Marble raises $5.5M for back-of-house AI app",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSVlFVzlnaklCTTJNV0lhRVh0NENkb2JnUlRsTlZabXVGMV9sQ0ZlMXBpUDJsRHVQWDFCWTdYOUtERDFweHNRNzl0Y2tqTnVXT1h3ZUpOSnptamhkd2VTc1NCV0c4Uy1VU2dWTUFUYmMyZHA1aFplb1dlZzhCU2pNRHk4b1E3Rl9HYWFr?oc=5",
           "desc": "",
-          "title_ko": "Marble, 백오피스 AI 앱 개발을 위해 550만 달러 투자 유치",
+          "title_ko": "Marble, 백오피스 AI 앱 개발을 위해 550만 달러 조달",
           "title_ja": "Marbleがバックオブハウス向けAIアプリの開発資金として550万ドルを調達",
           "title_zh": "Marble为其后堂AI应用筹集了550万美元资金"
         }
@@ -35,6 +35,14 @@
       "label": "Food & Wine",
       "site": "https://www.foodandwine.com/news",
       "items": [
+        {
+          "title": "Food News & Trends",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hSlp2WGZ2VDJNb0dBNlJPc0VDN1dlVVNPcG81M1k1VkRuM1ZFTkoxX2lEMTg5aDRYRGdtLUhDaXAxejdNaW1B?oc=5",
+          "desc": "",
+          "title_ko": "식품 뉴스 및 트렌드",
+          "title_ja": "フードニュース＆トレンド",
+          "title_zh": "美食资讯与潮流"
+        },
         {
           "title": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERDbnZoV2FhSGE2R3BlT1hjTmh5WjNRem1CcE41eTNhT2JZdjZsRDNxUGRhRWtzRGM5dVJNcnkwb1FGbTljWUx4Z2J0WklRTE84dXFHNUJ5cmFNNmJHZFFQYlY4TmtQOTZCZHRzU3p1VzlQYl9uczZjUGFjLWZTaw?oc=5",
@@ -50,14 +58,6 @@
           "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
           "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前に手に入れましょう。",
           "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
-        },
-        {
-          "title": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
-          "desc": "",
-          "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
-          "title_ja": "アンソニー・ボーデイン氏とエリック・リパート氏が新しいチョコレートバーを発売",
-          "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
         }
       ]
     },
@@ -69,8 +69,8 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
-          "title_ja": "プライベートシェフとパーティーの主催者を結びつけるスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ja": "プライベートシェフとパーティーの主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
           "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
@@ -79,7 +79,7 @@
           "desc": "",
           "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
           "title_ja": "食料保護主義：各国が安全保障やインフレ抑制のために輸出を制限",
-          "title_zh": "粮食保护主义：各国出于安全考虑限制出口，以控制通胀"
+          "title_zh": "粮食保护主义：各国为保障粮食安全、控制通胀而限制出口"
         },
         {
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
@@ -87,7 +87,7 @@
           "desc": "",
           "title_ko": "Google Ventures 등으로부터 1억 달러를 조달한 식품 폐기물 스타트업 Mill이 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -96,28 +96,28 @@
       "site": "https://www.eater.com/trends",
       "items": [
         {
+          "title": "The Eater Staff’s Year in Martinis, Burritos, and Bathroom Selfies",
+          "link": "https://www.eater.com/dining-out/1009407/eater-staff-2026-best-restaurant-moments",
+          "desc": "As 2026 draws to a close, our annual period of self-reflection unfolds: We pore over our Spotify music stats, retrace our Strava footsteps, and, at Ea",
+          "title_ko": "Uber Eats 고객지원팀의 한 해: 마티니, 부리토, 화장실 셀카",
+          "title_ja": "Uber Eats スタッフの 1 年をマティーニ、ブリトー、トイレでの自撮りで振り返る",
+          "title_zh": "顾客服务团队的一年：马提尼、墨西哥卷饼和卫生间自拍"
+        },
+        {
           "title": "Procrastinated? These Last-Minute Food Gifts Still Serve",
           "link": "https://www.eater.com/shopping/930401/best-last-minute-food-gifts-digital",
           "desc": "The holiday season is a whirlwind of party planning, travel coordinating, and dinner menu development, so it’s fully understandable if you chose to fo",
-          "title_ko": "늦게 준비하셨나요? 막바지에 준비해도 괜찮은 음식 선물이 있습니다.",
+          "title_ko": "늦게 준비하셨나요? 아직 늦지 않았어요. 막바지 음식 선물을 준비해 보세요.",
           "title_ja": "ギリギリになってしまいましたか？それでも間に合う、直前でも間に合うフードギフト",
-          "title_zh": "拖延症发作？这些最后一刻的食品礼物仍然适用"
+          "title_zh": "拖延症发作？这些最后一刻的食品礼品仍然适用"
         },
         {
           "title": "Fish Is Smoked, Skewered, and Grilled at This Standout NYC Restaurant",
           "link": "https://www.eater.com/video/1009146/fish-is-smoked-skewered-and-grilled-at-this-standout-nyc-restaurant",
           "desc": "At Smithereens, chef and owner Nick Tamburo is making seafood dishes inspired by New England culinary traditions. Tamburo walks through a whole day of",
-          "title_ko": "이 특별한 뉴욕 레스토랑에서는 생선을 훈제하고, 꼬치에 꽂아 굽고, 그릴에 굽습니다.",
-          "title_ja": "この際立ったニューヨークのレストランでは、魚を燻製にし、串刺しにし、グリルします",
+          "title_ko": "훈제, 꼬치, 그릴 요리로 선보이는 생선을 맛볼 수 있는 뉴욕의 특별한 레스토랑",
+          "title_ja": "この際立つニューヨークのレストランでは、魚を燻製にし、串刺しにし、グリルします",
           "title_zh": "这家出众的纽约餐厅提供熏制、串烤和烧烤的鱼类美食"
-        },
-        {
-          "title": "Care of Chan Alum Susana Yepes Joins Eater as New Head of Events",
-          "link": "https://www.eater.com/press-room/1007927/care-of-chan-alum-susana-yepes-joins-eater-as-new-head-of-events",
-          "desc": "Susana Yepes joins Eater as Executive Director, Events. Eater executed more than 25 events in 2026, more than doubling what it did the previous year, ",
-          "title_ko": "챈 펠로우 출신 수사나 예페스(Susana Yepes)가 Eater의 신임 이벤트 책임자로 합류",
-          "title_ja": "チャン卒業生のSusana YepesさんがEaterの新しいイベント責任者に就任",
-          "title_zh": "Chan Alum Susana Yepes 加入 Eater，担任新任活动主管"
         }
       ]
     }
@@ -128,28 +128,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "설 음식 '별미음식'으로 재활용 방법‥환경부, 조리법 소개",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNelhzdGFyN1N0aU02enJySWIyckNFd1c0QXdMWGVDRWNPbGZLR1MwOU50b2JMTUtyRFNLSEFfSTdEZFY4VjdQQVYwb0dZemxVcVNvclcybHc3eFIzSWQyaTJHcEZYMTR3STVGZ0xfZ3JOQ3hDM25vRUJRWGNYSWtyWUt0NHBjV2tjbjNDUg?oc=5",
+          "title": "급식 넘어 장례식장까지…본푸드 '온담' 부산서 첫선",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRGZySGJmRU1Uc0lUYzdWbEJKRzFYS2dPY1VIa3dhREl1QTZJSHNEZ1BkZXBOY1QwV1UtbnJiSnBTbVRiek8xYklTUlRhejVTZWI0UXUtOVJ2dw?oc=5",
           "desc": "",
-          "title_en": "How to repurpose Lunar New Year food as \"gourmet dishes\"… The Ministry of Environment introduces recipes",
-          "title_ja": "旧正月料理を「ごちそう」としてリサイクルする方法…環境部がレシピを紹介",
-          "title_zh": "将春节食品“变废为宝”的再利用方法……环境部介绍食谱"
+          "title_en": "From catering to funeral homes… Bonfood's \"Ondam\" makes its debut in Busan",
+          "title_ja": "給食から葬儀場まで…ボンフードの「オンダム」が釜山で初登場",
+          "title_zh": "从餐饮到殡仪馆……本福德“温谈”在釜山首次亮相"
+        },
+        {
+          "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 16일 띠별 추천 점심메뉴",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBTnBfU0hFb3A3WmlKSDdHa3I5VEJjLTBCYTlISXNZMHVtbERyLW0xZmpyYnAya21rWDNlekJlOU9VVk03V2M4blp5WGhnaDZaRlZfZ1pPb0V2UQ?oc=5",
+          "desc": "",
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menu by zodiac sign for December 16th",
+          "title_ja": "【今日の運勢】今日は何を食べる？…12月16日、干支別のランチメニューのおすすめ",
+          "title_zh": "【今日运势】今天吃什么？……12月16日按生肖推荐的午餐菜单"
         },
         {
           "title": "쿠키 하나에만 10개월…들여다 보면 놀라운 '재혼황후' 음식들 [이혜원의 미디어 속 한식]",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52MXNycjNnZDI1cVRRS3g4aWVtZnpleEVzd0lPRHFBTVR5V21UcE5VUFVtVnY3LWRiUHFKUjNKWk94YmdNMXRJQTN4RVA5b0g5NHpuMnROUU5DQQ?oc=5",
           "desc": "",
-          "title_en": "10 months for just one cookie… A closer look at the amazing dishes from \"Remarried Empress\" [Hye-won Lee's Korean Food in Media]",
-          "title_ja": "クッキー1つに10か月…中身を見てみると驚くべき「再婚皇后」の料理たち [イ・ヘウォンのメディアの中の韓国料理]",
+          "title_en": "10 months for just one cookie… A look at the amazing dishes from \"The Remarried Empress\" [Hye-won Lee's Korean Food in Media]",
+          "title_ja": "クッキー1つに10か月…よく見てみると驚くべき「再婚皇后」の料理たち [イ・ヘウォンのメディアの中の韓国料理]",
           "title_zh": "制作一块饼干就要花10个月……深入了解令人惊叹的《再婚皇后》美食【李惠媛的媒体中的韩食】"
-        },
-        {
-          "title": "제이앤와이푸드, 신제품 호주 수출…70만 달러 규모 MOU 체결",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IOGM0TVJ0czQ3MVctU1BFRjI0RTQ1Z1F1X2NOdDVxUkw4aU43ejNEd0tSWGJhMV9oUGpkWHVJWERwV01KNGVOTXBTRldESmtyUjduNnMzYkgwdw?oc=5",
-          "desc": "",
-          "title_en": "J&Y Food signs a $700,000 MOU to export its new product to Australia",
-          "title_ja": "J&Yフード、新製品をオーストラリアに輸出…70万ドル規模のMOUを締結",
-          "title_zh": "J&Y Food将新产品出口至澳大利亚……签署了价值70万美元的谅解备忘录"
         }
       ]
     },
@@ -158,28 +158,28 @@
       "site": "https://www.sedaily.com",
       "items": [
         {
+          "title": "신세계푸드: 누가 지배하고 누가 소유하며 얼마나 큰가 · 개별 기업 · 한국 기업 ATLAS",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnaFBPbV81bnZlbWtoVkpSODZ3aWtDSGliRTlVVWJhc2hNblZhcm52VDZ0LUpHQmp2Z3YwRUUtMHhHUjB2Q2FuM1pPTWQ2bm9PT29VUkJaY0V2S01fM3hyTWVqMA?oc=5",
+          "desc": "",
+          "title_en": "Shinsegae Food: Who controls it, who owns it, and how big is it? · Individual Companies · ATLAS of Korean Companies",
+          "title_ja": "新世界フード：誰が支配し、誰が所有し、どれくらいの規模か・個別企業・韓国企業 ATLAS",
+          "title_zh": "新世界食品：谁在掌控、谁是所有者以及规模有多大 · 个别企业 · 韩国企业 ATLAS"
+        },
+        {
+          "title": "롯데웰푸드: 누가 지배하고 누가 소유하며 얼마나 큰가 · 개별 기업 · 한국 기업 ATLAS",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FaDcxV1pnOWs3X3RKdkZSWnVEc0RKUWZxNFozclhNVHdLYjREMlc3Tm90UHpYa29IUXpYNkEtc19uVmtHOFF4OVlQYzZpSmwxTzFVWTNyY0dPOFVNUzBfWQ?oc=5",
+          "desc": "",
+          "title_en": "Lotte Wellfood: Who controls it, who owns it, and how big it is · Individual Companies · ATLAS of Korean Companies",
+          "title_ja": "ロッテウェルフード：誰が支配し、誰が所有し、どれくらいの規模か・個別企業・韓国企業 ATLAS",
+          "title_zh": "乐天食品：谁在掌控、谁是所有者以及规模有多大 · 个别企业 · 韩国企业 ATLAS"
+        },
+        {
           "title": "현대그린푸드, 고령친화우수식품 15종 추가 인증…3년 내 45종 확대",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNWjl5NzIzZWlzcVdWdnM0cmxWSV84RXpaTERyeEJldHpMbVc2cFpaZW5QQk5XRDQzcjVNSUdDY3c4MXAwdEZNQTRweU5vZGNSdFHSAVNBVV95cUxQRXVXa0NZRzY1cU0zVkc2Z0dDMUo3TGZVZkZFUTIyYjBGMTl0OEtMdkRLVndxZGFpQmFENjFsQU1CazRYcjJSTDJ1Smx1b3YzV0Q2bw?oc=5",
           "desc": "",
-          "title_en": "Hyundai Green Food Receives Additional Certification for 15 Senior-Friendly Foods… Expansion to 45 Types Within 3 Years",
+          "title_en": "Hyundai Green Food receives additional certification for 15 senior-friendly foods… Expansion to 45 types within 3 years",
           "title_ja": "現代グリーンフード、高齢者向け優良食品15種類を追加認定…3年以内に45種類に拡大",
-          "title_zh": "现代绿色食品再获 15 款老年友好型优质食品认证……3 年内将扩大至 45 款"
-        },
-        {
-          "title": "롯데웰푸드, 소아암 환아에 ‘사랑나눔 끝전기부’ 2026만원 후원",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLZ2RwejRZMjJTTFY5djhTWERiQ2VNdXZBc2VUN2szZ0h3cFBUaENtbVZ3OXM3TGJvT254ZmFFRVUwdXFyT21wRHpMY01KMkVkV2fSAVNBVV95cUxQelBSWjFNZ0tLdnpDZGJiaGVHZ0x2aVY1X3NLTGJoVDQtWUtwM1dkYkp6N09USTNzNXp2ci1Dc3NEekk0alRHc1J6SncwZFFJSkZnNA?oc=5",
-          "desc": "",
-          "title_en": "Lotte Wellfood donates 20.6 million KRW to children with cancer through its \"Sharing Love with Spare Change\" initiative.",
-          "title_ja": "ロッテウェルフード、小児がん患者に「愛の分かち合い、端数寄付」で2,060万円を支援",
-          "title_zh": "乐天食品向患有儿童癌症的儿童捐赠 2060 万韩元的“爱心分享零钱捐赠”"
-        },
-        {
-          "title": "“하루 2리터 안 마시면 큰일 난다더니”…물 많이 마신다고 좋은 건 아니라는데 [헬시타임]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MNVFqZDFfT0RVcWRTbkh3Mmd1UmNHNlh5RFNuVTZueFFvNGVRV18tU3pxTG5UcjB3OFdjWlYxd2puZkg1OG9JeGFYekZCVkZOZEHSAVNBVV95cUxNeW4tUkZORkZjSGZ3UWc1OUdFeTRWYTd0Ykx0QzVqbnlMUTlNY19mVEtFQjNDRFJaOTVsaWdMaGNURFhYQXh1WUR6Q2w1Ymo0N3NQYw?oc=5",
-          "desc": "",
-          "title_en": "\"They say it's bad for you if you don't drink 2 liters of water a day…\" But they also say that drinking a lot of water isn't necessarily good for you [Healthy Time]",
-          "title_ja": "「1日に2リットル飲まないと大変なことになるって言ってたけど」…水をたくさん飲むのが良いわけではないらしい [ヘルシータイム]",
-          "title_zh": "“据说一天不喝 2 升水就会出大问题……”但据说喝太多水也不好。【健康时刻】"
+          "title_zh": "现代绿色食品再获 15 款老年友好型优质食品认证……3 年内将增至 45 款"
         }
       ]
     },
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
+          "title": "본푸드서비스, 장례식장 식음 시장 진출…부산에 '온담' 1호점",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJU1c1d3NLZkwwcWQ2dU9fRzZXYmQzVmxUZnJ1LXJqMHdqRS13VzJwVjVITkJuekROeVR1TklZRVVqdGFCamsxRnAtc2lzVWtCSVE?oc=5",
+          "desc": "",
+          "title_en": "Bon Food Service enters the funeral home food and beverage market… 'Ondam' No. 1 store opens in Busan",
+          "title_ja": "本フードサービス、葬儀場の飲食市場に参入…釜山に「オンダム」1号店",
+          "title_zh": "本食品服务进军殡仪馆餐饮市场……在釜山开设“温谈”一号店"
+        },
+        {
+          "title": "“토할 것 같다”…‘日 유명 사찰 음식 조롱’ 논란 미녀 스포츠 선수, 사과",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5adV90dFFhMm8yc0ZPRWdLTkhmblBvRVo5UDZwMEVWbjcwYTN2aVhqeHc5WFBCQmVQNkYyamRNaFJvWmJtYVE?oc=5",
+          "desc": "",
+          "title_en": "\"I feel like I'm going to throw up\"... A beautiful athlete who caused controversy for mocking famous Japanese temple food apologizes",
+          "title_ja": "「吐きそう」…「日本の有名な寺の精進料理を揶揄」で物議を醸した美人アスリートが謝罪",
+          "title_zh": "“感觉要吐了”……“嘲笑日本知名寺庙素食”引发争议的美女运动员道歉"
+        },
+        {
           "title": "美코스트코 접수 …'김 스낵' K푸드 대표로",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FWXJEVEx2R3JKQ3dSOHI5ZzdGSGRuS096Ui0zTkFpb3BaTWVGZHBNNDJhUVowTWVJblY1ZmFvSnNFTUxTcWc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FNUZaQkcyWmhWWklOd3hqc2NXQU1jUXdNRlRDbVhRMmJZaVc1SE5FeXVZUnJZcXhoRGw0MnpyYUcwQ3FZMjlmdVViQldvbVNQN215OFZ3?oc=5",
           "desc": "",
           "title_en": "\"Seaweed snacks\" to represent K-food at U.S. Costco…",
-          "title_ja": "米コストコに入荷…「キムスナック」がKフードの代表に",
-          "title_zh": "美国开市客上架……“紫菜零食”成为韩式美食的代表"
-        },
-        {
-          "title": "농식품부, 2030년 미주 K푸드 수출 40억달러 목표…5대분야 육성",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WRWR0ZHVpWkRKbWhGeTNkY0dyakk1ZzhuUWxReFJSWWhDQ2kzOEhxTjUwTlNkSXZkdUVldnRwdFdXdkpoMFZOMVoxUG9yN2xuV0E?oc=5",
-          "desc": "",
-          "title_en": "Ministry of Agriculture, Food and Rural Affairs sets goal of $4 billion in K-food exports to the Americas by 2030… Plans to develop five key sectors",
-          "title_ja": "農林水産食品部、2030年にKフードのアメリカ大陸への輸出額40億ドルを目標に…5大分野を育成",
-          "title_zh": "韩国农林畜产食品部：2030年韩式食品对美洲出口目标为40亿美元……重点发展五大领域"
-        },
-        {
-          "title": "어르신께 ‘씹는 행복’ 드린다는 이 기업…1000억 투자 시설서 케어푸드 제조",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MZmRYSy1KVHIzTGo4QVFrc3hxX09nUG1TbWpob3FjNTY0NWdrTjJ6cmdKS1o0ejcyU181emJvUDFTOUNfS1E?oc=5",
-          "desc": "",
-          "title_en": "This company, which aims to provide \"the joy of chewing\" to seniors, manufactures care foods at a facility with an investment of 100 billion KRW.",
-          "title_ja": "高齢者に「噛む喜び」を提供するこの企業…1,000億ウォンを投資した施設でケアフードを製造",
-          "title_zh": "这家企业为老年人带来“咀嚼的幸福”……在投资 1000 亿韩元的工厂生产护理食品"
+          "title_ja": "米コストコが取り扱い開始…「キムスナック」がKフードの代表に",
+          "title_zh": "美国开市客上架……“紫菜零食”成为韩式食品的代表"
         }
       ]
     },
@@ -229,17 +229,17 @@
           "title": "덜 먹는 ‘감식사회’ 한국, 이건 더 먹는다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQW80Um9OUU9NTjV3M09UZkVkVTJTQWNHZlpDYV81ZU5RUEtWUFFrX3JuTjZTOVVBWGZia2dkOWZ4TmE5TkZYaDdHTGFXNWtIMW5pRjJEdw?oc=5",
           "desc": "",
-          "title_en": "South Korea, a ‘society of reduced consumption,’ eats less of this but more of that",
-          "title_ja": "食べる量が減っている「減食社会」の韓国では、これは食べる量が増えている",
-          "title_zh": "韩国是一个“节食社会”，但人们吃得更多。"
+          "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
+          "title_ja": "食べる量が減っている「減食社会」の韓国、これは食べる量が増えている",
+          "title_zh": "韩国是一个“节食社会”，但人们却吃得更多。"
         },
         {
           "title": "이탈리아 ‘몰리자나’ 사용…면사랑 냉동간편식 2종",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96ZXgyNXRZcGtxWGpmc3labUhzcGk4MmRPNVhmRlFJVW04ajFZdUNSVGdTYmlZNTJuYjRzM0NCVnpIRTduVDI2M0dnWkhDam9Za3dyek50MA?oc=5",
           "desc": "",
           "title_en": "Using Italian 'Molisana'… Two types of pasta and frozen ready-to-eat meals",
-          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種類",
-          "title_zh": "使用意大利“Molisana”……2种意面和冷冻即食食品"
+          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種",
+          "title_zh": "使用意大利“莫利扎纳”面条……2种冷冻即食面条"
         }
       ]
     }
