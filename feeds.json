@@ -1,10 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T12:30:23Z",
+  "lastUpdated": "2026-12-17T19:31:55Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
       "site": "https://www.restaurantbusinessonline.com/",
       "items": [
+        {
+          "title": "An interview with Wendy's CMO Tariq Hassan",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0lsSXRxdXBwMGRHUExBek01SFZLTnFSc0lrSzduSjlWbGg5ZXloY3JXVE8xclotTVNSbmlhd3BkREFmWEpDaXpRUFRjcTR5RmNJQXNiV19UV29TUUxlU3BMUnVhdGI1cFJkdW42ZzlGQm5fMHJGTEcyaXpOZmR3SmUwMk5uQ2s?oc=5",
+          "desc": "",
+          "title_ko": "웬디스(Wendy's) CMO 타리크 하산(Tariq Hassan)과의 인터뷰",
+          "title_ja": "ウェンディーズの CMO、タリク・ハッサン氏へのインタビュー",
+          "title_zh": "采访温蒂汉堡首席营销官Tariq Hassan"
+        },
         {
           "title": "Sysco completes its purchase of Restaurant Depot",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdC01cC1ROW9GdDBZZ0xobmFnRGdaVjJtdFhYa2NRb3pzQTA5WERYMTJYS1JDaVBFR3RMa1Zfci1idG9nMEMxY3lXN1hLRGVzNFV3bENFcDZHT05zWWlMNUkyS3k1NDVRdUZaNjZsTGE1Wm9MRWl2S3VnS0FQUjVKSXpJMGlUSXZ3WlVQUjVvdTlxV29weGhDaWotYms?oc=5",
@@ -12,14 +20,6 @@
           "title_ko": "Sysco, Restaurant Depot 인수 완료",
           "title_ja": "SyscoがRestaurant Depotの買収を完了",
           "title_zh": "Sysco 完成对 Restaurant Depot 的收购"
-        },
-        {
-          "title": "Jack in the Box reveals its plans, and makes a warning",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeXZCaVB6UHlDOURMeG5FeDctUDBreklLUGVlY3VuYWY4VHEwS2UwbjBkeWdJTXBaUjNTWU95N0NhcHQybzM1OVFoRmlNTzI5Tkd4VzFLVHBFNENET2dtQ1hLb1Jtc2RuNVg1QXladV9qcE5QdkdiUkE4Y0pVV1laS0dNaFBZT2xsY05DMXBDdjI?oc=5",
-          "desc": "",
-          "title_ko": "잭 인 더 박스(Jack in the Box), 계획을 공개하고 경고를 발령하다",
-          "title_ja": "ジャック・イン・ザ・ボックスが計画を明らかにし、警告を発する",
-          "title_zh": "Jack in the Box 披露其计划，并发出警告"
         },
         {
           "title": "Restaurant Business Magazine - Trends, Ideas and News",
@@ -56,7 +56,7 @@
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
           "desc": "",
           "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
-          "title_ja": "アンソニー・ボーデイン氏とエリック・リパート氏が新しいチョコレートバーを発売",
+          "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
           "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
         }
       ]
@@ -69,7 +69,7 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
           "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
           "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
@@ -79,15 +79,15 @@
           "desc": "",
           "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
           "title_ja": "食料保護主義：各国が安全保障とインフレ抑制のために輸出を制限",
-          "title_zh": "粮食保护主义：各国出于安全考虑限制出口，以控制通胀"
+          "title_zh": "粮食保护主义：各国为保障安全、控制通胀而限制出口"
         },
         {
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "Google Ventures 등으로부터 1억 달러를 조달한 식품 폐기물 스타트업 Mill이 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -96,9 +96,17 @@
       "site": "https://www.eater.com/trends",
       "items": [
         {
+          "title": "‘Twas the Night Without Resy",
+          "link": "https://www.eater.com/news/1010292/resy-is-back-after-major-service-outage",
+          "desc": "“How’s the Resy situation?” I asked the host at the entrance of a new Manhattan restaurant last night. He waved a piece of folded paper and a Sharpie ",
+          "title_ko": "'예약 없는 밤'",
+          "title_ja": "「予約なしの夜」",
+          "title_zh": "“那是一个没有预订的夜晚”"
+        },
+        {
           "title": "It’s Not Just You: Resy’s Down Due to ‘Suspicious Activity’",
           "link": "https://www.eater.com/news/1009746/resy-outage-suspicious-activity",
-          "desc": "Resy is still completely down as of Wednesday afternoon, December 16. The online reservations company has publicly attributed the massive service disr",
+          "desc": "Update: As of 2:13 a.m. on Thursday, Resy stated that it was incrementally bringing services back online, starting with ResyOS, to allow restaurants t",
           "title_ko": "여러분만 그런 것이 아닙니다. '의심스러운 활동'으로 인해 Resy가 다운되었습니다.",
           "title_ja": "あなただけではありません。Resyは「不審なアクティビティ」によりダウンしています。",
           "title_zh": "不只是您：Resy因“可疑活动”而宕机"
@@ -110,14 +118,6 @@
           "title_ko": "마사 스튜어트가 선정한 최고의 연말연시 음식",
           "title_ja": "マーサ・スチュワートが選ぶお気に入りのホリデー料理ランキング",
           "title_zh": "Martha Stewart评选她最喜爱的节日美食"
-        },
-        {
-          "title": "The Eater Staff’s Year in Martinis, Burritos, and Bathroom Selfies",
-          "link": "https://www.eater.com/dining-out/1009407/eater-staff-2026-best-restaurant-moments",
-          "desc": "As 2026 draws to a close, our annual period of self-reflection unfolds: We pore over our Spotify music stats, retrace our Strava footsteps, and, at Ea",
-          "title_ko": "Uber Eats 고객지원팀의 마티니, 부리토, 화장실 셀카로 돌아보는 한 해",
-          "title_ja": "Uber Eats スタッフの 1 年をマティーニ、ブリトー、トイレでの自撮りで振り返る",
-          "title_zh": "顾客服务团队的一年：马提尼酒、墨西哥卷饼和卫生间自拍"
         }
       ]
     }
@@ -128,28 +128,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "\"동대문서 먹던 건데\"…외국인들 마트서 쓸어담은 'K푸드' [권용훈의 트렌드워치]",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV294X05PNF9Kd2xLQmRkZ3NHN2VVN2I0NkpjSWljNVUyWGdmOE9KaUFDNldhOUUzUWo1d1Q2aEpJRktuc2VfUU5OOWlXZ1M0TFpiczVzdmxLcFZzcklvSFprakRCNWFIRVNzUkt1cEQ3MW54NE1GZ1NaT0lnTjM5QnhWY3lfTDkwb1hhTERJNmc0WGlsTjE1LV9sOGl6OVBFRnk2Q3V1a2tzSDNPV3B0ZEgwTmF2LVQ3VEk3SFowZWtNYUp4M1RoenNGVk01X2h5SnV2dmZuVTczNlluQjZRSQ?oc=5",
-          "desc": "",
-          "title_en": "\"I used to eat it in Dongdaemun\"... 'K-Food' bought in bulk by foreigners at grocery stores [Kwon Yong-hoon's Trend Watch]",
-          "title_ja": "「東大門で食べていたものなのに」…外国人がスーパーで買い占めた「Kフード」[クォン・ヨンフンのトレンドウォッチ]",
-          "title_zh": "“以前是在东大门吃的”……外国人从超市扫荡的“韩式美食”[权勇勋的趋势观察]"
-        },
-        {
           "title": "대상, 동남아서 K푸드 위상 알린다 [뉴스+현장]",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRWk1ejJOX2xsZHBHYTJFbkZsb2pOODN0R0kyQ0ZiRThsVGJhMzNEN2JSQnBYOEtPcTZoSWxrRVN2TjBrVWhmX2x4N2U1RXg2S3dackNqSDFFdU5vU19PbjNUTmIwNG96SXhHVHZIaG4ydVVFa0I3X0FWbG9sYV9SY2UtT2U0NHR5Z2lSQQ?oc=5",
           "desc": "",
-          "title_en": "Daesang raises the profile of K-Food in Southeast Asia [News + On-site]",
+          "title_en": "Daesang raises awareness of K-Food's status in Southeast Asia [News + On-site]",
           "title_ja": "大象、東南アジアでKフードの地位をアピール [ニュース+現場]",
-          "title_zh": "大象集团提升韩国食品在东南亚的地位【新闻+现场】"
+          "title_zh": "大象株式会社提升韩国食品在东南亚的地位【新闻+现场】"
+        },
+        {
+          "title": "\"4900원이면 커피에 밥까지\"…직장인 열광한 '가성비 음식' [박상경의 영수증 리뷰]",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdlBBNk9aNEZhbGpQeFdOWmxNaWRDN2YxblhLcmNvM3pTTVRna3R0TjR4SjhDb3pjdmlpS05XaUxoV1BoMDZFaVdEN3Q2cTNrSHlJRlZYV2FpWlkzYW5HUmtaTEQxWVJIOFJrWmNET0thUmtTdjk0MWctd2tVVC1lUl9FZldKbTZtQURoQTJNM09GdGhtYWxBc3Bvd3Nhd2JYYU9paWVraVhkWjNxanpPY2RUWWpyM2hrelNxaDRJR3gzNWdRNDhVa19GRzV3UXl2elpHb0lickNLVl9lQWNmNXBn?oc=5",
+          "desc": "",
+          "title_en": "\"For 4,900 KRW, you get coffee and a meal\"... 'Value-for-money food' that office workers are raving about [Sang-kyung Park's Receipt Review]",
+          "title_ja": "「4,900ウォンでコーヒーも食事も」…会社員が熱狂する「コスパの良い食事」［パク・サンギョンの領収書レビュー］",
+          "title_zh": "“4900韩元就能喝咖啡还能吃饭”……深受上班族喜爱的“高性价比美食”[朴相京的收据点评]"
         },
         {
           "title": "경북도 '食부심' 앞세워 K푸드테크 미래 그린다",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1eDk0TnY4YS1TdEQzcFRKZ3VhY2gxU0hybUJPTVg0U3N2eXczeUdVTlBEY004eDlDTXhEeHBHcm1vWEU4eDJTVFBOd0VsMFZmRDgxTnNkRXM2QQ?oc=5",
           "desc": "",
-          "title_en": "Gyeongsangbuk-do envisions the future of K-Food Tech by emphasizing its \"pride in food.\"",
-          "title_ja": "慶尚北道が「食のプライド」を前面に出してKフードテックの未来を描く",
-          "title_zh": "庆尚北道以“美食自豪感”为先导，描绘K-Food Tech的未来"
+          "title_en": "Gyeongsangbuk-do Envisions the Future of K-Food Tech by Emphasizing Its \"Pride in Food\"",
+          "title_ja": "慶尚北道が「食のプライド」を前面に押し出してKフードテックの未来を描く",
+          "title_zh": "庆尚北道以“美食自豪感”为先导，勾勒K-Food Tech的未来蓝图"
         }
       ]
     },
@@ -162,8 +162,8 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TdWREcGRNeWdUdlZCYmppNUxlT2gyYmxkOUNjeDFyYjF2RWdxMHBLaHhGd1BOdWpGMFdWUVhFMy1UWjNjc1VmTlJMVzJkYlRIaXfSAVNBVV95cUxOaHFmcF83eXRULTlBY0tBUHpUVG9jMDBlV1dkQktMZWZQZk9ndjd3WHhabXdqSEFUY2NGQ2xwWW45NkI3LTcxZk5oMS1NbzR4ZjRoYw?oc=5",
           "desc": "",
           "title_en": "I eat it once a day, but \"it's bad for my heart\"... A chilling warning about \"this food\" [Healthy Time]",
-          "title_ja": "1日1回は必ず食べるのに「心臓がボロボロになる」…恐ろしい警告が出た「この食べ物」［ヘルシータイム］",
-          "title_zh": "每天必吃一次，但“会把心脏搞坏”……“这种食物”发出令人毛骨悚然的警告【健康时刻】"
+          "title_ja": "毎日必ず一度は食べるのに「心臓がボロボロになる」…恐ろしい警告が出た「この食べ物」［ヘルシータイム］",
+          "title_zh": "每天都吃一次，但“心脏会完全坏掉”……“这种食物”发出令人毛骨悚然的警告 [健康时刻]"
         },
         {
           "title": "식량안보·기후변화…“글로벌 푸드테크 스케일업 허브로”",
@@ -177,7 +177,7 @@
           "title": "폐기물에 가치 심은 푸드테크…“버려진 꽃가루가 플라스틱 대체 소재로”",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yYS1VbzFYOVhFXzVuLUdSbU94Vm9zeENNVExVWmtMakJTUWE3MUpTWnpaVnJmand4ODhpcndiZzhGQ3VtNUxfeFEwVUNmQWNQZmfSAVNBVV95cUxObkgzc2t3SV95NjdFZVJnUzZBMVZQZ1BWY3BhdGE4OWc0R3ZLaS1oc1RuUjRkZzJDdGRfNlZja0hWeVljRk9zT2NvQVN6VFdfZ0s4SQ?oc=5",
           "desc": "",
-          "title_en": "Food tech that adds value to waste… \"Discarded pollen becomes a plastic alternative\"",
+          "title_en": "Food tech that adds value to waste… \"Discarded pollen becomes a substitute for plastic\"",
           "title_ja": "廃棄物に価値を見出したフードテック…「捨てられた花粉がプラスチック代替素材に」",
           "title_zh": "为废弃物赋予价值的食品科技……“废弃的花粉成为塑料替代材料”"
         }
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
-          "title": "[매경포럼] K푸드의 성장과 미식의 수출",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yUVdoVmNGMzE4QjFWOHFVeWhPMmF1ODdaM0pLQTFTeEhpSFBEUGFIbFZ3V2NPc0szTE9DVG02czdhbk41M0E?oc=5",
+          "title": "K-푸드산업혁신협회, K-푸드 지속가능 방안 모색",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NY3piUWk2LWVSOFgyOUNHQ1U5cVQtZ2hTNGhYOUhiT1B0VVJFQ2s2ZmdlUWl5bzVlZWdtWE8wUG1JdGlZM181eE5BZC1QTjk3ZFN5bQ?oc=5",
           "desc": "",
-          "title_en": "[MK Forum] The Growth of K-Food and the Export of Cuisine",
+          "title_en": "K-Food Industry Innovation Association Explores Sustainable Solutions for K-Food",
+          "title_ja": "K-フード産業革新協会、K-フードの持続可能な対策を模索",
+          "title_zh": "K-食品产业创新协会探索K-食品可持续发展方案"
+        },
+        {
+          "title": "[매경포럼] K푸드의 성장과 미식의 수출",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdEQ2M0tOYXRZZHRYbmtzekFJTEZPVWZINHo5MTZuZk5LT1hiNnFrRFdpUXVjUDh5OUtTWThhWWNvckdyR0lZYm5MTU9veGdscnVaUjNHZ2E?oc=5",
+          "desc": "",
+          "title_en": "[MK Forum] The Growth of K-Food and the Export of Culinary Delights",
           "title_ja": "[毎日経済新聞フォーラム] Kフードの成長とグルメの輸出",
-          "title_zh": "[《每日经济新闻》论坛] 韩国美食的崛起与美食出口"
+          "title_zh": "[MK论坛] 韩国美食的发展与美食出口"
         },
         {
           "title": "\"먹거리 푸짐하게 받아왔어요\"…컬리푸드페스타에 인파 '북적'",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tOFlMc0JpYUtWd1A5d05Mb2puXzhKUWVwczFsZWc2VHduR3JCTlg5dDRnT0dWTWJNYW1nSGt2NUVLbnlkaEF5ME1kYm1oTTFHWXc?oc=5",
           "desc": "",
-          "title_en": "\"I got a lot of food\"... Crowds 'flock' to the Curly Food Festa",
-          "title_ja": "「食べ物がたくさんもらえました」…컬리푸드페スタに大勢の人々が「ごった返す」",
-          "title_zh": "“我买了很多吃的……”Curly Food Festa人山人海"
-        },
-        {
-          "title": "태국 총리도 한국 부스 찾았다…'타이펙스'서 K푸드에 관심 집중",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVWjl6TGJvN3VnVWhCVXdUVC05anZIR01GZU9VclFDNDdxZU8xLW1vX0IwbGk1aTRyWW55Slpyai1vSWp4MVBoZjlqM0RjX0R0X3c?oc=5",
-          "desc": "",
-          "title_en": "The Prime Minister of Thailand also visited the Korean booth… K-Food draws attention at THAIFEX",
-          "title_ja": "タイの首相も韓国ブースを訪問…「タイペックス」でKフードに注目が集まる",
-          "title_zh": "泰国总理也参观了韩国展位……“泰国食品展”上 K-Food 备受关注"
+          "title_en": "\"I got a lot of food\"... Crowds 'swarm' at the Curly Food Festival",
+          "title_ja": "「食べ物がたくさんもらえました」…컬리푸드페スタに大勢の人々が「押し寄せた」",
+          "title_zh": "“我买了很多吃的……”Curly Food Festa 人山人海"
         }
       ]
     },
@@ -223,23 +223,23 @@
           "desc": "",
           "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
           "title_ja": "食べる量が減っている「減食社会」の韓国では、これは食べる量が増えている",
-          "title_zh": "在“节食社会”的韩国，人们吃得更多的是这个"
+          "title_zh": "韩国是一个“节食社会”，但人们吃得更多。"
         },
         {
           "title": "‘단짠’에 고소한 피칸까지…버거킹, ‘솔티드 카라멜 피칸 파이로얄’",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56WkxYaFpkOGpZOGRZeE1CNnNvajZSUEprUmZlV0M2aVZZcXN4MHdCa3FZQ2pNWllLQ0REclhBMjhMdEczY09wcHBnckU3UXdQanBwQ09YZw?oc=5",
           "desc": "",
           "title_en": "From ‘sweet and salty’ to nutty pecans… Burger King’s ‘Salted Caramel Pecan Pie Royale’",
-          "title_ja": "「甘じょっぱい」に香ばしいピーカンまで…バーガーキング、「ソルテッドキャラメルピーカンパイロイヤル」",
+          "title_ja": "「甘じょっぱい」に香ばしいピーカンまで…バーガーキングの「ソルテッドキャラメルピーカンパイロイヤル」",
           "title_zh": "从“咸甜”到香浓的碧根果……汉堡王“皇家咸焦糖碧根果派”"
         },
         {
           "title": "이탈리아 ‘몰리자나’ 사용…면사랑 냉동간편식 2종",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96ZXgyNXRZcGtxWGpmc3labUhzcGk4MmRPNVhmRlFJVW04ajFZdUNSVGdTYmlZNTJuYjRzM0NCVnpIRTduVDI2M0dnWkhDam9Za3dyek50MA?oc=5",
           "desc": "",
-          "title_en": "Using Italian 'Molisana'… Two types of pasta and frozen ready-to-eat meals",
-          "title_ja": "イタリアの「モリザーナ」を使用…麺類と冷凍の簡単調理食品2種",
-          "title_zh": "使用意大利“Molisana”……2种意面和冷冻即食食品"
+          "title_en": "Using Italian 'Molisana'... Two types of pasta and frozen ready-to-eat meals",
+          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種類",
+          "title_zh": "使用意大利“莫利扎纳”……2种意面和冷冻即食食品"
         }
       ]
     }
