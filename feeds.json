@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:34:57Z",
+  "lastUpdated": "2026-12-19T16:36:57Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -26,7 +26,7 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
           "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
-          "title_ja": "調査によると、全米の中華料理店の半数が閉店していることが判明",
+          "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
           "title_zh": "研究发现，全国一半的中餐厅已经关门"
         }
       ]
@@ -39,8 +39,8 @@
           "title": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERDbnZoV2FhSGE2R3BlT1hjTmh5WjNRem1CcE41eTNhT2JZdjZsRDNxUGRhRWtzRGM5dVJNcnkwb1FGbTljWUx4Z2J0WklRTE84dXFHNUJ5cmFNNmJHZFFQYlY4TmtQOTZCZHRzU3p1VzlQYl9uczZjUGFjLWZTaw?oc=5",
           "desc": "",
-          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 청구",
-          "title_ja": "メキシコのビール「テカテ」は実際にはオランダで醸造されているという訴訟",
+          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 제기",
+          "title_ja": "メキシコビール「テカテ」は実際にはオランダで醸造されているという訴訟",
           "title_zh": "诉讼称墨西哥啤酒Tecate实际上是在荷兰酿造的"
         },
         {
@@ -57,7 +57,7 @@
           "desc": "",
           "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
           "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
-          "title_zh": "安东尼·波登和埃里克·里佩特推出新款巧克力棒"
+          "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
         }
       ]
     },
@@ -70,7 +70,7 @@
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
           "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
-          "title_ja": "プライベートシェフとパーティーの主催者を結びつけるスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
+          "title_ja": "プライベートシェフとパーティーの主催者を結びつけるスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
           "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
@@ -107,7 +107,7 @@
           "title": "It’s Not Just You: Resy’s Down Due to ‘Suspicious Activity’",
           "link": "https://www.eater.com/news/1009746/resy-outage-suspicious-activity",
           "desc": "Update: As of 2:13 a.m. on Thursday, Resy stated that it was incrementally bringing services back online, starting with ResyOS, to allow restaurants t",
-          "title_ko": "여러분만 그런 게 아닙니다. '의심스러운 활동'으로 인해 Resy가 다운되었습니다.",
+          "title_ko": "여러분만 그런 것이 아닙니다. '의심스러운 활동'으로 인해 Resy가 다운되었습니다.",
           "title_ja": "あなただけではありません。Resyは「不審なアクティビティ」によりダウンしています。",
           "title_zh": "不只是您：Resy因“可疑活动”而宕机"
         },
@@ -132,24 +132,24 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14dlluZG52WjFZc2I1cmJhY19PTzdGaHpJMVRtLUNoa1NNb2RlQkFmeFNEMkZhU1kycXVXUkluN01lYjlITXljSTFYTGdXclFHSXY5Zm1keXdBUQ?oc=5",
           "desc": "",
           "title_en": "'4 million' sold in just 5 months… The 'hot item' that's replacing 'red ramen' [Trend+]",
-          "title_ja": "5か月で「400万個」販売…「赤いラーメン」の代わりに人気を集める「ホットアイテム」[トレンド+]",
+          "title_ja": "5か月で「400万個」が売れた…「赤いラーメン」に代わって人気を集める「ホットアイテム」[トレンド+]",
           "title_zh": "5个月内售出“400万份”……取代“红色拉面”的“热门单品”[趋势+]"
+        },
+        {
+          "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 20일 띠별 추천 점심메뉴",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdGxiRFFPOGVHLUhTZHBnSWNqUzVVRFpoUk53NV8tckNuWUVELVF0NEhQX3dTM2dPXzFYMmsxSDFrZmxTamFneEIxWUtMeUhlbEp2dFltZTlrdw?oc=5",
+          "desc": "",
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for December 20th",
+          "title_ja": "【今日の運勢】今日は何を食べる？…12月20日の干支別おすすめランチメニュー",
+          "title_zh": "【今日运势】今天吃什么？……12月20日按生肖推荐的午餐菜单"
         },
         {
           "title": "'활동 재개' 백종원, 미국서 포착…LA 피자 푸드트럭 운영",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoTXE2RHZLbGdVU3VwVVZ2WHhtaWt4Vm1UUWdOYnMxcDBMdGVaZWdVZHVqUUMzeEJKVWE1djc5VjJqdnpLbURpbkxIQUFfclB4RE9aT3ZmTGh3Zw?oc=5",
           "desc": "",
-          "title_en": "Paik Jong-won 'resumes activities,' spotted in the U.S.… Operating a pizza food truck in LA",
+          "title_en": "'Back in action' Baek Jong-won spotted in the US… Operating a pizza food truck in LA",
           "title_ja": "「活動再開」のペク・ジョンウォン、アメリカで目撃される…LAでピザのフードトラックを運営",
           "title_zh": "“重出江湖”的白钟元在美国被拍到……在洛杉矶经营披萨餐车"
-        },
-        {
-          "title": "\"80분이라더니 왜 벌써 와\"…배달 음식 훼손에 환불 요구 논란",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMXEwMjdzVkN1Z09TZGJ6OFd5VWdkQnM5OFc2bzBZMVdKRU5DbUhGdTR2ZTZEelVmeHlJSUhYWVI2amdRN1g5ZUxMV2RHejNpcFd0LUYtT0Z3V01ZeW13Ym85elRqVlZOaHNMMWoyVUNWOFRmUloxdUlYbzhERlE?oc=5",
-          "desc": "",
-          "title_en": "\"You said it would take 80 minutes, so why are you here already?\"… Controversy over requests for refunds due to damaged delivered food",
-          "title_ja": "「80分って言ってたのに、なんでもう来たの」…配達された料理が破損していて、返金を求めるトラブル",
-          "title_zh": "“说好80分钟，怎么这么快就到了”……外卖餐点受损，要求退款引发争议"
         }
       ]
     },
@@ -158,12 +158,20 @@
       "site": "https://www.sedaily.com",
       "items": [
         {
+          "title": "“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EVlk4M2hGbjRDTTJYbERhZkZCd3hmX3ktdjR1enItN3JuVkJGaTZqekYtcElVM0lqZER3eGYyS2J2dEhqaW9PalFlcnJiQ0JhMS1V0gFTQVVfeXFMT0RWWTgzaEZuNENNMlhsRGFmRkJ3eGZfeS12NHV6ci03cm5WQkZpNmp6Ri1wSVUzSWpkRHd4ZjJLYnZ0SGppb09qUWVycmJDQmExLVU?oc=5",
+          "desc": "",
+          "title_en": "\"I started by reducing my portion sizes because I was worried about my blood sugar levels…\" An astonishing change occurred when I added \"this\" to my meals [Healthy Time]",
+          "title_ja": "「血糖値が心配でご飯の量を減らしたんだけど」…食事のときに「これ」を添えたら、驚くような変化が起こった［ヘルシータイム］",
+          "title_zh": "“我因为担心血糖而减少了饭量……”在用餐时搭配“这个”，出现了惊人的变化【健康时光】"
+        },
+        {
           "title": "한국인들 즐겨 먹는데 ‘얼려서’ 팔았더니 초대박…中서 580만줄 팔린 ‘이 음식’",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SX1F2RzNQcXlBX2Zld1oxOWZPMWs3RTB2U1RiQzFJZ3pSdHc0WmhHWTFwUE54alpYMzdtVjJDMFRRRUdvTUN3WTNMb0FtdzNiMkHSAVNBVV95cUxOdEtkdGMyMVZWZXJlMjA5SkJzOUxpbTdYRnlVb1h5Z2FTUV9BaEpsekE5cVF1cml5T0FCQXU0MGlkemM1dy1HemphX21NU0RrR1JFSQ?oc=5",
           "desc": "",
           "title_en": "Koreans love to eat it, but when it was sold ‘frozen,’ it was a huge hit… ‘This food’ sold 5.8 million sticks in China.",
           "title_ja": "韓国人がよく食べる「この食べ物」を「冷凍して」売ったら大ヒット…中国で580万本販売",
-          "title_zh": "韩国人喜欢吃的“冷冻”食品大受欢迎……在华销售580万条的“这款食品”"
+          "title_zh": "韩国人喜欢吃的“冷冻”食品在中国大卖……这款“食品”在中国售出580万条"
         },
         {
           "title": "동원참치·햇반·청정원 파스타소스…컬리푸드페스타 총출동",
@@ -171,15 +179,7 @@
           "desc": "",
           "title_en": "Dongwon Tuna, Hetbahn, Chungjungone Pasta Sauce… All products are featured at the Kurly Food Festa",
           "title_ja": "ドンウォンツナ・ハットパン・チョンジョンウォンパスタソース…컬리푸드페スタ総出動",
-          "title_zh": "东远金枪鱼、The Bibigo 拌饭、清净园意大利面酱……Curly Food Festa 全员出动"
-        },
-        {
-          "title": "면사랑, 컬리푸드페스타서 ‘누들플래닛’ 선보여",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84blRjbXlPZFVId2VfcEtlRUlMMk1xU3l0ZGhubm0yZWhLWTh5bFU5SE9fdUhoSHVuWG45MGZaaGE4NTFMX2ctSzlVTktkb2FPci1B0gFTQVVfeXFMTzhuVGNteU9kVUh3ZV9wS2VFSUwyTXFTeXRkaG5ubTJlaEtZOHlsVTlIT191SGhIdW5YbjkwZlpoYTg1MUxfZy1LOVVOS2RvYU9yLUE?oc=5",
-          "desc": "",
-          "title_en": "Myeon Sarang to unveil ‘Noodle Planet’ at Curley Food Festa",
-          "title_ja": "麺愛が「ヌードルプラネット」をCully Food Festaで披露",
-          "title_zh": "Myeon Sarang 在 Curly Food Festa 上推出“Noodle Planet”"
+          "title_zh": "东远金枪鱼、即食米饭、清净园意大利面酱……Curly Food Festa 全员出动"
         }
       ]
     },
@@ -191,8 +191,8 @@
           "title": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9saURsandjTDJFWTlSLVpkZHJKUFlndjhGVGk2LTJBV0NXQ2ZvRm9jSHMyZVBrVFV0SzdFNnBDa0tveUFWSkZaX0VoMlFEQXQwVHJNcQ?oc=5",
           "desc": "",
-          "title_en": "‘Declaration of Broadcasting Hiatus’ Baek Jong-won spotted in the US… Recent update: selling pizza from a food truck in LA",
-          "title_ja": "「番組降板宣言」のペク・ジョンウォン、アメリカで目撃される…LAのフードトラックでピザを売る近況",
+          "title_en": "Despite his ‘announcement to stop broadcasting,’ Baek Jong-won was spotted in the US… His recent activities include selling pizza from a food truck in LA.",
+          "title_ja": "「番組終了宣言」のペク・ジョンウォン、アメリカで目撃される…LAのフードトラックでピザを売る近況",
           "title_zh": "“宣布停播”的白钟元在美国被拍到……最近在洛杉矶的餐车上卖披萨"
         },
         {
@@ -208,8 +208,8 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oQWdwR2tqeW5qRk8zS2MwY2lRSXBEWGx5WG5HWFY5bGlpQkZqUm1heWVyMjhnVC04YVZIV2xRWXpqbU5fZHFFcTF4a0RzVnY5OFpHMGFKRHhsTzNWajF4U2dhR081emZPLXY3cU4xOA?oc=5",
           "desc": "",
           "title_en": "Our UNESCO-recognized district… A unique Korean food tour in Bukchon [Festival Plus]: AI commentary",
-          "title_ja": "ユネスコ認定の私たちの長…北村で楽しむユニークな韓国料理の旅［フェスティバルプラス］：AIによる解説",
-          "title_zh": "被联合国教科文组织认可的我们的长……在北村享受别具一格的韩式美食之旅【节日加】：AI讲解"
+          "title_ja": "ユネスコに認定された私たちの長…北村で楽しむユニークな韓国料理の旅［フェスティバルプラス］：AIによる解説",
+          "title_zh": "在被联合国教科文组织认可的我们的长……北村享受别具一格的韩式美食之旅【节日特别版】：AI讲解"
         }
       ]
     },
@@ -221,25 +221,25 @@
           "title": "덜 먹는 ‘감식사회’ 한국, 이건 더 먹는다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQW80Um9OUU9NTjV3M09UZkVkVTJTQWNHZlpDYV81ZU5RUEtWUFFrX3JuTjZTOVVBWGZia2dkOWZ4TmE5TkZYaDdHTGFXNWtIMW5pRjJEdw?oc=5",
           "desc": "",
-          "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
-          "title_ja": "食べる量が減っている「減食社会」の韓国では、これは食べる量が増えている",
+          "title_en": "In South Korea, a ‘society of reduced consumption,’ people are eating more of this.",
+          "title_ja": "食べる量が減った「減食社会」の韓国、これは食べる量が増えた",
           "title_zh": "韩国是一个“节食社会”，但人们却吃得更多。"
         },
         {
           "title": "‘단짠’에 고소한 피칸까지…버거킹, ‘솔티드 카라멜 피칸 파이로얄’",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56WkxYaFpkOGpZOGRZeE1CNnNvajZSUEprUmZlV0M2aVZZcXN4MHdCa3FZQ2pNWllLQ0REclhBMjhMdEczY09wcHBnckU3UXdQanBwQ09YZw?oc=5",
           "desc": "",
-          "title_en": "From ‘sweet and salty’ to nutty pecans… Burger King's ‘Salted Caramel Pecan Pie Royale’",
-          "title_ja": "「甘じょっぱい」に香ばしいピーカンまで…バーガーキングの「ソルテッドキャラメルピーカンパイロイヤル」",
-          "title_zh": "从“咸甜”到香浓的碧根果……汉堡王“皇家咸焦糖碧根果派”"
+          "title_en": "From ‘sweet and salty’ to nutty pecans… Burger King’s ‘Salted Caramel Pecan Pie Royale’",
+          "title_ja": "「甘じょっぱい」に香ばしいピーカンまで…バーガーキング、「ソルテッドキャラメルピーカンパイロイヤル」",
+          "title_zh": "从“咸甜”到香浓的碧根果……汉堡王“咸焦糖碧根果派皇家”"
         },
         {
           "title": "이탈리아 ‘몰리자나’ 사용…면사랑 냉동간편식 2종",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96ZXgyNXRZcGtxWGpmc3labUhzcGk4MmRPNVhmRlFJVW04ajFZdUNSVGdTYmlZNTJuYjRzM0NCVnpIRTduVDI2M0dnWkhDam9Za3dyek50MA?oc=5",
           "desc": "",
-          "title_en": "Using Italian 'Molisana'… Two types of pasta and frozen ready-to-eat meals",
-          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種",
-          "title_zh": "使用意大利“莫利扎纳”……2种意面和冷冻即食食品"
+          "title_en": "Using Italian 'Molisana'... Two types of pasta and frozen ready-to-eat meals",
+          "title_ja": "イタリアの「モリザーナ」を使用…麺類と冷凍の簡単調理食品2種",
+          "title_zh": "使用意大利“Molisana”……2种意面和冷冻即食食品"
         }
       ]
     }
