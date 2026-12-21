@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:10:04Z",
+  "lastUpdated": "2026-12-21T04:19:25Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -14,20 +14,20 @@
           "title_zh": "Sysco 完成对 Restaurant Depot 的收购"
         },
         {
+          "title": "16 states are raising minimum wages in 2027 as lawmakers push for bigger increases",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS0ZBdU9QdFdxeU96a2pSUVRrWkQ2ZWFfMDNoVXo5VTd3MUVZeU82d0MxeEpmMHJ0VmtGa3Q5WnVnSXJtRHdHM29VSnA4TXg3WVdqaFNnTkpLOTFjU0JDSjR2eVdxNkF2bFJCTUhwYUhueHFaQXE5Y0tGVGF5VnlLOUNlS3dBazdDVW9YNjRrQjA2dXgzRmpUVTZSaHVEbmRFS2JndmRObEpsNlc2R0l0M0JXaml4WjhMdUduSjJ2XzI?oc=5",
+          "desc": "",
+          "title_ko": "의원들이 더 큰 폭의 인상을 추진함에 따라 2027년에 16개 주에서 최저임금을 인상할 예정입니다.",
+          "title_ja": "議員たちがさらなる引き上げを求める中、16の州が2027年に最低賃金を引き上げる",
+          "title_zh": "16个州将在2027年提高最低工资，立法者正推动更大幅度的上调"
+        },
+        {
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
-          "title_ja": "調査によると、全国の中華料理店の半数が閉店していることが判明",
-          "title_zh": "研究发现，全国一半的中餐厅已经关门"
-        },
-        {
-          "title": "Newsletters",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jd1NOSnZsQVNuazRCb1IydlB3X213azkyaE01WmZqLVQwVGJ0ekZxOGpGdWZ3NlY1UG9ISkNZdXFWMUlZUUw3UUtuei1GMUhjcklsNGRzRzAzNjZE?oc=5",
-          "desc": "",
-          "title_ko": "뉴스레터",
-          "title_ja": "ニュースレター",
-          "title_zh": "简报"
+          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
+          "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
+          "title_zh": "研究发现，全国一半的中餐厅已关门"
         }
       ]
     },
@@ -39,7 +39,7 @@
           "title": "Lawsuit Claims Mexican Beer Tecate Is Actually Brewed in Holland",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERDbnZoV2FhSGE2R3BlT1hjTmh5WjNRem1CcE41eTNhT2JZdjZsRDNxUGRhRWtzRGM5dVJNcnkwb1FGbTljWUx4Z2J0WklRTE84dXFHNUJ5cmFNNmJHZFFQYlY4TmtQOTZCZHRzU3p1VzlQYl9uczZjUGFjLWZTaw?oc=5",
           "desc": "",
-          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 제기",
+          "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 청구",
           "title_ja": "メキシコビール「テカテ」は実際にはオランダで醸造されているという訴訟",
           "title_zh": "诉讼称墨西哥啤酒Tecate实际上是在荷兰酿造的"
         },
@@ -47,9 +47,9 @@
           "title": "Our Favorite Food Advent Calendars Are Selling Out — Grab Yours Before They’re Gone",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
-          "title_ko": "가장 인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 서둘러 구매하세요",
+          "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
           "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前に手に入れましょう。",
-          "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过"
+          "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
         },
         {
           "title": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar",
@@ -70,8 +70,8 @@
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
           "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
-          "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司致力于为私人厨师和派对主办方牵线搭桥"
+          "title_ja": "プライベートシェフとパーティーの主催者を結びつけるスタートアップ、Kitchensurfingの料理にインスピレーションを得たオフィスの中",
+          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办方联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
@@ -87,7 +87,7 @@
           "desc": "",
           "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -109,7 +109,7 @@
           "desc": "Update: As of 2:13 a.m. on Thursday, Resy stated that it was incrementally bringing services back online, starting with ResyOS, to allow restaurants t",
           "title_ko": "여러분만 그런 것이 아닙니다. '의심스러운 활동'으로 인해 Resy가 다운되었습니다.",
           "title_ja": "あなただけではありません。Resyは「不審なアクティビティ」によりダウンしています。",
-          "title_zh": "不只是您：Resy 因“可疑活动”而宕机"
+          "title_zh": "不只是您：Resy因“可疑活动”而宕机"
         },
         {
           "title": "Martha Stewart Ranks Her Favorite Holiday Foods",
@@ -117,7 +117,7 @@
           "desc": "In the latest episode of Let’s Do Lunch, lifestyle mogul, entrepreneur, and best-selling author Martha Stewart grabs a bite at her own restaurant, the",
           "title_ko": "마사 스튜어트가 선정한 최고의 연말연시 음식",
           "title_ja": "マーサ・スチュワートが選ぶお気に入りのホリデー料理ランキング",
-          "title_zh": "Martha Stewart评选最喜爱的节日美食"
+          "title_zh": "Martha Stewart评选她最喜爱的节日美食"
         }
       ]
     }
@@ -128,26 +128,26 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
+          "title": "향토음식전문점 제주사랑 .. 독특한 제주음식 맛보러 혼자옵서",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFprUUtmRTBCc0xBNGN0WWdxWXBVSjh6RjFLbi01M3VtQWZ0TnlNSy02d1lMUkl6QlN1VFFCMHF6eVVvRlYtTGdTcEhaZzgzU3dGS3VjV3ZWQlJGeVpvYWNPOVZUQVdyS242ZElUR0RLZVdlOWFLdTZOMVhGRFhzWHpLVENJTXNwZndwNg?oc=5",
+          "desc": "",
+          "title_en": "Jeju Sarang, a restaurant specializing in local cuisine... Come alone to taste the unique Jeju food.",
+          "title_ja": "郷土料理専門店「チェジュサラン」…ユニークな済州料理を味わいに、ぜひお越しください。",
+          "title_zh": "本土美食专营店济州岛之恋……欢迎您独自前来品尝独特的济州岛美食。"
+        },
+        {
           "title": "'활동 재개' 백종원, 미국서 포착…LA 피자 푸드트럭 운영",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoTXE2RHZLbGdVU3VwVVZ2WHhtaWt4Vm1UUWdOYnMxcDBMdGVaZWdVZHVqUUMzeEJKVWE1djc5VjJqdnpLbURpbkxIQUFfclB4RE9aT3ZmTGh3Zw?oc=5",
           "desc": "",
-          "title_en": "'Back in action' Baek Jong-won spotted in the U.S.… Operating a pizza food truck in LA",
+          "title_en": "Paik Jong-won 'resumes activities,' spotted in the US… Operating a pizza food truck in LA",
           "title_ja": "「活動再開」のペク・ジョンウォン、アメリカで目撃される…LAでピザのフードトラックを運営",
           "title_zh": "“重出江湖”的白钟元在美国被拍到……在洛杉矶经营披萨餐车"
-        },
-        {
-          "title": "부산지역 업체들 이름딴 브랜드 음식, 일본에서 인기",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFh1SExfcW5QdmhfVU9ud0lEU2ZiTWRJTFJIamR0YzNiSXpSZ29YZTdQVlR2SVM4emtQT1E2VXFuNm9vVWpQdmFDbk9sUDRFY0NObnJoa0xCOEFMaUpscERoZU53X2diSnlLX0lDWmR5MndhNjZoOGRZZnlvSXlpWTdfWV9PUWtDN2d6bA?oc=5",
-          "desc": "",
-          "title_en": "Branded foods named after companies in the Busan area are popular in Japan.",
-          "title_ja": "釜山地域の企業の名前が付いたブランド食品が日本で人気",
-          "title_zh": "以釜山地区企业命名的品牌食品在日本很受欢迎"
         },
         {
           "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 21일 띠별 추천 점심메뉴",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Oa3ZFQ09xZFBtZEx0eTBaVTNFNTFkcy1mRGltZHg2bk1sWlA2b3RqRmd3cHU4aHMybVNMQVhVdy01YTVPZjhQY00wdUw1M1VNSFVON2M2ekI5Zw?oc=5",
           "desc": "",
-          "title_en": "[Today's Horoscope] What should I eat today?…Recommended Lunch Menu by Zodiac Sign for December 21st",
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for December 21st",
           "title_ja": "【今日の運勢】今日は何を食べる？…12月21日の干支別おすすめランチメニュー",
           "title_zh": "【今日运势】今天吃什么？……12月21日按生肖推荐的午餐菜单"
         }
@@ -158,8 +158,16 @@
       "site": "https://www.sedaily.com",
       "items": [
         {
+          "title": "K배달에 빠진 외국인…배달앱 주문 급증",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CXzBBTXEwODRic1hjbDc3NHlnc3kxb2p0cW5kSFFHNVlsLVVVTDZSRzJyekp2TE15eWNkT1dOamk5Z0R3NDRMRXRhVVJNclpBQkHSAVNBVV95cUxNVGpwWWlEUzNMR2ZTTGZrSVFuUHozYXJpLVRoNjN4WU1Fb3FrNzRyZjFvcm1wUjVNVmdwVnhtb2N1VHRqY2hYY3dtemxoYV8wZERJcw?oc=5",
+          "desc": "",
+          "title_en": "Foreigners hooked on K-delivery… Surge in orders through delivery apps",
+          "title_ja": "Kデリバリーにハマる外国人…デリバリーアプリの注文が急増",
+          "title_zh": "迷上韩国外卖的外国人……外卖App订单激增"
+        },
+        {
           "title": "“배달도 K컬처”…외국인 주문 200% 폭증",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ENElYZGp6d0tobFZPNktOYUFLanA3bjhWLXNHRGI5LU8wUF9GUUJIZmJPUHlTVGEwU2Z6LUQ4MjYxVzFZU0RDYlJUSlhoRER1eHfSAVNBVV95cUxOX1VJQWxYdW12dUplM2RsN2hEa1NZVXRPN285XzJEU0hCOUxSVzNUd0I5MUxocGJ0U2JsVGhtQ1RQWEZpdGpFZXM1X3VlVG5PV01aVQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fVUlBbFh1bXZ1SmUzZGw3aERrU1lVdE83bzlfMkRTSEI5TFJXM1R3QjkxTGhwYnRTYmxUaG1DVFBYRml0akVlczVfdWVUbk9XTVpV0gFTQVVfeXFMTl9VSUFsWHVtdnVKZTNkbDdoRGtTWVV0TzdvOV8yRFNIQjlMUlczVHdCOTFMaHBidFNibFRobUNUUFhGaXRqRWVzNV91ZVRuT1dNWlU?oc=5",
           "desc": "",
           "title_en": "“Delivery is also K-culture”… Orders from foreigners surge by 200%",
           "title_ja": "「配達もKカルチャー」…外国人からの注文が200%急増",
@@ -170,16 +178,8 @@
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EVlk4M2hGbjRDTTJYbERhZkZCd3hmX3ktdjR1enItN3JuVkJGaTZqekYtcElVM0lqZER3eGYyS2J2dEhqaW9PalFlcnJiQ0JhMS1V0gFTQVVfeXFMT0RWWTgzaEZuNENNMlhsRGFmRkJ3eGZfeS12NHV6ci03cm5WQkZpNmp6Ri1wSVUzSWpkRHd4ZjJLYnZ0SGppb09qUWVycmJDQmExLVU?oc=5",
           "desc": "",
           "title_en": "\"I started by reducing my portion sizes because I was worried about my blood sugar levels…\" An amazing change occurred when I added \"this\" to my meals [Healthy Time]",
-          "title_ja": "「血糖値が心配で食事の量を減らしたんだけど」…食事のときに「これ」を添えたら、驚くような変化が起こった [ヘルシータイム]",
-          "title_zh": "“我因为担心血糖而开始减少饭量……”在用餐时搭配“这个”，出现了惊人的变化【健康时光】"
-        },
-        {
-          "title": "동원참치·햇반·청정원 파스타소스…컬리푸드페스타 총출동",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqTFREOHpFdWdZWmNXVG50eEYzUFNWdE93YU5uRVpZNlVfb1FzZE13ZG43RDh5SVdUQTRlWXR3eldjcHVMWFQ1UWNXdzZTQW5MREs40gFTQVVfeXFMUGpMVEQ4ekV1Z1laY1dUbnR4RjNQU1Z0T3dhTm5FWlk2VV9vUXNkTXdkbjdEOHlJV1RBNGVZdHd6V2NwdUxYVDVRY1d3NlNBbkxESzg?oc=5",
-          "desc": "",
-          "title_en": "Dongwon Tuna, Hetbahn, Chungjungone Pasta Sauce… All products are on display at the Kurly Food Festa",
-          "title_ja": "ドンウォンツナ・ハットパン・チョンジョンウォンパスタソース…컬리푸드페スタ総出動",
-          "title_zh": "东远金枪鱼、The Bibigo 拌饭、清净园意大利面酱……Curly Food Festa 全员出动"
+          "title_ja": "「血糖値が心配でご飯の量を減らしたんだけど」…食事のときに「これ」を添えたら、驚くような変化が起こった [ヘルシータイム]",
+          "title_zh": "“我因为担心血糖而减少了饭量……”在用餐时搭配“这个”，出现了惊人的变化【健康时光】"
         }
       ]
     },
@@ -188,24 +188,24 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
-          "title": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9saURsandjTDJFWTlSLVpkZHJKUFlndjhGVGk2LTJBV0NXQ2ZvRm9jSHMyZVBrVFV0SzdFNnBDa0tveUFWSkZaX0VoMlFEQXQwVHJNcQ?oc=5",
-          "desc": "",
-          "title_en": "Despite his ‘announcement to stop broadcasting,’ Baek Jong-won is spotted in the US… Recent update: selling pizza from a food truck in LA",
-          "title_ja": "「番組終了宣言」のペク・ジョンウォン、アメリカで目撃される…LAのフードトラックでピザを売る近況",
-          "title_zh": "“宣布暂停节目”的白钟元在美国被拍到……在洛杉矶的餐车上卖披萨，这是他的近况。"
-        },
-        {
           "title": "“음식배달 OK, 오토바이는 출입금지”...아파트·기사 갈등, 정부가 중재",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxNlI3R0NRTzVCZVlmcHJnTXZYQW50bDIxVTRiTHJBaklWSjV6YUFCRWU2R3Q2U05WTGdkN1lfQWxKNTY2bHo2cUtmMl84VzNtWW5jRWN2a2M?oc=5",
           "desc": "",
-          "title_en": "\"Food delivery OK, motorcycles not allowed\"... Government intervenes in conflict between apartments and delivery drivers",
-          "title_ja": "「フードデリバリーOK、バイクは立ち入り禁止」...アパートと配達員の対立、政府が仲裁",
-          "title_zh": "“送餐可以，摩托车禁止进出”……公寓与骑手发生冲突，政府出面调解"
+          "title_en": "“Food delivery OK, motorcycles not allowed”... Government mediates conflict between apartments and delivery drivers",
+          "title_ja": "「フードデリバリーはOK、バイクは立ち入り禁止」...アパートと配達員の対立、政府が仲裁",
+          "title_zh": "“允许送餐，禁止摩托车进出”……公寓与骑手发生冲突，政府介入调解"
         },
         {
           "title": "페스티벌 플러스",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wSG01RmFnemRrWDdkUWI3bUlVd2ZJd28wLXQzcUs5WVJzQzBob2Z4eWktcm03bFJta2x3MVRrbTZoeGtUeVJvMm8xRUJPMHhINXZqdXlXRQ?oc=5",
+          "desc": "",
+          "title_en": "Festival Plus",
+          "title_ja": "フェスティバルプラス",
+          "title_zh": "节日加成"
+        },
+        {
+          "title": "페스티벌 플러스",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RV1BHQkt5WjNWMXJzSnRBQ0hyNUtxa21meG5IN0dJWjJsbF91aHhJb1VXYzZnMG1iOWFVaTJobGdIekVHTG5sSnJyV3NIMVQwdm15QURuMA?oc=5",
           "desc": "",
           "title_en": "Festival Plus",
           "title_ja": "フェスティバルプラス",
@@ -222,14 +222,14 @@
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQW80Um9OUU9NTjV3M09UZkVkVTJTQWNHZlpDYV81ZU5RUEtWUFFrX3JuTjZTOVVBWGZia2dkOWZ4TmE5TkZYaDdHTGFXNWtIMW5pRjJEdw?oc=5",
           "desc": "",
           "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
-          "title_ja": "食べる量が減っている「減食社会」の韓国では、これがより多く食べられている",
-          "title_zh": "在“节食社会”的韩国，人们吃得更少，但却吃得更多。"
+          "title_ja": "食べる量が減っている「減食社会」の韓国では、これは食べる量が増えている",
+          "title_zh": "韩国是一个“节食社会”，但人们却吃得更多。"
         },
         {
           "title": "고추장 생강 드레싱…영국 대형마트서 늘어나는 아시아풍 소스들",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02OWZIOG16Z0JRX3VUS3ZURWVQU05sX2FJX3lwMUNQME1jUzRQa2p1MXg3eWtkeUhZc0FZWno4M1AxSm1rUGR6MHVNLVhudmd2TEhzNFlLdw?oc=5",
           "desc": "",
-          "title_en": "Gochujang ginger dressing… Asian-style sauces are increasing in British supermarkets",
+          "title_en": "Gochujang ginger dressing… Increasing number of Asian-style sauces in British supermarkets",
           "title_ja": "コチュジャン生姜ドレッシング…英国の大手スーパーで増えるアジア風ソース",
           "title_zh": "辣椒酱、姜汁沙拉酱……英国大型超市中日益增多的亚洲风味酱料"
         },
@@ -238,8 +238,8 @@
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96ZXgyNXRZcGtxWGpmc3labUhzcGk4MmRPNVhmRlFJVW04ajFZdUNSVGdTYmlZNTJuYjRzM0NCVnpIRTduVDI2M0dnWkhDam9Za3dyek50MA?oc=5",
           "desc": "",
           "title_en": "Using Italian 'Molisana'… Two types of pasta and frozen ready-to-eat meals",
-          "title_ja": "イタリアの「モリザーナ」を使用…麺類と冷凍時短料理2種",
-          "title_zh": "使用意大利“Molisana”面条……2种冷冻即食面条"
+          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種類",
+          "title_zh": "使用意大利“莫利扎纳”……2种意面和冷冻即食食品"
         }
       ]
     }
