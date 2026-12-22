@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:47:10Z",
+  "lastUpdated": "2026-12-22T13:35:48Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -17,17 +17,17 @@
           "title": "16 states are raising minimum wages in 2027 as lawmakers push for bigger increases",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS0ZBdU9QdFdxeU96a2pSUVRrWkQ2ZWFfMDNoVXo5VTd3MUVZeU82d0MxeEpmMHJ0VmtGa3Q5WnVnSXJtRHdHM29VSnA4TXg3WVdqaFNnTkpLOTFjU0JDSjR2eVdxNkF2bFJCTUhwYUhueHFaQXE5Y0tGVGF5VnlLOUNlS3dBazdDVW9YNjRrQjA2dXgzRmpUVTZSaHVEbmRFS2JndmRObEpsNlc2R0l0M0JXaml4WjhMdUduSjJ2XzI?oc=5",
           "desc": "",
-          "title_ko": "의원들이 더 큰 폭의 인상을 추진함에 따라 16개 주에서 2027년 최저임금을 인상할 예정입니다.",
-          "title_ja": "議員たちがさらなる引き上げを求める中、16の州が2027年に最低賃金を引き上げる",
-          "title_zh": "随着立法者推动更大幅度的上调，16个州将在2027年提高最低工资"
+          "title_ko": "의원들이 더 큰 인상을 추진함에 따라 16개 주에서 2027년 최저임금을 인상할 예정입니다.",
+          "title_ja": "議員たちがさらなる引き上げを推進する中、16の州が2027年に最低賃金を引き上げる",
+          "title_zh": "随着立法者推动大幅加薪，16个州将在2027年提高最低工资"
         },
         {
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
-          "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
-          "title_zh": "研究发现，全国一半的中餐厅已经关门"
+          "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
+          "title_ja": "調査によると、全米の中華料理店の半数が閉店していることが判明",
+          "title_zh": "研究发现，全国一半的中餐厅已关门"
         }
       ]
     },
@@ -40,7 +40,7 @@
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERDbnZoV2FhSGE2R3BlT1hjTmh5WjNRem1CcE41eTNhT2JZdjZsRDNxUGRhRWtzRGM5dVJNcnkwb1FGbTljWUx4Z2J0WklRTE84dXFHNUJ5cmFNNmJHZFFQYlY4TmtQOTZCZHRzU3p1VzlQYl9uczZjUGFjLWZTaw?oc=5",
           "desc": "",
           "title_ko": "멕시코 맥주 테카테가 실제로 네덜란드에서 양조된다는 소송 청구",
-          "title_ja": "メキシコビール「テカテ」は実際にはオランダで醸造されているという訴訟",
+          "title_ja": "メキシコのビール「テカテ」は実際にはオランダで醸造されているという訴訟",
           "title_zh": "诉讼称墨西哥啤酒Tecate实际上是在荷兰酿造的"
         },
         {
@@ -71,7 +71,7 @@
           "desc": "",
           "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
           "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_zh": "走进Kitchensurfing的烹饪主题办公室，这家初创公司致力于将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
@@ -87,7 +87,7 @@
           "desc": "",
           "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -101,13 +101,13 @@
           "desc": "The end of the year is the best time to be grateful: an opportunity to reflect on the good of the recent past before getting caught up in all the goal",
           "title_ko": "2026년 에디터들이 맛본 최고의 식사",
           "title_ja": "2026年に当社の編集者が食べた最高の食事",
-          "title_zh": "我们的编辑在2026年吃过的最佳美食"
+          "title_zh": "我们的编辑在2026年品尝的最佳美食"
         },
         {
           "title": "We Asked Chefs and Bartenders: What’s Your New Year’s Resolution?",
           "link": "https://www.eater.com/dining-out/1007674/pre-shift-new-years-resolutions-2027",
           "desc": "This excerpt was originally published in Pre Shift, our newsletter for the hospitality industry. Subscribe for more first-person accounts, advice, and",
-          "title_ko": "셰프와 바텐더에게 물었습니다. 새해 결심이 무엇인가요?",
+          "title_ko": "셰프와 바텐더에게 물었습니다. 새해 결심은 무엇인가요?",
           "title_ja": "シェフとバーテンダーに聞きました：あなたの新年の抱負は何ですか？",
           "title_zh": "我们询问了厨师和调酒师：您的新年愿望是什么？"
         },
@@ -128,11 +128,19 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
+          "title": "내수 부진 시달렸던 식음료株… \"내년 삼양식품, 롯데웰푸드 주목\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZNFFfdm1CZGNzTldCNEkxQ0E4N1ViX2o5dUViR3FVZVVCNndqT3Y3QmhSR24wV3FhZ09sTzd2dGNaWURleHM5ZmlsWkE5Z2prd2pqWDgxd0R4UQ?oc=5",
+          "desc": "",
+          "title_en": "Food and beverage stocks that have suffered from weak domestic demand… \"Keep an eye on Samyang Foods and Lotte Wellfood next year\"",
+          "title_ja": "内需低迷に苦しんだ食品・飲料株…「来年は三養食品、ロッテウェルフードに注目」",
+          "title_zh": "受内需低迷困扰的食品饮料股……“明年关注三养食品和乐天食品”"
+        },
+        {
           "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 22일 띠별 추천 점심메뉴",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15eUN4bjZMMHZKdTBIOEJ2ZDNHR2F0a3dzNkVQQTk3TkptdFNrVFdlR0hiV0trOG9rWE1mOHVyWm96WFJrbWlzd1FPTjd1ZlN0bnJCWVpJT3A4dw?oc=5",
           "desc": "",
-          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for December 22nd",
-          "title_ja": "【今日の運勢】今日は何を食べる？…12月22日の干支別のランチメニューのおすすめ",
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menu by zodiac sign for December 22nd",
+          "title_ja": "【今日の運勢】今日は何を食べる？…12月22日の干支別おすすめランチメニュー",
           "title_zh": "【今日运势】今天吃什么？……12月22日按生肖推荐的午餐菜单"
         },
         {
@@ -142,14 +150,6 @@
           "title_en": "Paik Jong-won 'resumes activities,' spotted in the US… Operating a pizza food truck in LA",
           "title_ja": "「活動再開」のペク・ジョンウォン、アメリカで目撃される…LAでピザのフードトラックを運営",
           "title_zh": "“重出江湖”的白钟元在美国被拍到……在洛杉矶经营披萨餐车"
-        },
-        {
-          "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aVWlFLVFTUlE1M1RQSkYwMzJqQnhoeDJsNzByMDNvZ2VBOXg5VUdoTDI0RV9LMmx5LWFTQlNYOUFrajMzS284dXRtWGFieEZYMWVVaUY2ZG85Zw?oc=5",
-          "desc": "",
-          "title_en": "Cosmax expands exports from beauty to health functional foods… NBT and Bio receive \"K-Food Export Tower\" awards",
-          "title_ja": "コスマックス、ビューティーに続いて健康機能食品の輸出も拡大…NBT・バイオが「Kフード輸出塔」を受賞",
-          "title_zh": "科丝美ce（Cosmax）在美容产品之后，保健食品的出口也在扩大……NBT和Bio荣获“K食品出口塔”奖"
         }
       ]
     },
@@ -161,25 +161,25 @@
           "title": "한국인도 즐겨 먹는 음식인데…위암 위험 68% 높인다는 ‘이 식습관’ [헬시타임]",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GTGpCSnV6Z2twTW1tangwLVYzdjloc0xFbzRKLWpfNFlKY2V2LWhqOEJoanJ0N0VYY3RVMGQ2c1FtWlgxbW5OcktLUm5NN3doYXfSAVNBVV95cUxQMy15LWhUcXRPSGZvMHVsNXF0TGZMM05FS2tDMHltSUsyM0xsTTQ1Tmo4UEM4aWJlR3o3NzVwaWxTRW10MFNWcUdOT1NtVk1nZVpZcw?oc=5",
           "desc": "",
-          "title_en": "It's a food that Koreans also enjoy eating… \"This eating habit\" increases the risk of stomach cancer by 68% [Healthy Time]",
-          "title_ja": "韓国人もよく食べる食べ物だが…「この食習慣」が胃がんのリスクを68%高める [ヘルシータイム]",
+          "title_en": "It's a dish that Koreans also enjoy eating… \"This eating habit\" increases the risk of stomach cancer by 68% [Healthy Time]",
+          "title_ja": "韓国人もよく食べる食べ物なのに…「この食習慣」が胃がんのリスクを68%高める [ヘルシータイム]",
           "title_zh": "韩国人也爱吃的食物……“这种饮食习惯”会使患胃癌的风险增加68%【健康时刻】"
         },
         {
           "title": "日서 한국어 메뉴판 펼쳤더니 “가격이 2배”…외국인 바가지, 처벌도 어렵다는데",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kS2x4SmdwTE1idmpNMXVMOFN1RGIwSW0tbWljaVQxOHBIVjNJT1Vib1VpQVN0MW9na2tnUWUxUDJyZUdRRE1MczhqdjQ1d1NrQkHSAVNBVV95cUxOTkZ0Y1JKZjZ0bnlFb2VRbzNTLWFDUVdQbEJzdW43NlRpQ2N5dXVDVm9fLUg2RjF5V0owRTNYb1JBa1hqUGtzVXp4bHVCWHhGdEZqMA?oc=5",
           "desc": "",
-          "title_en": "When I opened the Korean menu in Japan, \"the price was doubled\"... Foreigners are being overcharged, and it's difficult to punish them.",
-          "title_ja": "日本で韓国語のメニューを開いたら「値段が2倍」…外国人からぼったくり、処罰も難しいという",
-          "title_zh": "在日本打开韩文菜单后发现“价格是两倍”……外国人被宰，但处罚起来却很困难。"
+          "title_en": "When I opened the Korean menu in Japan, I saw that \"the prices were doubled\"... Foreigners are being overcharged, and it's difficult to punish the offenders.",
+          "title_ja": "日本で韓国語のメニューを開いたら「値段が2倍」…外国人をぼったくるが、処罰も難しいという",
+          "title_zh": "在日本打开韩文菜单后发现“价格翻倍”……外国人被宰，但处罚起来却很困难。"
         },
         {
           "title": "한국인도 즐겨 먹는 음식인데…위암 위험 68% 높인다는 ‘이 식습관’ [헬시타임]",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzLXktaFRxdE9IZm8wdWw1cXRMZkwzTkVLa0MweW1JSzIzTGxNNDVOajhQQzhpYmVHejc3NXBpbFNFbXQwU1ZxR05PU21WTWdlWllz0gFTQVVfeXFMUDMteS1oVHF0T0hmbzB1bDVxdExmTDNORUtrQzB5bUlLMjNMbE00NU5qOFBDOGliZUd6Nzc1cGlsU0VtdDBTVnFHTk9TbVZNZ2VaWXM?oc=5",
           "desc": "",
-          "title_en": "It's a food that Koreans also enjoy eating… \"This eating habit\" increases the risk of stomach cancer by 68% [Healthy Time]",
-          "title_ja": "韓国人もよく食べる料理なのに…「この食習慣」で胃がんのリスクが68%高まる [ヘルシータイム]",
-          "title_zh": "韩国人也爱吃的食物……“这种饮食习惯”会使患胃癌的风险增加68%【健康时刻】"
+          "title_en": "It's a dish that Koreans also enjoy eating… \"This eating habit\" increases the risk of stomach cancer by 68% [Healthy Time]",
+          "title_ja": "韓国人もよく食べる料理なのに…「この食習慣」が胃がんのリスクを68%高める [ヘルシータイム]",
+          "title_zh": "韩国人也爱吃的食物……“这种饮食习惯”会使患胃癌的风险增加68%【健康时光】"
         }
       ]
     },
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
-          "title": "“취소표도 없어요”…새벽배송 넘어 미식 경험 경쟁, 컬리푸드페스타 가보니",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZNnZfdURzRmltV2VhYkpnU0ctcDVvX2tYc2FoQkZOQlRZRVJ3M3d1MWY3UXlDN1IwU2xqSi05OWJDOVJ4NFE3QzRBMzMyQjJGMkh3ZHVtNGZxU1Z1TEFfYjFKTXM?oc=5",
+          "title": "풀무원푸드앤컬처, 김포공항 '스카이허브라운지 프리미엄' 운영",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rSDlCcmlha0RIcGQzMW5FTFVtUlhGUXA0NHZVRVk5VGZsZUdNYUl5THo4ZlppMk90eUpEVGg1U0JFY3NtUl80YnAzS2NLamlVVXc?oc=5",
           "desc": "",
-          "title_en": "“There are no canceled tickets”… Beyond early morning delivery, a competition of gourmet experiences: A visit to the Kurly Food Festa",
-          "title_ja": "「キャンセル待ちもありません」…早朝配達を超えたグルメ体験の競争、Kully Food Festaに行ってみた",
-          "title_zh": "“连退票都没有”……超越次晨达的餐饮体验竞争，探访Coupang Eats美食节"
+          "title_en": "Pulmuone Food & Culture operates the \"Sky Hub Lounge Premium\" at Gimpo Airport",
+          "title_ja": "プルムウォンフード＆カルチャー、金浦空港の「スカイハブラウンジプレミアム」を運営",
+          "title_zh": "Pulmuone Food & Culture 运营金浦机场“Sky Hub Lounge Premium”"
         },
         {
-          "title": "진안로컬푸드 전주호성점 내일 개장…전 품목 20% 할인",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6ZUR3NFlXVEtaclV6al92NkdRd2NDbGR5aUFWVGRsLXlsczhUQU9nTTVmSzV4VDhLdnYyWmJQQm81b0docW5qMUdfb05NenRpVUE?oc=5",
+          "title": "스틱 크레딧, ‘베이컨 1위’ 에쓰푸드에 700억원 투자 : AI해설",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1naDEtRXZ5NWMxMWRqMWJtVG9DRTh5dEZJbzBFNGdIcUFKT3VudlpUN3ZGZDdQTmt5T1JUMl9hQU4zQnc1MldJUS14d3JWUmRMMGh5a3Vnclh2VEJwQ3RjM2tEV1psTk9nSGlVeA?oc=5",
           "desc": "",
-          "title_en": "Jinan Local Food Jeonju Hoseong Branch opens tomorrow… 20% off all items",
-          "title_ja": "「ジンアン・ローカルフード」全州湖城店が明日オープン…全商品20%割引",
-          "title_zh": "晋安本地食材全州湖城店明日开业……所有商品八折优惠"
+          "title_en": "Stick Credits Invests 70 Billion KRW in S-Food, the \"No. 1 in Bacon\": AI Commentary",
+          "title_ja": "スティッククレジット、「ベーコン1位」のエスフードに700億ウォンを投資：AI解説",
+          "title_zh": "Stick Credit 向“培根第一”的 S-Food 投资 700 亿韩元：AI 解读"
         },
         {
-          "title": "스틱 크레딧, ‘베이컨 1위’ 에쓰푸드에 700억원 투자",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeU50UVVGd3EzVlY1NzV4aTMxeTFvVS0tN0liaTZOc2luelB3RFo0OTFJZlZtYWVnQjgwZHNYSFF5czVxOVFsU1F2UjNmTjJFTGc?oc=5",
+          "title": "“양파 특히 많이 달라” 요청했는데 사장님이…손님이 깜짝 놀란 이유 : AI해설",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Tajc1UGR4bFFJUUk3T1BsT0Y5cmFNT3BJS0U5Zzl2V2FhaVJnY2hhNl9kdEdNaXZ3M2k1N1JCZnBodktlNmZfcWc5MktyREpMTUhfSTUtVWV3bm5iRDI4RFZOOXNycTZ6LWFOSU12aw?oc=5",
           "desc": "",
-          "title_en": "Stick Credit invests 70 billion KRW in S-Food, the \"No. 1 bacon brand\"",
-          "title_ja": "スティッククレジット、「ベーコン1位」のエスフードに700億ウォンを投資",
-          "title_zh": "Stick Credit 向“培根第一”的 S-Food 投资 700 亿韩元"
+          "title_en": "I asked for \"extra onions,\" but the owner… Why the customer was surprised: AI explanation",
+          "title_ja": "「特に玉ねぎを多めに」とお願いしたが、店長が…お客さんが驚いた理由：AI解説",
+          "title_zh": "“我特别要了很多洋葱。”顾客感到惊讶的原因：AI 解读"
         }
       ]
     },
@@ -221,7 +221,7 @@
           "title": "덜 먹는 ‘감식사회’ 한국, 이건 더 먹는다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQW80Um9OUU9NTjV3M09UZkVkVTJTQWNHZlpDYV81ZU5RUEtWUFFrX3JuTjZTOVVBWGZia2dkOWZ4TmE5TkZYaDdHTGFXNWtIMW5pRjJEdw?oc=5",
           "desc": "",
-          "title_en": "In South Korea, a ‘society of reduced consumption,’ people are eating more of this.",
+          "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
           "title_ja": "食べる量が減っている「減食社会」の韓国では、これがより多く食べられている",
           "title_zh": "韩国是一个“节食社会”，但人们却吃得更多。"
         },
@@ -229,17 +229,17 @@
           "title": "이탈리아 ‘몰리자나’ 사용…면사랑 냉동간편식 2종",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96ZXgyNXRZcGtxWGpmc3labUhzcGk4MmRPNVhmRlFJVW04ajFZdUNSVGdTYmlZNTJuYjRzM0NCVnpIRTduVDI2M0dnWkhDam9Za3dyek50MA?oc=5",
           "desc": "",
-          "title_en": "Using Italian 'Molisana'… Two types of pasta and frozen ready-to-eat meals",
-          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種",
-          "title_zh": "使用意大利“莫利扎纳”……2 种意面和冷冻即食食品"
+          "title_en": "Using Italian ‘Molisana’… Two types of frozen ready-to-eat pasta dishes",
+          "title_ja": "イタリアの「モリーザナ」を使用…麺類と冷凍の簡単調理食品2種類",
+          "title_zh": "使用意大利“Molisana”……2种冷冻即食面条"
         },
         {
           "title": "“제주 해변 지켜요”…제스프리, 제주 농가와 해변 정화 활동",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZdW5FSFVtczFuVkJZWXowME4wNS1wblNSREI4X0NPY0w0OGVlNTdTb2ZKa0M2V1ZLdGtzSVp6czVRc0dBMXU0UUVVWWc5UlpkZ0JEbzlNcw?oc=5",
           "desc": "",
           "title_en": "“Protecting Jeju's beaches”… Zespri's beach cleanup with Jeju farmers",
-          "title_ja": "「済州島のビーチを守ります」…ゼスプリ、済州島の農家とビーチの清掃活動",
-          "title_zh": "“保护济州岛的海滩”……佳沛与济州岛的农户一起开展海滩清洁活动"
+          "title_ja": "「済州のビーチを守ります」…ゼスプリ、済州の農家とビーチの清掃活動",
+          "title_zh": "“保护济州岛的海滩”……佳沛与济州岛的农户开展海滩清洁活动"
         }
       ]
     }
