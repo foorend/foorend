@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:44:02Z",
+  "lastUpdated": "2026-12-24T01:11:36Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -9,9 +9,9 @@
           "title": "In dispute with Otter, Toast draws a line on openness",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa3JOX0hleDhzZVp2ajd3ck1HMm5DeHJRQTBPakZZRk4zclhJWDZ0Y3R3bHhmTWFZSHJraS1BNUwwRUlUbGZ6T2pwUGRDRWtoRi00UDRXSUZQczEyT01nQks1akM3ai13ZU94RV9SZXlWLVplTGNUWi1kMWMyUkdqV2JFaDE4SHFic0h3WmdzVWM0TDllZUE?oc=5",
           "desc": "",
-          "title_ko": "Otter와의 분쟁에서 Toast는 개방성에 선을 긋습니다.",
+          "title_ko": "Otter와의 분쟁에서 Toast가 개방성에 대한 선을 긋다",
           "title_ja": "Otterとの紛争で、Toastはオープンネスに境界線を引く",
-          "title_zh": "在与 Otter 的争端中，Toast 对开放性划清了界限"
+          "title_zh": "在与Otter的争端中，Toast划清了开放性的界限"
         },
         {
           "title": "Restaurant Business Magazine - Trends, Ideas and News",
@@ -19,7 +19,7 @@
           "desc": "",
           "title_ko": "레스토랑 비즈니스 매거진 - 트렌드, 아이디어 및 뉴스",
           "title_ja": "レストランビジネスマガジン - トレンド、アイデア、ニュース",
-          "title_zh": "《餐饮业杂志》- 趋势、创意和新闻"
+          "title_zh": "《餐厅商业》杂志 - 趋势、创意和新闻"
         },
         {
           "title": "Sysco completes its purchase of Restaurant Depot",
@@ -27,7 +27,7 @@
           "desc": "",
           "title_ko": "Sysco, Restaurant Depot 인수 완료",
           "title_ja": "SyscoがRestaurant Depotの買収を完了",
-          "title_zh": "Sysco 完成对 Restaurant Depot 的收购"
+          "title_zh": "Sysco完成对Restaurant Depot的收购"
         }
       ]
     },
@@ -48,7 +48,7 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
           "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
-          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前にぜひお買い求めください。",
+          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前に手に入れましょう。",
           "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
         },
         {
@@ -56,8 +56,8 @@
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
           "desc": "",
           "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
-          "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
-          "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
+          "title_ja": "アンソニー・ボーディンとエリック・リパートが新しいチョコレートバーを発売",
+          "title_zh": "安东尼·波登和埃里克·里佩特推出新款巧克力棒"
         }
       ]
     },
@@ -71,7 +71,7 @@
           "desc": "",
           "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
           "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Protectionism: Countries Restrict Exports for Security, Control Inflation",
@@ -79,7 +79,7 @@
           "desc": "",
           "title_ko": "식량 보호주의: 안보를 위해 수출을 제한하고 인플레이션을 통제하는 국가들",
           "title_ja": "食料保護主義：各国が安全保障やインフレ抑制のために輸出を制限",
-          "title_zh": "粮食保护主义：各国出于安全考虑限制出口，以控制通胀"
+          "title_zh": "粮食保护主义：各国为保障安全、控制通胀而限制出口"
         },
         {
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
@@ -99,15 +99,15 @@
           "title": "The Year AI Broke the Food World",
           "link": "https://www.eater.com/food-culture/1012609/how-ai-slop-changed-fast-food-and-restaurants",
           "desc": "The average American, I would argue, is not terribly connected to their food. For many, food is about necessity and efficiency more than it is any kin",
-          "title_ko": "AI가 식품 업계를 뒤흔든 해",
+          "title_ko": "AI가 식품 세계를 뒤흔든 해",
           "title_ja": "AIが食の世界を変えた年",
-          "title_zh": "人工智能颠覆食品界的一年"
+          "title_zh": "人工智能颠覆食品业的一年"
         },
         {
           "title": "The Year Prices Became Laughably Absurd",
           "link": "https://www.eater.com/dining-out/1011924/why-are-restaurants-so-expensive-now",
           "desc": "There’s a scene in the comedy series Arrested Development in which the wealthy matriarch Lucille Bluth, unwilling to accept her family’s financial dow",
-          "title_ko": "가격이 우스울 정도로 터무니없어졌던 한 해",
+          "title_ko": "가격이 터무니없이 비싸진 한 해",
           "title_ja": "価格が笑ってしまうほど不条理になった年",
           "title_zh": "价格变得荒谬可笑的一年"
         },
@@ -115,9 +115,9 @@
           "title": "The Best Meals Our Editors Ate in 2026",
           "link": "https://www.eater.com/dining-out/1011075/the-best-meals-eater-editors-ate-in-2026",
           "desc": "The end of the year is the best time to be grateful: an opportunity to reflect on the good of the recent past before getting caught up in all the goal",
-          "title_ko": "2026년에 저희 편집자들이 맛본 최고의 식사",
+          "title_ko": "2026년 에디터들이 맛본 최고의 음식",
           "title_ja": "2026年に当社の編集者が食べた最高の食事",
-          "title_zh": "我们的编辑在2026年品尝的最佳美食"
+          "title_zh": "我们的编辑在2026年品尝过的最佳美食"
         }
       ]
     }
@@ -131,7 +131,7 @@
           "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 24일 띠별 추천 점심메뉴",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qVVpYbGo4bDJPYmYzQnQzdTY2d0trVXBNd3ktcDU5dUtweEg1b3JvY0RsVE96enh3WUNKam5fd01HYWJyOGlUUUd4UnFXMUhLR21jS0ZaeklZQQ?oc=5",
           "desc": "",
-          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus for each zodiac sign on December 24th",
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for December 24th",
           "title_ja": "【今日の運勢】今日は何を食べる？…12月24日の干支別おすすめランチメニュー",
           "title_zh": "【今日运势】今天吃什么？……12月24日按生肖推荐的午餐菜单"
         },
@@ -139,8 +139,8 @@
           "title": "[오늘의 운세] 오늘 뭐 먹지?…12월 23일 띠별 추천 점심메뉴",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1T1JsN1M4X0ZqUWFjTUxMVmtXUU5LdC1zT3o0THk4RWNvZDhzQkdkM1UzWHZ4MmJLLU11azl2RzdoWkFnVGVWWTRkbzF2c1Mwd1F0MkNTcHZOdw?oc=5",
           "desc": "",
-          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menus by zodiac sign for December 23rd",
-          "title_ja": "【今日の運勢】今日は何を食べる？…12月23日の干支別おすすめランチメニュー",
+          "title_en": "[Today's Horoscope] What should I eat today?…Recommended lunch menu by zodiac sign for December 23rd",
+          "title_ja": "【今日の運勢】今日は何を食べる？…12月23日の干支別のオススメランチメニュー",
           "title_zh": "【今日运势】今天吃什么？……12月23日按生肖推荐的午餐菜单"
         },
         {
@@ -162,23 +162,23 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOTS0xdmZodlBDQXhmYTgwc0pzNkl0dnpIWHlRUVdiZlY4UDNsODFaZGVQSzREbjNVT0pIRDlUNm5CNUhHMV9VLUVpSGo3OG9ycHfSAVNBVV95cUxNRVRuMWxIVk5JNzVkS0JuRFZSekVLYk5vUUNyTG0zSWJaZFY4eWV1c0RoZ1dmT1B6cEJPdDZ3anRjcGttVG9nSE9RTWE0OUF5Qm5XMA?oc=5",
           "desc": "",
           "title_en": "“One sandwich costs 30,000 won? I'd rather starve”… What's going on at the U.S. airport where travelers are outraged?",
-          "title_ja": "「サンドイッチ1個が3万円？それならいっそ空腹のままいよう」…旅行者が激怒した米国の空港、一体何が起きたのか？",
-          "title_zh": "“一个三明治要3万元？我宁愿饿肚子……”美国机场旅客气愤不已，到底发生了什么？"
+          "title_ja": "「サンドイッチ1個が3万円？それならいっそ空腹のままの方がましだ」…旅行者が激怒した米国の空港、一体何が起きたのか？",
+          "title_zh": "“一个三明治要3万元？我宁愿饿肚子……”美国机场让旅客气愤不已，到底发生了什么？"
         },
         {
           "title": "롯데웰푸드, 노사 상설 협의체 출범…근무환경 개선 논의",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpYllndlBFVGp5cVhDTnI0WmIwWEhJQmlva3VQVExfbC1KU0tlQXNXZEFCWGpEZnZsdUZYQlg2M1A3em9mYmlDcnl4NU56T3BNN2t30gFTQVVfeXFMUGliWWd2UEVUanlxWENOcjRaYjBYSElCaW9rdVBUTF9sLUpTS2VBc1dkQUJYakRmdmx1RlhCWDYzUDd6b2ZiaUNyeXg1TnpPcE03a3c?oc=5",
           "desc": "",
-          "title_en": "LOTTE Wellfood Launches Permanent Labor-Management Council… Discusses Improvements to the Work Environment",
-          "title_ja": "ロッテウェルフード、労使常設協議会を発足…職場環境の改善について議論",
+          "title_en": "LOTTE Wellfood launches permanent labor-management consultative body… Discussions on improving the working environment",
+          "title_ja": "ロッテ・ウェルフード、労使常設協議会を発足…職場環境の改善について協議",
           "title_zh": "乐天食品成立劳资常设协商委员会……讨论改善工作环境"
         },
         {
           "title": "한국인도 즐겨 먹는 음식인데…위암 위험 68% 높인다는 ‘이 식습관’ [헬시타임]",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzLXktaFRxdE9IZm8wdWw1cXRMZkwzTkVLa0MweW1JSzIzTGxNNDVOajhQQzhpYmVHejc3NXBpbFNFbXQwU1ZxR05PU21WTWdlWllz0gFTQVVfeXFMUDMteS1oVHF0T0hmbzB1bDVxdExmTDNORUtrQzB5bUlLMjNMbE00NU5qOFBDOGliZUd6Nzc1cGlsU0VtdDBTVnFHTk9TbVZNZ2VaWXM?oc=5",
           "desc": "",
-          "title_en": "It's a dish that Koreans also enjoy eating… But \"this eating habit\" increases the risk of stomach cancer by 68% [Healthy Time]",
-          "title_ja": "韓国人もよく食べる食べ物だが…「この食習慣」が胃がんのリスクを68%高める [ヘルシータイム]",
+          "title_en": "It's a dish that Koreans also enjoy eating… \"This eating habit\" increases the risk of stomach cancer by 68% [Healthy Time]",
+          "title_ja": "韓国人もよく食べる食べ物だが…「この食習慣」で胃がんのリスクが68%高まる [ヘルシータイム]",
           "title_zh": "韩国人也爱吃的食物……“这种饮食习惯”会使患胃癌的风险增加68%【健康时刻】"
         }
       ]
@@ -188,28 +188,28 @@
       "site": "https://www.mk.co.kr",
       "items": [
         {
+          "title": "식당·주점 카드액 줄고 배달은 증가…데이터로 본 송년회 변화",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5dlJzeGpMNTlEbVhlNWZTSkxQZktGdTczU0I3NndwN1lUaVhVMl9GR1NQVlp0NXBfVFZuN3hxdGVGQ2VBZWR0WHE1cmI0ejRtVVE?oc=5",
+          "desc": "",
+          "title_en": "Card spending at restaurants and bars decreases, while delivery orders increase… Changes in year-end parties as seen through data",
+          "title_ja": "飲食店・居酒屋のカード決済額が減り、配達は増加…データで見る忘年会事情の変化",
+          "title_zh": "餐厅和酒吧的刷卡消费额减少，外卖订单量增加……从数据中看到的年终聚会变化"
+        },
+        {
+          "title": "[매경주최 신한은행 세계 기선전] 밥맛도 메이저급 … 세계 기선전 맛집 인정 : AI해설",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52TTc3cjRiRUxzWE9uWmx1eWxuZXhsemNMZUtDT0ppc01TOXRGYkdaRXVaV2RBandWdFBhNWpHYXVPVGh4MlpDVG1uZmZ6RXduaGJrLUlFeWpjbThXWDhzQWpzZ2Z3R0xZVHVrblBn?oc=5",
+          "desc": "",
+          "title_en": "[Shinhan Bank World Go Championship hosted by MK] Even the food is top-notch… Recognized as a gourmet spot for the World Go Championship: AI commentary",
+          "title_ja": "[毎日経済新聞主催・新韓銀行ワールド碁選手権] 料理もメジャー級…ワールド碁選手権のグルメ店認定：AI解説",
+          "title_zh": "[《韩国经济日报》主办的信韩银行世界围棋锦标赛] 饭菜也堪称顶级……被公认为世界围棋锦标赛的美食胜地：AI解说"
+        },
+        {
           "title": "롯데웰푸드, '노사공동협의체' 출범…근무환경 개선·상생 강화",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zWWJQdnRNcTVHUzBzeFRMUjdyczF6MzdyUGVXRzVnWVVSSTg3dThreS1lb3BJOW9aRV9IWFMyTWZDVUEtQWpiNW1lYU9DY3dIZ0E?oc=5",
           "desc": "",
-          "title_en": "LOTTE Wellfood launches \"Labor-Management Joint Council\"… Improving the working environment and strengthening mutual prosperity",
+          "title_en": "LOTTE Wellfood launches \"Labor-Management Joint Council\"… Improving the work environment and strengthening mutual prosperity",
           "title_ja": "ロッテウェルフード、「労使共同協議会」を発足…職場環境の改善・共生の強化",
           "title_zh": "乐天食品成立“劳资联合协商委员会”……改善工作环境、加强共赢"
-        },
-        {
-          "title": "오리온, K푸드 열풍에도 환율·유가에 발목…주가 전망은?",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NVEJFT05pVHRLRkkyVXdCMkk1WlREV2d1UU9HSTJiUEFaSXVMUUdaNWd5T1VhMmRaWUVwNmVSMHVMVmRsMGpnUE45RVQtQlhqcnc?oc=5",
-          "desc": "",
-          "title_en": "Despite the K-food craze, Orion is being held back by exchange rates and oil prices… What is the outlook for its stock price?",
-          "title_ja": "オリオン、Kフードブームにもかかわらず為替レート・原油価格に足を引っ張られる…株価の見通しは？",
-          "title_zh": "尽管有韩式食品热潮，但奥利恩仍受汇率和油价拖累……股价前景如何？"
-        },
-        {
-          "title": "풀무원푸드앤컬처, 김포공항 '스카이허브라운지 프리미엄' 운영",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rSDlCcmlha0RIcGQzMW5FTFVtUlhGUXA0NHZVRVk5VGZsZUdNYUl5THo4ZlppMk90eUpEVGg1U0JFY3NtUl80YnAzS2NLamlVVXc?oc=5",
-          "desc": "",
-          "title_en": "Pulmuone Food & Culture operates the \"Sky Hub Lounge Premium\" at Gimpo Airport",
-          "title_ja": "プルムウォンフード＆カルチャー、金浦空港の「スカイハブラウンジプレミアム」を運営",
-          "title_zh": "Pulmuone Food & Culture 运营金浦机场的“Sky Hub Lounge Premium”"
         }
       ]
     },
@@ -222,24 +222,24 @@
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UeFRJWXJMQlVIZVRxakpJOGlyckg2cTQtaGpzcXI3UUstemVLN3BlRGdMSXdNem5qVjMzSWFPYWM1a2pMRW80UVJ1ekJTdmRlVS0tZk0zMA?oc=5",
           "desc": "",
           "title_en": "“Cheers with Bingtanbok!” Homesul.com, ‘Bingtanbok x 福 Set’",
-          "title_ja": "「氷炭復で乾杯！」ホームスルコム、「氷炭復 x 福セット」",
-          "title_zh": "“为冰糖葫芦干杯！”Homesul.com，“冰糖葫芦 x 福字套装”"
+          "title_ja": "「氷炭復で乾杯！」ホームスルドットコム、「氷炭復 x 福セット」",
+          "title_zh": "“为冰糖葫芦干杯！”Homesul.com，“冰糖葫芦 x 福气套装”"
+        },
+        {
+          "title": "“건강 선물하세요”…제스프리, 연말 먹거리 선물 제안",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Mb2pPT2YxYm9hUUJVUnlmUHM1Mm1USmxtQVFORDVHUEhja2RmRlowWWtYaFMxVVZkeV9GLTlkakpCREQxaV9PNm9pbEV0QkxIUU83OEhPTQ?oc=5",
+          "desc": "",
+          "title_en": "“Give the gift of health”… Zespri suggests food gifts for the holiday season",
+          "title_ja": "「健康をプレゼントしましょう」…ゼスプリ、年末の食品ギフトを提案",
+          "title_zh": "“送上健康的礼物”……佳沛建议年终送礼选择食品"
         },
         {
           "title": "“국중박 보고 이디야”…이디야, 국중박 특화 메뉴 확대",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBSmtUTEpUT1JjeUVMVFpwZlRjUHFhSTZjU1Y1NktoeUd3UVZJcUluUmJKeHU4MldxZEZMMWRNZjNpTUxzeU5FNk9sdXI1aXRZRHV0UkRmWQ?oc=5",
           "desc": "",
-          "title_en": "“Ediya for the National Museum of Modern and Contemporary Art”… Ediya expands its special menu for the National Museum of Modern and Contemporary Art",
-          "title_ja": "「国中博を見て、イディヤへ」…イディヤ、国中博の特別メニューを拡大",
+          "title_en": "“Ediya, as seen on 'The King's Dinner'”… Ediya expands its special menu featured on 'The King's Dinner'",
+          "title_ja": "「国中博を見て、イディヤへ」…イディヤ、国中博特化メニューを拡大",
           "title_zh": "“国中博看伊迪雅”……伊迪雅扩大国中博特色菜单"
-        },
-        {
-          "title": "“집에서도 특별한 연말”…페어몬트 서울, 홈파티용 투고 세트 선봬",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kWGQzOVIyM1RhWkhnN1dTWFZtY29mVm50OEpLb2Zwc2hBQUxPbTFjZEJWZ0hmc05SVkw0MjgwTzNJdEplZ05FdmlubW9jaWR6UFJjQndnUQ?oc=5",
-          "desc": "",
-          "title_en": "“A special year-end even at home”… Fairmont Seoul introduces a take-out set for home parties",
-          "title_ja": "「自宅でも特別な年末を…」フェアモント ソウル、ホームパーティー用のテイクアウトセットを発売",
-          "title_zh": "“在家也能度过特别的年末”……费尔蒙首尔推出家庭派对外卖套餐"
         }
       ]
     }
