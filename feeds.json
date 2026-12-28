@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T00:39:19Z",
+  "lastUpdated": "2026-12-28T10:55:08Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -11,7 +11,7 @@
           "desc": "",
           "title_ko": "레스토랑 비즈니스 매거진 - 트렌드, 아이디어 및 뉴스",
           "title_ja": "レストランビジネスマガジン - トレンド、アイデア、ニュース",
-          "title_zh": "《餐饮业杂志》- 趋势、创意和新闻"
+          "title_zh": "《餐饮业杂志》——趋势、创意和新闻"
         },
         {
           "title": "Top 100 Independents 2026",
@@ -25,7 +25,7 @@
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
+          "title_ko": "연구 결과에 따르면, 미국 내 중국 음식점의 절반이 문을 닫은 것으로 나타났습니다.",
           "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
           "title_zh": "研究发现，全国一半的中餐厅已关门"
         }
@@ -56,7 +56,7 @@
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
           "desc": "",
           "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
-          "title_ja": "アンソニー・ボーデインとエリック・リペールが新しいチョコレートバーを発売",
+          "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
           "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
         }
       ]
@@ -107,7 +107,7 @@
           "title": "The Year Prices Became Laughably Absurd",
           "link": "https://www.eater.com/dining-out/1011924/why-are-restaurants-so-expensive-now",
           "desc": "There’s a scene in the comedy series Arrested Development in which the wealthy matriarch Lucille Bluth, unwilling to accept her family’s financial dow",
-          "title_ko": "가격이 우스울 정도로 터무니없어졌던 한 해",
+          "title_ko": "가격이 터무니없이 비싸진 한 해",
           "title_ja": "価格が笑ってしまうほど不条理になった年",
           "title_zh": "价格变得荒谬可笑的一年"
         },
@@ -115,9 +115,9 @@
           "title": "The Best Meals Our Editors Ate in 2026",
           "link": "https://www.eater.com/dining-out/1011075/the-best-meals-eater-editors-ate-in-2026",
           "desc": "The end of the year is the best time to be grateful: an opportunity to reflect on the good of the recent past before getting caught up in all the goal",
-          "title_ko": "2026년에 저희 편집자들이 맛본 최고의 식사",
-          "title_ja": "2026年に当社の編集者が食べた最高の食事",
-          "title_zh": "我们的编辑在2026年品尝过的最佳美食"
+          "title_ko": "2026년에 저희 편집자들이 맛본 최고의 음식",
+          "title_ja": "2026年に当社の編集者が食べた最高のお食事",
+          "title_zh": "我们的编辑在2026年品尝的最佳美食"
         }
       ]
     }
@@ -133,23 +133,23 @@
           "desc": "",
           "title_en": "CAS participates in the Ministry of Food and Drug Safety's \"Food QR System\" pilot project… Conducting on-site tests for livestock product distribution",
           "title_ja": "KAS、食品医薬品安全処の「フードQRシステム」の試験事業に参加…畜産物の流通現場でテスト実施",
-          "title_zh": "KAS 参与食品药品安全厅的“食品二维码系统”试点项目……开展畜禽产品流通现场测试"
+          "title_zh": "KAS 参与食品药品安全厅的“食品二维码系统”试点项目……开展畜产品流通现场测试"
         },
         {
           "title": "아산 옹기 및 발효음식 전시·체험관",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT1ozeThOVUJLdEtLd0xOWVAwZFhiZy1JSVdMemNScXQzZTFHMEV1VU0yakRoOEw3V1BqMnBqWkV2b25wQ2U0UnI5a1FyODhfZldEWFAwYkx1U3ZpTXYtdU0zdnFpalR3bWFDWi1ISEFqTXFwQjVHUVdXMjUyVmFsSi1pcjU5YVBGYTluTA?oc=5",
           "desc": "",
           "title_en": "Asan Earthenware and Fermented Food Exhibition and Experience Hall",
-          "title_ja": "牙山甕器と発酵食品の展示・体験館",
+          "title_ja": "牙山（アサン）の甕と発酵食品の展示・体験館",
           "title_zh": "牙山陶器和发酵食品展示与体验馆"
         },
         {
-          "title": "\"4900원이면 커피에 밥까지\"…직장인 열광한 '가성비 음식' [박상경의 영수증 리뷰]",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjZmeVNkRldRVkVOZzg0cUJ4UDBYNnVLbHlaeU1BS283emdiX2phZkNtQXNPclhMRmNVZXdjM01YSkVoUTJ1ZnNEclB5R3Y0RFZpcW5oMHpXTjVaVGc2Qll3aXptZmVfejNSNW80VlpZYS1ZdUJtRFFTMWp2ajBQNjQ4ajdVTHc?oc=5",
+          "title": "(2) '푸드스타일리스트' .. 박재은씨",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbkl4NlZScGZoZGZFWEVObzYzY2pJNFlBMWZsbXZoTzY4ZGg4amNXMDFITy1oMm1ZMUY0NGZONlE1dlVrQUVySHAzc3RwejlqeFhQNUNSTmFOU2lMM09aeHA3dmVjNnBRWFBGb1c2T2RGYU16cnJsTEozSmRENFdMUlhtVG5WSEQ5X1oteA?oc=5",
           "desc": "",
-          "title_en": "\"For 4,900 KRW, you get coffee and a meal\"... 'Value-for-money food' that office workers are raving about [Park Sang-kyung's Receipt Review]",
-          "title_ja": "「4,900ウォンでコーヒーから食事まで」…会社員に大人気の「コスパの良い食事」［パク・サギョンの領収書レビュー］",
-          "title_zh": "“4900韩元就能喝咖啡还能吃饭”……深受上班族喜爱的“高性价比美食”【朴尚京的收据点评】"
+          "title_en": "(2) 'Food Stylist' .. Jae-eun Park",
+          "title_ja": "(2)「フードスタイリスト」.. パク・ジェウンさん",
+          "title_zh": "(2) “美食造型师”……朴在恩女士"
         }
       ]
     },
@@ -158,20 +158,12 @@
       "site": "https://www.sedaily.com",
       "items": [
         {
-          "title": "두쫀쿠 열풍 타고 최대 수출…K푸드 ‘동반진출’ 통했다",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lUDFMMEdWLWg3bGxQR0VMWkR3Z2FzejhSazNwaTVnNVV0OElxeEY5LW1LME9RODNoWkxUclRIcmM1V1dwVml0Vkd4RW9tNzBDcFHSAVNBVV95cUxPLXZMVVF0dWJNMkx6X0lsdUY1dlJxaHJlM1JqOXlTREFkSEh1UzJmTzdDMVI0ak40NVNKQ0RuMGJ2aThaeE1UcjVEcldzTTBKaGNYTQ?oc=5",
+          "title": "음식 데우려고 돌렸는데 ‘세균 폭탄’ 터진다…평소 무심코 방치했던 ‘이것’ [헬시타임]",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nRUxPQW9PMTg4UlFaQmJYelNOMjBScHZsWlY1d3o3ZmRiWTRWZVBWclBEX2tQSmhEdk55TFZWRWRtOHJEZW5aSXFpd29lQUtDWlHSAVNBVV95cUxQdERLdFlDNWY3LUxKT2NCUi1kaEMtcGNYVE5EUWQ2cExoSFl4UFVuOWU0NF9hWktMT2VBLW9ISzRGOEFjcE1xYTdWcVl6VkZoZktkWQ?oc=5",
           "desc": "",
-          "title_en": "Riding the wave of the Dojjon-ggu craze, achieving record exports… K-Food's \"joint expansion\" has succeeded.",
-          "title_ja": "「トゥジョンク」ブームに乗って最大輸出…Kフードの「共同進出」が成功",
-          "title_zh": "Dujonku 掀起热潮，出口量创历史新高……韩式美食“抱团出海”成功"
-        },
-        {
-          "title": "AI 소비자 조사로 트렌드 전망에 신상품 기획까지",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUkFCWk80Z0hDdjZtYUlWYXNucEpYZzZNVkxpZ2o0NFZDd0RnQURjVU5DdE4tcWxyWlZFMVB1N3FCSmxsalNmdnJVWnAxNUU4V2Nn0gFTQVVfeXFMTkpSQUJaTzRnSEN2Nm1hSVZhc25wSlhnNk1WTGlnajQ0VkN3RGdBRGNVTkN0Ti1xbHJaVkUxUHU3cUJKbGxqU2Z2clVacDE1RThXY2c?oc=5",
-          "desc": "",
-          "title_en": "From trend forecasting to new product planning through AI consumer research",
-          "title_ja": "AI消費者調査によるトレンド予測から新商品企画まで",
-          "title_zh": "从通过人工智能（AI）消费者调研洞察趋势，到规划新产品"
+          "title_en": "I put it in the microwave to reheat food, but a \"bacterial bomb\" exploded… \"This\" is what I usually carelessly left behind [Healthy Time]",
+          "title_ja": "料理を温めようとしたら「細菌爆弾」が爆発する…普段は何気なく放置していた「これ」［ヘルシータイム］",
+          "title_zh": "为了加热食物而放入微波炉，结果“细菌炸弹”爆炸了……平时不经意间忽视的“这个” [健康时刻]"
         },
         {
           "title": "“머리 진짜 잘 썼네” 이름 300개 새겼더니 ‘대박’…하루 3000상자 주문 몰린 ‘이 호빵’",
@@ -179,7 +171,15 @@
           "desc": "",
           "title_en": "\"You really used your head well.\" After engraving 300 names, it was a \"huge hit\"... \"This steamed bun\" received 3,000 orders per day.",
           "title_ja": "「本当に頭がいい」名前を300個刻んだら「大ヒット」…1日に3000箱の注文が殺到した「このあんまん」",
-          "title_zh": "“真是动了脑筋”刻了300个名字，结果“大爆”……一天收到3000盒订单的“这款馒头”"
+          "title_zh": "“真是动了脑筋” 刻了300个名字，结果“大获成功”……一天收到3000盒订单的“这款馒头”"
+        },
+        {
+          "title": "“카자흐스탄선 김밥, 베트남선 떡볶이”…올해 해외 K편의점 효자 상품은",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OUzFiVFlIa0tUN0FqUjhUSEJOOTYxeGlLZlhKUmdkYmNBbUNyOThKVXFRSThFcmY4RmtqWFUtY01jUXlhSEdPXzhtT0ZPSmIzZG1j0gFTQVVfeXFMTU5TMWJUWUhrS1Q3QWpSOFRIQk45NjF4aUtmWEpSZ2RiY0FtQ3I5OEpVcVFJOEVyZjhGa2pYVS1jTWNReWFIR09fOG1PRk9KYjNkbWM?oc=5",
+          "desc": "",
+          "title_en": "“Gimbap in Kazakhstan, Tteokbokki in Vietnam”… This year's top-selling items at K-convenience stores overseas",
+          "title_ja": "「カザフスタンではキンパ、ベトナムではトッポッキ」…今年海外のKコンビニの主力商品は",
+          "title_zh": "“哈萨克斯坦的紫菜包饭，越南的辣炒年糕”……今年海外K便利店的明星产品是"
         }
       ]
     },
@@ -187,6 +187,14 @@
       "label": "매일경제",
       "site": "https://www.mk.co.kr",
       "items": [
+        {
+          "title": "K-푸드 열풍의 역설...“차이나 머니가 美한식당 삼킨다”",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52QUpMc2F6NG1oNFBoX2txclJGc2RQY2VESGF1V3NOcWE2T1ZaQUJKb2ZWWlhsM2pVM21yOFhuNVpldGNldUE?oc=5",
+          "desc": "",
+          "title_en": "The paradox of the K-food craze... \"Chinese money is swallowing up Korean restaurants in the U.S.\"",
+          "title_ja": "K-フードブームの皮肉…「中国マネーが米国の韓国料理店を飲み込む」",
+          "title_zh": "韩式美食热潮的悖论……“中国资本正在吞噬美国的韩式餐厅”"
+        },
         {
           "title": "영화 보고 음식 맛보고…속초 '씨네테이블' 19일 첫 상영",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EXzdidTFQSFY3ZlNkekdUY0ZScG5nc2NRb3BNckVxcWlKaFBvU0tDNDJiWURyNDNDX0RDWXZ0YUFGc3ZabWVDV0FXd1lNQWZ2bEE?oc=5",
@@ -199,17 +207,9 @@
           "title": "아메리카노 다음은 누룽지·흑임자…카페도 K푸드 '열풍'",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NblY3TWotVjV0ZmVqbWFYSkpqQlRxOFRwSW4zSzV1cmp4aF90SVo5NWJvMHdXajVmcVAwalJ0bzFHUVBIMkJwTXI0VXM3a1RTMXc?oc=5",
           "desc": "",
-          "title_en": "Following Americano, Nurungji (scorched rice) and Black Sesame… K-Food 'Craze' in Cafés",
-          "title_ja": "アメリカーノの次はヌルンジ・黒ゴマ…カフェもKフード「ブーム」",
+          "title_en": "Following Americano, Nurungji (scorched rice) and Black Sesame… K-Food 'Craze' Hits Cafés",
+          "title_ja": "アメリカーノに続いてヌルンジ（おこげ）・黒ゴマ…カフェもKフード「ブーム」",
           "title_zh": "继美式咖啡之后，锅巴、黑芝麻……咖啡馆也掀起K-Food“热潮”"
-        },
-        {
-          "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZVzRLUWluWjFsdnJySXJpZ19CTHVoei1abWNFUFZmeU1IZlc1cDkzN0FaZWc5Q01KdjBEMDcxN2FpNGJST29YUGZFcnl1TkJVQXc?oc=5",
-          "desc": "",
-          "title_en": "From food to beauty and fashion, \"1-hour delivery\"... Baemin expands into the quick commerce sector",
-          "title_ja": "フード以外にもビューティー・ファッションまで「1時間カット」…Baemin、クイックコマース領域を拡大",
-          "title_zh": "从美食到美妆、时尚，“1小时送达”……Baemin 拓展快速电商业务领域"
         }
       ]
     },
@@ -223,23 +223,23 @@
           "desc": "",
           "title_en": "“Give the gift of health”… Zespri suggests food gifts for the holiday season",
           "title_ja": "「健康をプレゼントしましょう」…ゼスプリ、年末の食品ギフトを提案",
-          "title_zh": "“送上健康的礼物”……佳沛建议在年底送上食品礼物"
+          "title_zh": "“送上健康的礼物”……佳沛建议年终送礼选择食品"
         },
         {
-          "title": "연말엔 나에게 선물…줄어드는 일본 오세이보",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04MzF3Z2RuSXNjcGZzVDlNamJvVTJ0LW9GWFZnbFJWWmhjNkRYbUdQN2lfekZ0NjFVcGJEYk10d0o5aWVEb1hWc3BKWkpkc0JkVUZuVzZSSQ?oc=5",
+          "title": "“국중박 보고 이디야”…이디야, 국중박 특화 메뉴 확대",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBSmtUTEpUT1JjeUVMVFpwZlRjUHFhSTZjU1Y1NktoeUd3UVZJcUluUmJKeHU4MldxZEZMMWRNZjNpTUxzeU5FNk9sdXI1aXRZRHV0UkRmWQ?oc=5",
           "desc": "",
-          "title_en": "Gifts for me at the end of the year… The declining Japanese Oseibo",
-          "title_ja": "年末に私にプレゼント…減少する日本の「お歳暮」",
-          "title_zh": "年末送礼……日本中元节送礼习俗正在衰落"
+          "title_en": "“Ediya for the National Museum of Modern and Contemporary Art”… Ediya expands its special menu for the National Museum of Modern and Contemporary Art",
+          "title_ja": "「国中博を見て、イディヤへ」…イディヤ、国中博の特別メニューを拡大",
+          "title_zh": "“国中博看伊迪雅”……伊迪雅扩大国中博特色菜单"
         },
         {
-          "title": "‘찰랑’으로 물드는 힙지로… 오비맥주 ‘찰랑이길’ 만든다",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02T1k1WmpfbFBlSm5PWjB0REJ1R1dXTy13WHBiWXRvX0ppLXdZTXlpbWg3UjNXdnYzTTZfc3BrLVY3dDR3OVFQSXhFTEktNG5NYnZDcUlPaw?oc=5",
+          "title": "“과일맛 아메리카노 주세요” 인도네시아 커피 트렌드",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kOHRWYW1KbE5PdHh5LXlKZUtMbFhUUkdPamFMRUd3bF9MbkVqUWo4M1U0Mm9naE1EaktlcVdudnBTQmVfb1FnNWp6dDFGZDVNdjdKNnNvYw?oc=5",
           "desc": "",
-          "title_en": "Hip-jiro, dyed with 'Challang'… OB Beer creates 'Challang-gil'",
-          "title_ja": "「チャラン」で染まるヒップジロ…OBビールが「チャラン通り」を作る",
-          "title_zh": "被“叮咚”染色的嘻吉路…… OB啤酒打造“叮咚之路”"
+          "title_en": "\"I'll have a fruity Americano.\" The Indonesian coffee trend",
+          "title_ja": "「フルーツフレーバーのアメリカーノをください」インドネシアのコーヒー トレンド",
+          "title_zh": "“请来一杯水果味的美式咖啡”——印尼咖啡潮流"
         }
       ]
     }
