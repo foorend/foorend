@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T05:17:56Z",
+  "lastUpdated": "2026-12-31T13:58:01Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
@@ -17,17 +17,17 @@
           "title": "Half the nation’s Chinese restaurants have closed, study finds",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
           "desc": "",
-          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
-          "title_ja": "調査によると、全国の中華料理店の半数が閉店していることが判明",
-          "title_zh": "研究发现，全国一半的中餐厅已经关门"
+          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫았습니다.",
+          "title_ja": "調査によると、国内の中華料理店の半数が閉店していることが判明",
+          "title_zh": "研究发现，全国一半的中餐厅已关门"
         },
         {
-          "title": "Newsletters",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jd1NOSnZsQVNuazRCb1IydlB3X213azkyaE01WmZqLVQwVGJ0ekZxOGpGdWZ3NlY1UG9ISkNZdXFWMUlZUUw3UUtuei1GMUhjcklsNGRzRzAzNjZE?oc=5",
+          "title": "McDonald's accuses top meat processors of fixing pork prices",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0VxaGVQWkVUVGF5V1FlQmdOdnJMNUVHYzNfS24zSWo0d3NWRXp4eFFTOGNlVDU2WXYtQllRRzFLbV9NT3NLSW9BR3BoWHVZa0Y0UVMzOW92Y3lJR3lIZ2VsbzFfX3QyNUpHTWlFVWswVUM3QXo4NWtyLVBSNHBmc1NRRjZVRFp1WFpHc0pDSWpLV3p3RGUwR2RGX1I1SG5hZUNhUzNR?oc=5",
           "desc": "",
-          "title_ko": "뉴스레터",
-          "title_ja": "ニュースレター",
-          "title_zh": "简报"
+          "title_ko": "맥도날드가 주요 육가공업체를 상대로 돼지고기 가격 담합 혐의를 제기했습니다.",
+          "title_ja": "マクドナルドが大手食肉加工業者を豚肉価格の談合で告発",
+          "title_zh": "麦当劳指控顶级肉类加工商操纵猪肉价格"
         }
       ]
     },
@@ -48,15 +48,15 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
           "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
-          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前にぜひお買い求めください。",
-          "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
+          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前に手に入れましょう。",
+          "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过"
         },
         {
           "title": "Anthony Bourdain and Eric Ripert Launch New Chocolate Bar",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWY2Tjh2dFB0R2t0RXljTno2dFdWem10dGhxeWNlSnBkRjRLWkI4NEw2OER5Z0cxbG1MSkM5TTZlc3h5WGN5S1NGempLWUV4X1V1U2NIOF9FX2F5SmJ6ZlFvZ3ludjJZNVJ5MzZ6WWFzaEZYbHduQnFsZnN3d0RIYw?oc=5",
           "desc": "",
           "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
-          "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
+          "title_ja": "アンソニー・ボーデイン氏とエリック・リパート氏が新しいチョコレートバーを発売",
           "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
         }
       ]
@@ -69,9 +69,9 @@
           "title": "Inside The Cooking-Inspired Offices Of Kitchensurfing, A Startup That Connects Private Chefs And Party Hosts",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTIycGh2S1RhT0hkdl9ldWNkWU1fTGhXZEJyRzJCNjdJQUYtVWJfWkwteXJfWk1acjdjVGROT1ZmdndwSXVMcDRUanphSEQzakpVRkczczZYR21IYkpVT0M5c3ZsaEUwQ3FxOHh1c1JXM0dLbmo1UXBoV3dpclJ6N1phVVdTTm9jenhRS2dzeXRzWUZicEl3WQ?oc=5",
           "desc": "",
-          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
+          "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
           "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_zh": "走进Kitchensurfing的烹饪风办公室，这家初创公司将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Tech Startups Like Lunchbox and Toast Offer Restaurants Alternatives to DoorDash, Grubhub",
@@ -87,7 +87,7 @@
           "desc": "",
           "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -115,9 +115,9 @@
           "title": "The Year AI Broke the Food World",
           "link": "https://www.eater.com/food-culture/1012609/how-ai-slop-changed-fast-food-and-restaurants",
           "desc": "The average American, I would argue, is not terribly connected to their food. For many, food is about necessity and efficiency more than it is any kin",
-          "title_ko": "AI가 식품 세계를 뒤흔든 해",
+          "title_ko": "AI가 식품 업계를 뒤흔든 해",
           "title_ja": "AIが食の世界を変えた年",
-          "title_zh": "人工智能颠覆食品行业的一年"
+          "title_zh": "人工智能颠覆食品业的一年"
         }
       ]
     }
@@ -128,28 +128,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
-          "title": "한국어 쓰며 외부 음식…홍콩 공항 식당 '민폐' 손님에 시끌 [이거 봤어?]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHa0dxYVF6SERhdWdwMjU3eVo5M09HTG0xOXFvRTRVZ1JXdFBBbWJVbEJVaWtpWW5SQUw3a082MEtQZmdKWUNPbjJWbDc0NXVzSWpoTkZVZ2RaZw?oc=5",
+          "title": "햇반 한 개도 부담스럽다니…한국인 밥상에 무슨 일이?",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yRDAteTVfNVdFOE9YTEpVanZZY2MzMlhwWjBDd2l4ZDB3Y0FfT3NsaE5kMDlSejhHNDZLNmFvWllJOVF1YmRhTUtwdmx6eTU0bmpJMTRkWVdKZw?oc=5",
           "desc": "",
-          "title_en": "A restaurant at Hong Kong Airport is causing a stir due to 'annoying' customers who use Korean and order outside food. [Have you seen this?]",
-          "title_ja": "韓国語を使い、持ち込みの食事…香港空港のレストランで「迷惑」な客が騒ぎに [これ見た?]",
-          "title_zh": "使用韩语并点外卖……香港机场餐厅因“惹人厌”的顾客而闹得沸沸扬扬【你看到了吗？】"
+          "title_en": "Even one pack of Hetbahn is too much… What's happening to Korean dining tables?",
+          "title_ja": "ご飯のパック一つでも負担になるなんて…韓国人の食卓に何が起こっているのか？",
+          "title_zh": "连一盒即食米饭都觉得负担……韩国人的餐桌怎么了？"
         },
         {
-          "title": "\"음식서 이물질 나왔어요\" 보상금 요구한 30대 남성 정체가…",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12VDlaRmdvVVR1SlhFRmkwTklIWm1xU0QwdWVSQlk1SlRYYXpfaHVSU2YtTE9fNVEtc0F5VGVMYV83UlNEOVN1bktYUk04MjMxWGVyajRrS096dw?oc=5",
+          "title": "삼양 회장, 아들과 불닭면 먹었더니…전세계서 반응 터졌다",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tVWxvc1BfYlFqS1h3OTlSWGdHNk02Ui0tdGxlUnJ1N09SSVhLVGdINEN4TE1LT2xwNThVUGdoU1FIQnh2LTc1Z2dIMTFiWWdKejN3YWZVLUV1UQ?oc=5",
           "desc": "",
-          "title_en": "The identity of the man in his 30s who demanded compensation after claiming, \"There was a foreign object in the food…\"",
-          "title_ja": "「料理から異物が出てきた」と賠償金を要求した30代男性の正体は…",
-          "title_zh": "“食物里有异物”，要求赔偿的30多岁男子身份是……"
+          "title_en": "After the Chairman of Samyang and his son ate Buldak Ramen… the world reacted wildly.",
+          "title_ja": "三養の会長が息子と一緒にブルダック炒め麺を食べたら…世界中で話題に",
+          "title_zh": "三养食品董事长与儿子一起吃了火鸡面……引发了全球的关注"
         },
         {
-          "title": "새해부터 꼬깔콘 1800원·빵빠레 1500원…롯데웰푸드 가격 인상",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WNGRxVkt4alJVWEZDZURkM3FkQ3dKYW1VazdzWmVKQ3VkejZrNGphYVVXMlpGMFUyYy01b1JXQlYtcUg5bVZKQTlSUjZka0E0UWhqX0pGbk1XUQ?oc=5",
+          "title": "롯데웰푸드, 과자·아이스크림 평균 8.9% 인상…\"원가 부담\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RjMyR19BRjJpRFJEeXRkR2xtaElKOVRXSlpqVFgxS1dJejQ3cXdMQWtVZ2paVzBWb2w4VGU0VzE0Zk9kcnFzbVY5Y2FRamh2ejB6LVlxeTItUQ?oc=5",
           "desc": "",
-          "title_en": "From the start of the new year, Kkokkalcorn will cost 1,800 KRW and Ppangppare will cost 1,500 KRW… Lotte Wellfood raises prices",
-          "title_ja": "新年からコーンポタージュ味のコーンスナック「コカッコン」1,800ウォン・アイスクリーム「パンパレ」1,500ウォンに…ロッテウェルフードが値上げ",
-          "title_zh": "从新年开始，玉米脆筒将涨价至1800韩元，爆米花将涨价至1500韩元……乐天食品将上调价格"
+          "title_en": "Lotte Wellfood raises prices of snacks and ice cream by an average of 8.9%… \"Due to cost burden\"",
+          "title_ja": "ロッテウェルフード、菓子・アイスクリームの平均価格を8.9%値上げ…「原価負担」",
+          "title_zh": "乐天食品的饼干和冰淇淋平均涨价 8.9%……“成本压力”"
         }
       ]
     },
@@ -162,8 +162,16 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSU1sN3RsWV9pa3hLdDVJRmZCRzc4SkpKVll3RTRNT1RoR3RtSXZOOHV5ZWZtZGFEazhqZ1ZzcXRhcTRWUjRzelRzYWlFcWtSTHfSAVNBVV95cUxPTF9OajVYYWx4d3E1UlIwTkZvUm9CVVpiY3hxLWhLM1lYamVCQV9RLTgyOThyZHlwUWk2aXlhbHBTdHJoOGNrWXU0TnR6WXFBTzZUYw?oc=5",
           "desc": "",
           "title_en": "Cha Seung-won also said, \"I haven't eaten it in over three years.\" Even if you eat just one, it's a \"sodium explosion\"... The Korean soul food \"this\" [Healthy Time]",
-          "title_ja": "チャ・スンウォンも「3年以上食べていない」1つ食べるだけでも「塩分爆発」…韓国人のソウルフード「これ」［ヘルシータイム］",
+          "title_ja": "チャ・スンウォンも「3年以上食べていない」1つでも食べたら「塩分爆発」…韓国人のソウルフード「これ」［ヘルシータイム］",
           "title_zh": "车胜元也说“三年多没吃了”，只吃一个就会“钠爆表”……韩国人的灵魂美食“这个”【健康时刻】"
+        },
+        {
+          "title": "아워홈, 국·탕류 수출량 109% 증가…농식품부 장관 표창",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VcnM1ZXNTTTAwQlVPZGZGcF92eE5BQm9QUGlmQ19GcXg3eXV6c2ZETVdKT3JyZG8xM2RZVURBMEJXNjlVUTE5NklpMHRvcHBUb0pn0gFTQVVfeXFMTVVyczVlc1NNMDBCVU9kZkZwX3Z4TkFCb1BQaWZDX0ZxeDd5dXpzZkRNV0pPcnJkbzEzZFlVREEwQlc2OVVRMTk2SWkwdG9wcFRvSmc?oc=5",
+          "desc": "",
+          "title_en": "Hour Home's Export of Soups and Stews Increases by 109%… Receives Award from the Minister of Agriculture, Food and Rural Affairs",
+          "title_ja": "アワーズホーム、スープ・汁物類の輸出量が109%増加…農林水産食品部長官表彰",
+          "title_zh": "E-Home 汤类出口量增长 109%……获农林畜产食品部部长表彰"
         },
         {
           "title": "“여기가 한국인지 베트남인지” 여행 갔다가 ‘깜짝’…2년 새 점포 43% 늘어난 K편의점",
@@ -172,14 +180,6 @@
           "title_en": "\"Is this Korea or Vietnam?\" A \"surprise\" after traveling... K-convenience stores have increased by 43% in two years.",
           "title_ja": "「ここは韓国なのか、ベトナムなのか」旅行に行って「びっくり」…2年間で店舗数が43%増加したKコンビニ",
           "title_zh": "“这里是韩国还是越南？”去旅行时“大吃一惊”……两年内门店数量增加了43%的韩国便利店"
-        },
-        {
-          "title": "“글로벌 기업도 제품 기획부터 러브콜…K패키징 시대 열 것”[CEO&STORY-조점근 동원시스템즈 대표]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSnhnSGhtRGFvMnlZbXdVbmgtcTRpN1pXWmU4eEZFRThIcklIYXFJUmZtd291b3otYkh4dXh0Z3JkejBMUXVkd0k5eVhFN3k5THfSAVNBVV95cUxOQ2p5azZsNmxhczFlTmh2NmdmTlB0aG9kU0Y2SXNDUHNxWHp1VWdtdHVtRFRqWVN2ODRVT1pId1NUNFRiaUdEaWpsbzczbzJtUlpsMA?oc=5",
-          "desc": "",
-          "title_en": "“Global companies are also seeking us out, starting from product planning… The era of K-Packaging is about to begin.”[CEO&STORY - Jo Jeom-geun, CEO of Dongwon Systems]",
-          "title_ja": "「グローバル企業からも製品企画段階からラブコール…Kパッケージングの時代が開ける」[CEO&STORY-ドンウォンシステムズのチョ・ジョムグン代表]",
-          "title_zh": "“全球企业从产品规划阶段就开始发出邀约……K包装时代即将开启”[CEO&STORY-东元系统代表赵占根]"
         }
       ]
     },
@@ -191,17 +191,17 @@
           "title": "롯데웰푸드, 자일리톨·마가렛트 등 일부 제품 가격 인상",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNeGoxSzNLTGxtUjlld2t4bnpKUG5IbE5XcVJOWm45QVdaWUd4WmJFZkIza1FoM3BlSzh0S1JacXZhUmJ6ZXdfejhFNkdEVkRqdFE?oc=5",
           "desc": "",
-          "title_en": "Lotte Wellfood raises prices of some products, including Xylitol and Margaret",
+          "title_en": "Lotte Wellfood raises prices of some products, including Xylitol and Margarette",
           "title_ja": "ロッテウェルフード、キシリトールやマーガレットなど一部製品の価格を値上げ",
-          "title_zh": "乐天食品（Lotte Wellfood）上调木糖醇、玛格丽特等部分产品价格"
+          "title_zh": "乐天食品将上调木糖醇、玛格丽特等部分产品价格"
         },
         {
-          "title": "\"음식에 이물질\" 점주 협박해 돈뜯은 블랙컨슈머 구속 송치",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ROG5OUmVIWnNIVmpzTVdDSzZ4ckZBOGpxZm91Y2lzOEtZWmxzYmNJU0Frc2t5WDEzWVIyX2RNUGV3SERkWjl3empjWmJJcUlVc3c?oc=5",
+          "title": "[Health Recipe] 술 ‘깨는’ 음식은 없다…해장은 속을 ‘달래는’ 것",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90d3dMS2NuU3B0YThXLW1wV0pMSWFGVmFXRExxdndWdVhGZ1p5c0hNNnQ3dE9uVURiQlZ0VFE0ajhYWXJtTXJPWGQtWXdBQXpCWWktdA?oc=5",
           "desc": "",
-          "title_en": "Blackmailer arrested and charged for threatening a restaurant owner and extorting money over \"foreign objects in food\"",
-          "title_ja": "「料理に異物」店主を脅して金を巻き上げたブラックコンシューマーが逮捕・送検される",
-          "title_zh": "“食物中含有异物” 黑心顾客因敲诈勒索店主被逮捕并移送法办"
+          "title_en": "[Health Recipe] There is no food that 'sobers' you up… A hangover remedy 'soothes' your stomach.",
+          "title_ja": "[健康レシピ] 二日酔いを「解消する」食べ物はない…二日酔いの解消は胃を「落ち着かせる」こと",
+          "title_zh": "【健康食谱】没有能“醒酒”的食物……解酒是“安抚”胃部"
         },
         {
           "title": "전통 식문화 재해석 … 경북, K푸드 실험장으로 뜬다 : AI해설",
@@ -209,7 +209,7 @@
           "desc": "",
           "title_en": "Reinterpreting traditional food culture… North Gyeongsang Province emerges as a testing ground for K-food: AI commentary",
           "title_ja": "伝統的な食文化を再解釈…慶尚北道がKフードの実験場に浮上：AI解説",
-          "title_zh": "传统饮食文化的重新诠释……庆尚北道成为韩式美食的试验场：AI解说"
+          "title_zh": "传统饮食文化的再诠释……庆尚北道成为韩式美食的试验场：AI解说"
         }
       ]
     },
@@ -218,28 +218,28 @@
       "site": "https://www.realfoods.co.kr",
       "items": [
         {
-          "title": "연말엔 나에게 선물…줄어드는 일본 오세이보",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04MzF3Z2RuSXNjcGZzVDlNamJvVTJ0LW9GWFZnbFJWWmhjNkRYbUdQN2lfekZ0NjFVcGJEYk10d0o5aWVEb1hWc3BKWkpkc0JkVUZuVzZSSQ?oc=5",
-          "desc": "",
-          "title_en": "Gifts for me at the end of the year… The declining Japanese Oseibo",
-          "title_ja": "年末に私にプレゼント…減少する日本のお中元",
-          "title_zh": "年末送礼……日本中元节送礼的风俗正在衰落"
-        },
-        {
-          "title": "연말에는 따뜻한 ‘뱅쇼’ 한 잔",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOLXVoQXVSZEZMM1dMV09BdThiZDZNMWhSQzdvSHhtUHAxbUxtU2htbjdKdkFkNzFoS1JvekVoUjlQRE9HREJpYXhlZnJTMkZXeVI5SXBOYw?oc=5",
-          "desc": "",
-          "title_en": "A warm glass of \"mulled wine\" at the end of the year",
-          "title_ja": "年末には温かい「ホットワイン」を一杯",
-          "title_zh": "在岁末之际来一杯温暖的“热红酒”"
-        },
-        {
           "title": "덜 먹는 ‘감식사회’ 한국, 이건 더 먹는다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQW80Um9OUU9NTjV3M09UZkVkVTJTQWNHZlpDYV81ZU5RUEtWUFFrX3JuTjZTOVVBWGZia2dkOWZ4TmE5TkZYaDdHTGFXNWtIMW5pRjJEdw?oc=5",
           "desc": "",
-          "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
-          "title_ja": "食べる量が減っている「減食社会」の韓国では、これは食べる量が増えている",
+          "title_en": "In South Korea, a ‘society of reduced consumption,’ people are eating more of this.",
+          "title_ja": "食べる量が減った「減食社会」の韓国では、これがより多く食べられている",
           "title_zh": "韩国是一个“节食社会”，但人们却吃得更多。"
+        },
+        {
+          "title": "유럽, ‘파이버맥싱’ 트렌드가 뜬다",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JMWJZbUs5WmdZdTAwYkVSWTdRMXFDM3JndXRlRXBWbFBHRVVXRElWRFJuTTg0UXI5ZWpCVVBhS2hqOFlMZmh1SlBFMU9udGpaZ3JMTmkzZw?oc=5",
+          "desc": "",
+          "title_en": "The ‘Fiber Maxing’ Trend Is On the Rise in Europe",
+          "title_ja": "ヨーロッパで「ファイバーマキシング」のトレンドが台頭",
+          "title_zh": "欧洲，“纤维增强”趋势正在兴起"
+        },
+        {
+          "title": "“제주 해변 지켜요”…제스프리, 제주 농가와 해변 정화 활동",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZdW5FSFVtczFuVkJZWXowME4wNS1wblNSREI4X0NPY0w0OGVlNTdTb2ZKa0M2V1ZLdGtzSVp6czVRc0dBMXU0UUVVWWc5UlpkZ0JEbzlNcw?oc=5",
+          "desc": "",
+          "title_en": "“Protecting Jeju's beaches”… Zespri's beach cleanup with Jeju farmers",
+          "title_ja": "「済州島のビーチを守ります」…ゼスプリ、済州島の農家とビーチの清掃活動",
+          "title_zh": "“保护济州岛的海滩”……佳沛与济州岛的农户一起开展海滩清洁活动"
         }
       ]
     }
