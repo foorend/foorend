@@ -1,10 +1,35 @@
 {
-  "lastUpdated": "2027-01-01T21:36:05Z",
+  "lastUpdated": "2027-01-02T05:05:22Z",
   "sources": {
     "restaurantbusiness": {
       "label": "Restaurant Business",
       "site": "https://www.restaurantbusinessonline.com/",
-      "items": []
+      "items": [
+        {
+          "title": "Hojicha is just starting to trend",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IbmNHa3Bvc09RRkJwNnNGQWRTUGR3QXJWR2I4ZThFNF9LZkRoNThqTVZyclpLXzE5aWVxeDZVaW9zdnljUHRnMnpEVHo4elAybG5GVmx1RldJQS1GNzlldTh1TFZGZktLRlVlV3N6QUNXTUNvbVNfSEFWRHdqQQ?oc=5",
+          "desc": "",
+          "title_ko": "호지차는 이제 막 유행하기 시작했습니다.",
+          "title_ja": "ほうじ茶はまだトレンドになり始めたばかりです",
+          "title_zh": "焙茶刚刚开始流行"
+        },
+        {
+          "title": "Top 100 Independents 2026",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oNjhicFFPaWZfelVkczR5MnNzNzV2T3VVQUNBT1l6c253SF9xR21vbnFQUDZKbDNwd0xzZ3liT0E2Vnd0WFA0YnJtVm5wSk14VkNqX0Rhd2tBQ3JnOHR3Y3c4dGFnaFBrcXp4anVZQQ?oc=5",
+          "desc": "",
+          "title_ko": "2026년 독립 호텔 상위 100곳",
+          "title_ja": "2026年独立系トップ100",
+          "title_zh": "2026年百大独立品牌"
+        },
+        {
+          "title": "Half the nation’s Chinese restaurants have closed, study finds",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJZSGw2MVBVLVh4eV9PemdjMWhHRWRPY1d2c2FKekNhWTJia3Bxd1Myd0FZN3Q1VGQ5YWNfbzVRRXZaLTNDSk8tbkptTDV5SkQ3dHdTdjlwREdFWWw3UHp6c1hGUTRYaVlEalBDQnhpaWNHVm9RTGQwR0JoUEJBbGtldENjOWotV2Y2eFRZX2hLSlhzd052UlFtaTVqbHNXV3llSUk1Zw?oc=5",
+          "desc": "",
+          "title_ko": "연구 결과에 따르면 전국 중식당의 절반이 문을 닫은 것으로 나타났습니다.",
+          "title_ja": "調査によると、全国の中華料理店の半数が閉店していることが判明",
+          "title_zh": "研究发现，全国一半的中餐厅已关门"
+        }
+      ]
     },
     "foodandwine": {
       "label": "Food & Wine",
@@ -23,7 +48,7 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQlp6MFd2dUFVNWFQYW9ZWGFtR1FhSm1uc2NJSHI4b1lBRVFUT0t2b0JYaS03dDBrbkJUQnVvSnUxVkd1ckRIanViNnJZOU51R3RCVmpuWGFGNU13THI5UzdSZFViQWhRMmZnOWU4RFJGcE0?oc=5",
           "desc": "",
           "title_ko": "인기 있는 푸드 어드벤트 캘린더가 매진 임박 — 매진되기 전에 구매하세요",
-          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前に手に入れましょう。",
+          "title_ja": "大人気のフードアドベントカレンダーが売り切れ寸前です。なくなる前にぜひお買い求めください。",
           "title_zh": "我们最喜爱的美食倒数日历即将售罄——赶快下单，以免错过！"
         },
         {
@@ -32,7 +57,7 @@
           "desc": "",
           "title_ko": "앤서니 보데인과 에릭 리퍼트, 새로운 초콜릿 바 출시",
           "title_ja": "アンソニー・ボーデインとエリック・リパートが新しいチョコレートバーを発売",
-          "title_zh": "安东尼·波登和埃里克·里佩尔推出新款巧克力棒"
+          "title_zh": "安东尼·波登和埃里克·里佩特推出新款巧克力棒"
         }
       ]
     },
@@ -46,23 +71,23 @@
           "desc": "",
           "title_ko": "개인 셰프와 파티 호스트를 연결하는 스타트업인 Kitchensurfing의 요리에서 영감을 받은 사무실 내부",
           "title_ja": "プライベートシェフとパーティー主催者をつなぐスタートアップ、Kitchensurfingの料理にインスパイアされたオフィスの中",
-          "title_zh": "走进Kitchensurfing烹饪主题办公室，这家初创公司将私人厨师与派对主办人联系起来"
+          "title_zh": "走进Kitchensurfing的烹饪主题办公室，这家初创公司致力于将私人厨师与派对主办人联系起来"
         },
         {
           "title": "Food Tech Startups Like Lunchbox and Toast Offer Restaurants Alternatives to DoorDash, Grubhub",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWoxVzVQQ2RWd3o2dEZpV3d3Q0M0S0pqT2cwS2pLZEdQUDFoV255MUlMUlp2RTM5TkJKVXhYTmhkWmRNX3cxTFU0YnJLSWh5YXIwOEJGbFFwNFExMjdRMENmVkx5Q1JjMmJlTDNIN09aa1dYdlE0RTg5aGw2WW1iMEl4dTN3eVhob2tTRVNRR2xTTlFyNVFFQ0FRMWN4LWlucElDTzRSajROeldQcUE?oc=5",
           "desc": "",
-          "title_ko": "Lunchbox, Toast와 같은 푸드테크 스타트업이 DoorDash, Grubhub에 대한 레스토랑 대안을 제시합니다.",
-          "title_ja": "LunchboxやToastなどのフードテックスタートアップが、DoorDashやGrubhubに代わる選択肢をレストランに提供",
+          "title_ko": "Lunchbox와 Toast와 같은 푸드테크 스타트업이 DoorDash, Grubhub에 대한 레스토랑 대안을 제시합니다.",
+          "title_ja": "LunchboxやToastなどのフードテック系スタートアップが、レストランにDoorDashやGrubhubの代替手段を提供",
           "title_zh": "Lunchbox 和 Toast 等食品科技初创公司为餐厅提供 DoorDash 和 Grubhub 的替代方案"
         },
         {
           "title": "Check out the exclusive pitch deck food waste startup Mill used to raise $100 million from Google Ventures and others",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3pBcDV0OU9uRnJfSXZfMkYxTms3a2UtZ0swOU82YXpvQ3ZMTnJlS0dzNVJyakwtenBSWXhIT2RyVFBXTzNIbFdEM3dWeW92X3EyT3FGTUVxc3ptbGJRTDdPRkxoNU5ubng5ZlhXQTRBNmNnQWVXTm4wSlRSdGhwYjg0QnNTN2t6d2NmQWFhWnRuUmRjV0N2cHBXSXkxNkk?oc=5",
           "desc": "",
-          "title_ko": "Google Ventures 등으로부터 1억 달러를 조달한 식품 폐기물 스타트업 Mill이 사용한 독점 피치 데크를 확인해 보세요.",
+          "title_ko": "식품 폐기물 스타트업 Mill이 Google Ventures 등으로부터 1억 달러를 조달하는 데 사용한 독점 피치 데크를 확인해 보세요.",
           "title_ja": "食品廃棄物処理スタートアップのMillが、Google Venturesなどから1億ドルを調達するために使用した独占的なピッチデッキをご覧ください。",
-          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等处筹集1亿美元的独家路演演示文稿"
+          "title_zh": "查看食品废弃物初创公司Mill用于从Google Ventures等机构筹集1亿美元的独家路演演示文稿"
         }
       ]
     },
@@ -74,7 +99,7 @@
           "title": "This Is How We Think We’ll Eat in 2027",
           "link": "https://www.eater.com/dining-out/1012728/food-and-restaurant-trend-predictions-for-2027",
           "desc": "A version of this post originally appeared in Eater Today, which spotlights the freshest news and stories from across the food world every day. Subscr",
-          "title_ko": "2027년에는 이렇게 식사를 하게 될 거라고 생각합니다.",
+          "title_ko": "2027년에는 이렇게 식사를 할 것으로 예상됩니다.",
           "title_ja": "私たちが考える2027年の食事のあり方",
           "title_zh": "我们认为2027年的饮食将是这样"
         },
@@ -90,9 +115,9 @@
           "title": "The Year AI Broke the Food World",
           "link": "https://www.eater.com/food-culture/1012609/how-ai-slop-changed-fast-food-and-restaurants",
           "desc": "The average American, I would argue, is not terribly connected to their food. For many, food is about necessity and efficiency more than it is any kin",
-          "title_ko": "AI가 식음료 업계를 뒤흔든 해",
+          "title_ko": "AI가 식품 세계를 뒤흔든 해",
           "title_ja": "AIが食の世界を変えた年",
-          "title_zh": "人工智能颠覆食品业的一年"
+          "title_zh": "人工智能颠覆食品行业的一年"
         }
       ]
     }
@@ -103,28 +128,28 @@
       "site": "https://www.hankyung.com/topic/food",
       "items": [
         {
+          "title": "'궁중음식과 서울음식'..조리법/절차 소개",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQak02NDg3SFRaZnUtMjJtdWhqQkc0T2Z1cEQxYWtVT3BlZWFBS1JQME0xZWxNTFpZRVBJYVo4Ujd1NDEzbTlvRF96dDJjUDBnYkExNUJfd1ZfdWw0WE5XZjFod1o4Znh4dThuNDQ0UUtRSDFZS0pJSmhvVWZFVjJDVUEwdE82a2M5STd0eQ?oc=5",
+          "desc": "",
+          "title_en": "'Royal Cuisine and Seoul Cuisine'... Introduction to recipes/procedures",
+          "title_ja": "「宮廷料理とソウル料理」…レシピ/手順の紹介",
+          "title_zh": "“宫廷美食与首尔美食”……食谱/烹饪步骤介绍"
+        },
+        {
+          "title": "\"쓰레기통에 버린 음식 먹어라\"…베트남 고교서 '엽기' 훈계",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ4WG43R3IxeThUblVfUkppcDBzM3FBYm1hLUctSGpmaDVXR0FMQ096em1wT0E4NXZZS3RYUWZScHpsWFhTMmN0Z3R4bThJUm14YktITUltZGpBa2tra3hhZVNJUXJWQW1iazVLZ3NfeUNzb2lfU0ZJcS1Wdm1yYWhiQ1k0SnViRldpNQ?oc=5",
+          "desc": "",
+          "title_en": "\"Eat the food thrown in the trash\"... A 'grotesque' reprimand at a Vietnamese high school",
+          "title_ja": "「ゴミ箱に捨てられた食べ物を食べろ」…ベトナムの高校で「猟奇的」な訓戒",
+          "title_zh": "“吃掉扔进垃圾桶的食物”……越南高中“变态”惩罚"
+        },
+        {
           "title": "롯데웰푸드, 과자·아이스크림 평균 8.9% 인상…\"원가 부담\"",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RjMyR19BRjJpRFJEeXRkR2xtaElKOVRXSlpqVFgxS1dJejQ3cXdMQWtVZ2paVzBWb2w4VGU0VzE0Zk9kcnFzbVY5Y2FRamh2ejB6LVlxeTItUQ?oc=5",
           "desc": "",
           "title_en": "Lotte Wellfood raises prices of snacks and ice cream by an average of 8.9%… \"Due to cost burden\"",
           "title_ja": "ロッテウェルフード、菓子・アイスクリームの価格を平均8.9%値上げ…「原価負担」",
-          "title_zh": "乐天食品的饼干和冰淇淋平均涨价 8.9%……“成本负担”"
-        },
-        {
-          "title": "약이 되는 음식-허약한 사람에게 좋은 음식",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHZ3dnp3VXE4a2VYZHpaWFRkbnpMZUdlMVczdmFzZlNrZkpUMjdtbDItQU8yWGVYcy11dmZsdzI0S3ByV29vZkhvdTNkRjNKV3BnY0Z1M3RHVnd3QnhmQmFQckxjVTJmRkJmcHJFalpFVkkwVXEyaVZrdVBJZGxQQjlsQjRBUXFpbGFfSw?oc=5",
-          "desc": "",
-          "title_en": "Medicinal Foods - Foods Good for the Weak",
-          "title_ja": "薬になる食べ物-虚弱な人におすすめの食べ物",
-          "title_zh": "药膳——适合体弱者的食物"
-        },
-        {
-          "title": "새해부터 꼬깔콘 1800원·빵빠레 1500원…롯데웰푸드 가격 인상",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WNGRxVkt4alJVWEZDZURkM3FkQ3dKYW1VazdzWmVKQ3VkejZrNGphYVVXMlpGMFUyYy01b1JXQlYtcUg5bVZKQTlSUjZka0E0UWhqX0pGbk1XUQ?oc=5",
-          "desc": "",
-          "title_en": "Starting from the new year, Kkokkalcorn will cost 1,800 KRW and Bbangppare will cost 1,500 KRW… Lotte Wellfood raises prices",
-          "title_ja": "新年からコーンポタージュ味のコーンスナック「コーンコーン」が1,800ウォン、「パンパレ」が1,500ウォンに…ロッテウェルフードが値上げ",
-          "title_zh": "从新年开始，玉米脆筒将涨价至1800韩元，爆米花将涨价至1500韩元……乐天食品将上调价格。"
+          "title_zh": "乐天食品的零食和冰淇淋平均涨价8.9%……“成本压力”"
         }
       ]
     },
@@ -136,25 +161,25 @@
           "title": "롯데웰푸드, 자일리톨·마가렛트 등 가격 인상…제과류 평균 8.9%↑",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KaDZMRHFYWlFya3BiREZBNnAta1hMOEdpRHNhNUt6N0RuZlRfck9xNEZMdmVMWmNPZWFlcVpKV2pBd0h3bVdjZ0JlZTdUNjJsa0RN0gFTQVVfeXFMTUpoNkxEcVhaUXJrcGJERkE2cC1rWEw4R2lEc2E1S3o3RG5mVF9yT3E0Rkx2ZUxaY09lYWVxWkpXakF3SHdtV2NnQmVlN1Q2MmxrRE0?oc=5",
           "desc": "",
-          "title_en": "LOTTE Wellfood raises prices of Xylitol, Margaret, etc… Average price increase of 8.9% for confectionery products",
-          "title_ja": "ロッテ製菓、キシリトール・マーガレットなどの価格を値上げ…菓子類平均8.9%↑",
-          "title_zh": "乐天食品将上调木糖醇、玛格丽特等产品价格……平均涨幅为8.9%"
+          "title_en": "LOTTE Wellfood raises prices of Xylitol, Margaret, etc… Confectionery prices up by an average of 8.9%",
+          "title_ja": "ロッテ製菓、キシリトールやマーガレットなどの価格を値上げ…菓子類は平均8.9%上昇",
+          "title_zh": "乐天食品公司上调木糖醇、玛格丽特等产品价格……糖果类平均涨价 8.9%"
         },
         {
           "title": "밥 대신 입에 달고 사는데 “눈앞에서 당장 치워라”…췌장염 위험 확 높이는 ‘이 음식’ [헬시타임]",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51ZHdIbnRVOU9ITUthM2loMGtZQzlQdHNTWEhiOVM2dnVaa2RhYlJYQm40RllrcGR4VE5FRDItdzlwVzlybDM5aE9FNXdmZ3JLLUHSAVNBVV95cUxQQVJNZ3BrSXNZeWo5aURxTW1Zc1pSb2xJSTM2bklqVVk2WXMxbHBzcmpSZTRpdGpmenFnQW0xcVFZc2tfUFZUT1BwSktVOXhvWXZpUQ?oc=5",
           "desc": "",
-          "title_en": "Instead of eating rice, people constantly say, \"Get that out of my sight right now…\" This \"food\" significantly increases the risk of pancreatitis [Healthy Time]",
+          "title_en": "Instead of eating rice, people are constantly saying, \"Get that out of my sight right now\"... \"This food\" significantly increases the risk of pancreatitis [Healthy Time]",
           "title_ja": "ご飯の代わりにいつも口にしている「今すぐ目の前から消えて…」。膵炎のリスクをぐっと高める「この食べ物」［ヘルシータイム］",
-          "title_zh": "代替米饭，天天挂在嘴边：“马上从我眼前拿走”……显著增加胰腺炎风险的“这种食物”【健康时刻】"
+          "title_zh": "代替米饭，天天挂在嘴边：“马上从我眼前拿走”……“这种食物”大大增加了患胰腺炎的风险【健康时刻】"
         },
         {
           "title": "착유 후 3일 내 유통, 푸드마일리지 짧은 ‘국산 우유’",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rblY0dkRrZmFweVNMczJDamNkam1VbDlmdWY1TGdKdHdMQ2Y5bXg1T3l3WFlReHpaWkZ6V2FQMWc1bnR2YTNBSEhGdUFvZGVveUlV0gFTQVVfeXFMT2tuVjR2RGtmYXB5U0xzMkNqY2RqbVVsOWZ1ZjVMZ0p0d0xDZjlteDVPeXdYWVF4elpaRnpXYVAxZzVudHZhM0FISEZ1QW9kZW95SVU?oc=5",
           "desc": "",
-          "title_en": "\"Domestic milk\" with short food miles, distributed within 3 days after milking",
+          "title_en": "\"Domestic milk\" with a short food mileage, distributed within 3 days after milking",
           "title_ja": "搾乳後3日以内に流通、フードマイレージが短い「国産牛乳」",
-          "title_zh": "挤奶后 3 天内上市，食品里程较短的“国产牛奶”"
+          "title_zh": "“国产牛奶”挤奶后 3 天内上市，食品里程短"
         }
       ]
     },
@@ -162,14 +187,6 @@
       "label": "매일경제",
       "site": "https://www.mk.co.kr",
       "items": [
-        {
-          "title": "[Health Recipe] 술 ‘깨는’ 음식은 없다…해장은 속을 ‘달래는’ 것 : AI해설",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MGtJN1VOaUhmb0g2WTI2N08xMGJlQ0piZkVCSmRTd1l6N01WSGhSOFZrR2E4b01qM0FZT0NMV3QxRDRlVlZxM2ZQZWJCUDF5dF9IM2lueXJLT3AwR0htZVB3UWlRWEFWbzlYNkNoTQ?oc=5",
-          "desc": "",
-          "title_en": "[Health Recipe] There is no food that \"sobers\" you up… A hangover remedy \"soothes\" your stomach: AI Explanation",
-          "title_ja": "[Health Recipe] 二日酔いを「解消する」食べ物はない…二日酔いの解消とは胃を「落ち着かせる」こと：AI解説",
-          "title_zh": "【健康食谱】没有能“醒酒”的食物……解酒是“安抚”胃的：AI解说"
-        },
         {
           "title": "한화푸드테크 한식 '아사달', 개점 첫 달 대비 방문객 20배 증가",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uc3NDWklGaVhLQ3JCb3NNNEI4VUxibkNneFBiNGdNcERVWDlLempLZ010VC1YbGNheGY4aTM5cDV6eVpKSFV6YllxNjlJQktheVE?oc=5",
@@ -179,12 +196,20 @@
           "title_zh": "韩华食品科技的韩式餐厅“Asadal”开业首月顾客人数增长20倍"
         },
         {
+          "title": "[Health Recipe] 술 ‘깨는’ 음식은 없다…해장은 속을 ‘달래는’ 것 : AI해설",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MGtJN1VOaUhmb0g2WTI2N08xMGJlQ0piZkVCSmRTd1l6N01WSGhSOFZrR2E4b01qM0FZT0NMV3QxRDRlVlZxM2ZQZWJCUDF5dF9IM2lueXJLT3AwR0htZVB3UWlRWEFWbzlYNkNoTQ?oc=5",
+          "desc": "",
+          "title_en": "[Health Recipe] There is no food that \"sobers\" you up… A hangover remedy \"soothes\" your stomach: AI Explanation",
+          "title_ja": "[Health Recipe] 二日酔いを「解消する」食べ物はない…二日酔いの解消とは胃を「落ち着かせる」こと：AI解説",
+          "title_zh": "【健康食谱】没有能“醒酒”的食物……解酒是“安抚”胃的：AI解说"
+        },
+        {
           "title": "윙입푸드홀딩스 그룹, 상반기 순이익 47% 급감..매출 9% 감소 : AI해설",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wajFfLThFdV9JUzJYUjBxM1h3d0g1OHpHdlozMGxRcm5Vbnd0Z1NZV081RUU4N0FXSEh2TWZweGpRZWxtd3NXUXR1ZVlDM0dZall4YzJ5S1BYbXlqRzRfQUhRTm8yZGVJTC1sTg?oc=5",
           "desc": "",
-          "title_en": "Wingip Food Holdings Group's net profit plummets by 47% in the first half of the year... Sales decline by 9%: AI Commentary",
+          "title_en": "Wingip Food Holdings Group's net profit plummets by 47% in the first half of the year... Sales down by 9%: AI analysis",
           "title_ja": "Wingipフードホールディングスグループ、上半期の純利益が47%急減…売上高は9%減：AI解説",
-          "title_zh": "永辉超市控股集团上半年净利润暴跌47%，营收下降9%：AI解读"
+          "title_zh": "Wingip Food Holdings集团上半年净利润暴跌47%……销售额下降9%：AI解读"
         }
       ]
     },
@@ -193,28 +218,28 @@
       "site": "https://www.realfoods.co.kr",
       "items": [
         {
+          "title": "연말엔 나에게 선물…줄어드는 일본 오세이보",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04MzF3Z2RuSXNjcGZzVDlNamJvVTJ0LW9GWFZnbFJWWmhjNkRYbUdQN2lfekZ0NjFVcGJEYk10d0o5aWVEb1hWc3BKWkpkc0JkVUZuVzZSSQ?oc=5",
+          "desc": "",
+          "title_en": "Gifts for me at the end of the year… The declining Japanese Oseibo",
+          "title_ja": "年末に私にプレゼント…減少する日本の「お歳暮」",
+          "title_zh": "年末送礼……日本中元节送礼的风俗正在式微"
+        },
+        {
           "title": "덜 먹는 ‘감식사회’ 한국, 이건 더 먹는다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQW80Um9OUU9NTjV3M09UZkVkVTJTQWNHZlpDYV81ZU5RUEtWUFFrX3JuTjZTOVVBWGZia2dkOWZ4TmE5TkZYaDdHTGFXNWtIMW5pRjJEdw?oc=5",
           "desc": "",
           "title_en": "In South Korea, a ‘society of reduced food consumption,’ people are eating more of this.",
-          "title_ja": "食べる量が減っている「減食社会」の韓国では、これは食べる量が増えている",
-          "title_zh": "韩国是一个“节食社会”，但人们却吃得更多。"
+          "title_ja": "食べる量が減っている「減食社会」の韓国で、これは食べる量が増えている",
+          "title_zh": "韩国是一个“节食社会”，但人们却在吃得更多。"
         },
         {
           "title": "유럽, ‘파이버맥싱’ 트렌드가 뜬다",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JMWJZbUs5WmdZdTAwYkVSWTdRMXFDM3JndXRlRXBWbFBHRVVXRElWRFJuTTg0UXI5ZWpCVVBhS2hqOFlMZmh1SlBFMU9udGpaZ3JMTmkzZw?oc=5",
           "desc": "",
           "title_en": "The ‘Fiber Maxing’ Trend Is On the Rise in Europe",
-          "title_ja": "ヨーロッパで「ファイバーマキシング」のトレンドが台頭",
-          "title_zh": "欧洲，“纤维增强”趋势正在兴起"
-        },
-        {
-          "title": "“제주 해변 지켜요”…제스프리, 제주 농가와 해변 정화 활동",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZdW5FSFVtczFuVkJZWXowME4wNS1wblNSREI4X0NPY0w0OGVlNTdTb2ZKa0M2V1ZLdGtzSVp6czVRc0dBMXU0UUVVWWc5UlpkZ0JEbzlNcw?oc=5",
-          "desc": "",
-          "title_en": "“Protecting Jeju's beaches”… Zespri's beach cleanup with Jeju farmers",
-          "title_ja": "「済州のビーチを守ります」…ゼスプリ、済州の農家とビーチの清掃活動",
-          "title_zh": "“保护济州岛的海滩”……佳沛与济州岛的农户一起开展海滩清洁活动"
+          "title_ja": "ヨーロッパで「ファイバーマキシング」のトレンドが注目を集める",
+          "title_zh": "欧洲，“纤维混合”趋势正在兴起"
         }
       ]
     }
